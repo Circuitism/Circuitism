@@ -91,7 +91,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 09 Innovation | 2 | 2 | 3 | 2 | 2 | Needs comparative evidence on missions, prizes, sandboxes, procurement, and diffusion |
 | 10 Governance | 3 | 2 | 3 | 3 | 3 | Needs systematic evidence on implementation rates, cherry-picking, reversal, representativeness after non-response, and long-run distributive effects |
 | 11 Ecosystem Stewardship | 3 | 2 | 3 | 2 | 3 | Needs deeper empirical treatment of offsets, ecosystem-service payments, and rights-of-nature cases |
-| 12 Technology & AI | 2 | 2 | 3 | 2 | 3 | Needs current technical, labor, energy, and regulatory specificity rather than broad AI framing |
+| 12 Technology & AI | 3 | 3 | 3 | 3 | 3 | Needs independent model evaluation, long-run labor/distribution outcomes, data-center lifecycle accounting, open-weight security evidence, and enforcement-capacity comparisons |
 | 13 Machine Economies | 2 | 2 | 3 | 2 | 3 | Highest speculative load; needs bounded pilots, logistics cases, automated-rationing evidence, and implementation-cost analysis |
 | 14 Culture & Art | 3 | 2 | 3 | 2 | 3 | Needs longitudinal causal evidence on whether cultural institutions sustain behavior change across diverse publics |
 | 15 Security & Geopolitics | 3 | 2 | 3 | 2 | 3 | Needs concrete civil-defense doctrine, cyber-incident cases, military-emissions accounting, recovery prioritization, and comparative civilian-defense institutions |
@@ -102,7 +102,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 
 ### Immediate implications
 
-1. **The weakest evidence zones are now machine economies, sectoral energy-transition implementation, ownership scaling infrastructure, technology/AI specificity, and jurisdiction-specific implementation.** These should receive priority in the next research pass.
+1. **The weakest evidence zones are now machine economies, sectoral energy-transition implementation, ownership scaling infrastructure, AI enforcement and lifecycle evaluation, and jurisdiction-specific implementation.** These should receive priority in the next research pass.
 2. **The strongest conceptual architecture is boundary clarity.** Most chapters now distinguish established evidence, mixed evidence, plausible mechanisms, speculative hypotheses, normative commitments, and metaphors.
 3. **The next coherence bottleneck is implementation realism.** The manuscript knows what it wants institutionally, but it still needs detailed pilots, case comparisons, legal constraints, financing structures, and evaluation criteria.
 4. **The machine-economy chapter is now properly bounded but remains a research program.** It must not be read as a validated theory of post-money allocation.
@@ -190,6 +190,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Reassessed scores:** Chapter 2 ES **3**, MS **2**, BC **3**, IR **2**, CI **3** (from 2).
 - **Residual gap:** sectoral decarbonization and demand-reduction pathways, mineral and land-use accounting for energy transition, storage/grid cost integration, consumption-based trade leakage, circularity limits by material, EROI of fully integrated renewable systems, and jurisdiction-specific sufficiency-policy evidence remain incomplete.
 
+## Eighth targeted pass — technology and artificial intelligence
+
+### Labor effects, algorithmic bias, deliberative assistance, compute concentration, energy demand, hidden labor, and regulatory capacity
+
+- **Added evidence:** randomized professional-writing evidence on generative-AI productivity; customer-support deployment evidence with heterogeneous worker effects; industrial-robot local labor-market evidence and displacement/reinstatement theory; health-care algorithm evidence on racially biased proxy choice; experimental evidence for AI-assisted common-ground generation; curated notable-model evidence on industrial concentration; IEA data-center electricity estimates and uncertainty; hidden data-work analysis; European Union AI Act requirements and NIST AI Risk Management Framework functions.
+- **Editorial effect:** Chapter 12 now distinguishes task-level augmentation from economy-wide labor effects; industrial automation from generative AI; generic bias rhetoric from measurable proxy mechanisms; facilitation from automated consensus; model capability from democratic legitimacy; and regulatory enactment from effective enforcement. It also embeds AI in compute, energy, material, labor, and institutional circuits rather than treating it as disembodied software.
+- **Reassessed scores:** Chapter 12 ES **3** (from 2), MS **3** (from 2), BC **3**, IR **3** (from 2), CI **3**.
+- **Residual gap:** independent model-evaluation methods, long-run labor and wage distribution effects, firm-level displacement and task-creation evidence for generative AI, lifecycle water/material/mineral accounting for data centers, comparative enforcement capacity under the EU AI Act, empirical evaluation of NIST adoption, open-weight misuse versus diffusion evidence, public-compute governance cases, and community-controlled data-institution pilots remain incomplete.
+
 ## Cross-manuscript claim clusters
 
 ### Cluster A: The allocation stack
@@ -275,4 +284,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Culture evidence pass completed for arts outcomes, cultural labor, participation inequality, memory institutions, ritual durability, cultural evolution, and arts-led regeneration counterweights
 - [x] Worker-ownership evidence pass completed for performance, survival, employment stability, pay compression, degeneration, and financing constraints
 - [x] Energy evidence pass completed for material scale, decoupling, rebound, EROI boundaries, clean-energy cost decline, and system-integration limits
+- [x] Technology/AI evidence pass completed for task-level productivity, automation displacement, algorithmic proxy bias, deliberative facilitation, compute concentration, data-center energy, hidden labor, and emerging regulation
 - [x] Structural verification completed

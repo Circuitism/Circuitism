@@ -608,6 +608,85 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Caution:** popular synthesis; pair with primary algorithmic-accountability research in later drafts.
 - **Used mainly in:** Chapters 3, 8, 12.
 
+### Shakked Noy and Whitney Zhang, “Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence” (2023)
+
+- **Use in manuscript:** bounded evidence for generative-AI augmentation in professional writing tasks.
+- **Status:** [E] [M] [V]
+- **Supports:** in a preregistered experiment with 453 college-educated professionals, ChatGPT access reduced average writing-task completion time by 40 percent and increased blind-rated quality by 18 percent; inequality between workers fell.
+- **Does not support:** economy-wide employment, wage, or distribution effects; the tasks were short, text-based, and experimentally structured.
+- **Used mainly in:** Chapter 12.
+
+### Erik Brynjolfsson, Danielle Li, and Lindsey Raymond, “Generative AI at Work” (2025)
+
+- **Use in manuscript:** workplace deployment evidence for generative-AI assistance and heterogeneity across workers.
+- **Status:** [E] [M] [V]
+- **Supports:** among 5,172 customer-support agents, AI assistance increased issues resolved per hour by 15 percent on average; gains were largest for less experienced and lower-performing workers, while the most experienced and highest-skilled workers saw small speed gains and small quality declines.
+- **Does not support:** net employment effects, long-run wage effects, or benefits in tasks unlike customer support.
+- **Used mainly in:** Chapter 12.
+
+### Daron Acemoglu and Pascual Restrepo, “Robots and Jobs” and “Automation and New Tasks” (2019–2020)
+
+- **Use in manuscript:** displacement and reinstatement mechanisms in automation.
+- **Status:** [E] [M] [V]
+- **Supports:** one additional industrial robot per thousand workers reduced the United States employment-to-population ratio by 0.2 percentage points and wages by 0.42 percent in exposed commuting zones; automation can displace labor from existing tasks while new tasks can reinstate labor demand.
+- **Interpretive caution:** industrial robots are not generative AI; the mechanism framework is more general than the robot estimate.
+- **Used mainly in:** Chapter 12.
+
+### Ziad Obermeyer, Brian Powers, Christine Vogeli, and Sendhil Mullainathan, “Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations” (2019)
+
+- **Use in manuscript:** concrete mechanism of algorithmic racial bias through proxy choice.
+- **Status:** [E] [V]
+- **Supports:** a widely used algorithm predicted cost rather than health need; Black patients at the same risk score were sicker than White patients, and correcting the proxy was estimated to increase Black patients identified for additional care from 17.7 to 46.5 percent.
+- **Importance:** turns generic “AI bias” language into a specific institutional-measurement mechanism.
+- **Used mainly in:** Chapter 12.
+
+### Michael Henry Tessler et al., “AI Can Help Humans Find Common Ground in Democratic Deliberation” (2024)
+
+- **Use in manuscript:** bounded positive evidence for AI-assisted deliberative facilitation.
+- **Status:** [E] [M] [V]
+- **Supports:** in experiments involving 5,734 United Kingdom participants, AI-generated common-ground statements were preferred to human-mediator statements and groups often converged; results replicated in a demographically representative virtual citizens' assembly.
+- **Caution:** optimizing endorsable statements can flatten dissensus or mistake verbal agreement for legitimacy; it does not justify machine settlement of political conflict.
+- **Used mainly in:** Chapter 12.
+
+### Stanford Institute for Human-Centered Artificial Intelligence, *AI Index Report 2025* (2025)
+
+- **Use in manuscript:** structural concentration of frontier AI development.
+- **Status:** [E] [M] [V]
+- **Supports:** using Epoch AI's curated database, industry produced 55 notable AI models in 2024—90.2 percent of the identified total, up from about 60 percent in 2023—while academia produced none in that classification.
+- **Caution:** curated notable-model data are not a complete census or market-share measure; trends are informative but classification-dependent.
+- **Used mainly in:** Chapter 12.
+
+### International Energy Agency, *Energy and AI* (2025)
+
+- **Use in manuscript:** data-center electricity demand, uncertainty, and energy-system constraints.
+- **Status:** [E] [M] [V]
+- **Supports:** data centers consumed about 415 TWh in 2024, approximately 1.5 percent of global electricity, after roughly 12 percent annual growth over the previous five years; central projections reach about 945 TWh by 2030, with AI-optimized data-center demand more than quadrupling.
+- **Caution:** figures are for all data centers, not AI alone; future demand is highly uncertain because model efficiency, hardware, utilization, deployment scale, and policy are changing.
+- **Used mainly in:** Chapter 12.
+
+### Mary L. Gray and Siddharth Suri, *Ghost Work* (2019)
+
+- **Use in manuscript:** hidden data-labeling, moderation, verification, and exception-handling labor behind automation.
+- **Status:** [E]
+- **Supports:** apparently automated systems often depend on dispersed, precarious human labor rendered invisible to users.
+- **Used mainly in:** Chapter 12.
+
+### European Parliament and Council, Regulation (EU) 2024/1689, Artificial Intelligence Act (2024)
+
+- **Use in manuscript:** binding risk-based AI regulation.
+- **Status:** [E] [M] [V]
+- **Supports:** prohibited practices and requirements for high-risk systems concerning risk management, data governance, documentation, record-keeping, transparency, human oversight, accuracy, robustness, and cybersecurity.
+- **Caution:** enactment is not proof of effective enforcement; implementation, capacity, capture, and compliance burden remain open.
+- **Used mainly in:** Chapter 12.
+
+### National Institute of Standards and Technology, *Artificial Intelligence Risk Management Framework 1.0* (2023)
+
+- **Use in manuscript:** voluntary lifecycle AI risk governance.
+- **Status:** [E] [M] [V]
+- **Supports:** govern-map-measure-manage structure for organizational AI risk management.
+- **Caution:** voluntary frameworks may be ignored or converted into compliance paperwork without incentives, audit, procurement leverage, and enforceable rights.
+- **Used mainly in:** Chapter 12.
+
 ---
 
 ## 10. Cybernetics, automation, and machine coordination
@@ -1252,6 +1331,7 @@ The next audit pass should prioritize these claim clusters:
 9. **Culture:** framing, identity-protective cognition, social norms, synchrony, arts-health evidence and critique, cultural labor and participation inequality, memory-institution experiments, youth-camp and mass-gathering evidence, arts-led regeneration counterweights, and cultural evolution are now integrated. The next pass still needs longitudinal causal evidence on durable behavior change, comparative cultural-funding models, participatory-memory governance cases, arts access for marginalized communities, non-self-report ritual measures, and direct institution-culture feedback experiments. [M]
 10. **Measurement:** composite-indicator methodology, performance-management meta-analysis, NHS gaming evidence, wellbeing-dashboard country cases, SDG political-impact evidence, participatory-accountability evidence, and quantification-as-power analysis are now integrated. The next pass needs direct comparison among dashboard architectures, data-production cost estimates, participatory evaluation quality measures, private-sector capture cases, and cases where dashboard complexity itself becomes capture. [P]
 11. **Energy and throughput:** decoupling systematic review, global material-extraction evidence, final-stage EROI, EROI boundary critique, economy-wide rebound evidence, and IPCC clean-energy cost/system evidence are now integrated. The next pass still needs sectoral decarbonization and demand-reduction pathways, mineral and land-use accounting for energy transition, storage/grid cost integration, consumption-based trade leakage, circularity limits by material, fully integrated renewable-system EROI, and jurisdiction-specific sufficiency-policy evidence. [M]
+12. **Technology and AI:** bounded generative-AI productivity evidence, automation displacement/reinstatement evidence, algorithmic proxy bias, deliberative facilitation experiments, frontier-model concentration, data-center electricity estimates, hidden labor, EU AI Act, and NIST AI RMF are now integrated. The next pass needs independent model-evaluation methods, long-run labor/distribution outcomes, data-center lifecycle water/material/mineral accounting, comparative enforcement capacity, open-weight diffusion-versus-misuse evidence, public-compute governance cases, and community-controlled data-institution pilots. [M]
 
 ## Editorial rule for manuscript chapters
 

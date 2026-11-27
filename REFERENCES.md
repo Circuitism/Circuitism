@@ -105,8 +105,19 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 ## Technology, infrastructure, and AI
 
+- Acemoglu, Daron, and Pascual Restrepo. (2019). “Automation and New Tasks: How Technology Displaces and Reinstates Labor.” *Journal of Economic Perspectives*, 33(2), 3–30. https://doi.org/10.1257/jep.33.2.3
+- Acemoglu, Daron, and Pascual Restrepo. (2020). “Robots and Jobs: Evidence from US Labor Markets.” *Journal of Political Economy*, 128(6), 2188–2244. https://doi.org/10.1086/705716
 - Benkler, Yochai. (2006). *The Wealth of Networks: How Social Production Transforms Markets and Freedom*. Yale University Press.
+- Brynjolfsson, Erik, Danielle Li, and Lindsey Raymond. (2025). “Generative AI at Work.” *Quarterly Journal of Economics*, 140(2), 889–942. https://doi.org/10.1093/qje/qjae044
 - Eubanks, Virginia. (2018). *Automating Inequality: How High-Tech Tools Profile, Police, and Punish the Poor*. St. Martin’s Press.
+- European Parliament and Council of the European Union. (2024). *Regulation (EU) 2024/1689 of 13 June 2024 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)*. Official Journal of the European Union.
+- Gray, Mary L., and Siddharth Suri. (2019). *Ghost Work: How to Stop Silicon Valley from Building a New Global Underclass*. Houghton Mifflin Harcourt.
+- International Energy Agency. (2025). *Energy and AI*. OECD/IEA.
+- National Institute of Standards and Technology. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1. https://doi.org/10.6028/NIST.AI.100-1
+- Noy, Shakked, and Whitney Zhang. (2023). “Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence.” *Science*, 381(6654), 187–192. https://doi.org/10.1126/science.adh2586
+- Obermeyer, Ziad, Brian Powers, Christine Vogeli, and Sendhil Mullainathan. (2019). “Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations.” *Science*, 366(6464), 447–453. https://doi.org/10.1126/science.aax2342
+- Stanford Institute for Human-Centered Artificial Intelligence. (2025). *AI Index Report 2025*. Stanford University.
+- Tessler, Michael Henry, Michiel A. Bakker, Daniel Jarrett, Hannah Sheahan, Martin J. Chadwick, Raphael Koster, Georgina Evans, Lucy Campbell-Gillingham, Tantum Collins, David C. Parkes, Matthew Botvinick, and Christopher Summerfield. (2024). “AI Can Help Humans Find Common Ground in Democratic Deliberation.” *Science*, 386(6719), eadq2852. https://doi.org/10.1126/science.adq2852
 - Zuboff, Shoshana. (2019). *The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power*. PublicAffairs.
 
 ## Cybernetics, automation, and post-money coordination
