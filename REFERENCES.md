@@ -97,6 +97,7 @@ This bibliography is not exhaustive. It provides starting points for the major i
 - Caluwaerts, Didier, Kamil Bernaerts, Rebekka Kesberg, Lien Smets, and Bram Spruyt. (2023). “Deliberation and Polarization: A Multi-Disciplinary Review.” *Frontiers in Political Science*, 5, 1127372.
 - Fishkin, James, Alice Siu, Larry Diamond, and Norman Bradburn. (2021). “Is Deliberation an Antidote to Extreme Partisan Polarization? Reflections on ‘America in One Room.’” *American Political Science Review*, 115(4), 1464–1481.
 - Hanson, Robin. (2013). “Shall We Vote on Values, But Bet on Beliefs?” *Journal of Political Philosophy*.
+- Font, Joan, Graham Smith, Carol Galais, and Pau Alarcón. (2018). “Cherry-picking Participation: Explaining the Fate of Proposals from Participatory Processes.” *European Journal of Political Research*, 57(3), 615–636. https://doi.org/10.1111/1475-6765.12248
 - Jacquet, Vincent, and Ramon van der Does. (2021). “The Consequences of Deliberative Minipublics: Systematic Overview, Conceptual Gaps, and New Directions.” *Representation*, 57(1), 131–141.
 - Landemore, Hélène. (2020). *Open Democracy: Reinventing Popular Rule for the Twenty-First Century*. Princeton University Press.
 - OECD. (2020). *Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave*. OECD Publishing.

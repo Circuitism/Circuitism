@@ -506,6 +506,15 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Caution:** the database is descriptive and practice-oriented rather than a causal evaluation of democratic outcomes; case selection and implementation quality vary.
 - **Used mainly in:** Chapter 10.
 
+### Joan Font, Graham Smith, Carol Galais, and Pau Alarcón, “Cherry-picking Participation” (2018)
+
+- **Bibliographic anchor:** *European Journal of Political Research*, 57(3), 615–636. DOI `10.1111/1475-6765.12248`.
+- **Use in manuscript:** implementation-rate evidence and mechanisms explaining whether participatory proposals are accepted, transformed, or ignored.
+- **Status:** [E] [M] [V]
+- **Supports:** in a multilevel analysis of 571 policy proposals, implementation depended strongly on proposal cost, challenge to existing policy, and support within the municipality; participatory budgeting and higher-quality processes were associated with greater implementation.
+- **Caution:** evidence comes from Spanish municipalities and participatory processes; it does not directly measure national citizens' assemblies, but it clarifies general implementation politics.
+- **Used mainly in:** Chapter 10.
+
 ### Ramon van der Does and Vincent Jacquet, “Small-Scale Deliberation and Mass Democracy” (2023)
 
 - **Bibliographic anchor:** *Political Studies*, 71(1), 218–237. DOI `10.1177/00323217211007278`.

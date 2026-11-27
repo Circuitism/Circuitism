@@ -89,7 +89,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 07 Money, Ownership & Power | 2 | 2 | 3 | 2 | 3 | Needs sharper technical classification of rent, credit, ownership, and value extraction |
 | 08 Labor & Value | 3 | 2 | 3 | 2 | 3 | Needs care-measurement, contribution-recognition pilots, and contemporary cross-national cooperative-conversion evidence |
 | 09 Innovation | 2 | 2 | 3 | 2 | 2 | Needs comparative evidence on missions, prizes, sandboxes, procurement, and diffusion |
-| 10 Governance | 3 | 2 | 3 | 3 | 3 | Needs systematic evidence on implementation rates, cherry-picking, reversal, representativeness after non-response, and long-run distributive effects |
+| 10 Governance | 3 | 3 | 3 | 3 | 3 | Needs representativeness after non-response, cross-national implementation comparisons, political reversal evidence, and long-run distributive effects |
 | 11 Ecosystem Stewardship | 3 | 2 | 3 | 2 | 3 | Needs deeper empirical treatment of offsets, ecosystem-service payments, and rights-of-nature cases |
 | 12 Technology & AI | 3 | 3 | 3 | 3 | 3 | Needs independent model evaluation, long-run labor/distribution outcomes, data-center lifecycle accounting, open-weight security evidence, and enforcement-capacity comparisons |
 | 13 Machine Economies | 3 | 3 | 3 | 3 | 3 | Highest speculative load remains; needs direct scoped ecological-credit pilots, logistics case evidence, implementation-cost analysis, and comparative evaluation against simpler allocation rules |
@@ -225,6 +225,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Editorial effect:** Chapter 18 now treats legal form as institutional machinery rather than a list of inspiring labels. It distinguishes asset locks from democratic control, employee ownership vehicles from worker cooperatives, cross-border legal wrappers from effective federation, and incorporation from financing, tax, securities, labor, insolvency, and governance alignment. The implementation analysis now tests ownership, governance, finance, and mission alignment explicitly.
 - **Reassessed scores:** Chapter 18 ES **2**, MS **3** (from 2), BC **3**, IR **3**, CI **3**.
 - **Residual gap:** financing term sheets, leveraged conversion mechanics, repurchase-obligation analysis, jurisdiction-by-jurisdiction securities and tax treatment, insolvency behavior, member-entry/exit design, public-procurement eligibility, trust and trustee governance evaluation, comparative steward-ownership forms, and empirical conversion case series remain incomplete.
+
+## Twelfth targeted pass — participatory implementation and cherry-picking
+
+### OECD implementation data and Spanish municipal proposal-fate evidence
+
+- **Added evidence:** OECD implementation data from 55 deliberative cases; multilevel evidence from 571 proposals in Spanish municipal participatory processes.
+- **Editorial effect:** Chapter 10 now treats implementation as a political mechanism rather than assuming that good deliberation automatically becomes policy. It quantifies the OECD's promising but incomplete implementation record and identifies cost, challenge to incumbent policy, municipal support, process quality, and participatory-budgeting design as key determinants of proposal fate. It also strengthens requirements for public response, implementation tracking, participant follow-up, and recurring institutional pathways.
+- **Reassessed scores:** Chapter 10 ES **3**, MS **3** (from 2), BC **3**, IR **3**, CI **3**.
+- **Residual gap:** cross-national implementation comparisons, systematic evidence on cherry-picked content, political reversal, participant representativeness after non-response, long-run distributive effects, implementation-dashboard performance, and comparison of advisory, suspensive, binding, and referendum-linked assembly powers remain incomplete.
 
 ## Cross-manuscript claim clusters
 
