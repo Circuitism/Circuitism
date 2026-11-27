@@ -81,7 +81,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 |---|---:|---:|---:|---:|---:|---|
 | 00 Introduction | 1 | 2 | 3 | 2 | 2 | Needs concrete demonstrations of the allocation stack |
 | 01 Dark Psychology | 2 | 2 | 3 | 2 | 2 | Needs deeper empirical literature on incentives, status, scarcity, and institutional selection |
-| 02 Energy Science | 3 | 2 | 3 | 2 | 2 | Needs more detailed decoupling, EROI, and sectoral throughput evidence |
+| 02 Energy Science | 3 | 2 | 3 | 2 | 3 | Needs sectoral decarbonization pathways, mineral/land-use accounting, and jurisdiction-specific demand-reduction evidence |
 | 03 Harmonic Math | 2 | 2 | 3 | 2 | 3 | Needs additional empirical causal-loop examples, calibrated system-dynamic models, and clearer tests for when modeling improves intervention design |
 | 04 Emergent Biology | 2 | 2 | 3 | 1 | 3 | Biological analogies still require stricter translation into testable institutions |
 | 05 Anthropology | 3 | 2 | 3 | 2 | 2 | Needs more precise scaling cases and failure comparisons |
@@ -102,7 +102,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 
 ### Immediate implications
 
-1. **The weakest evidence zones are now machine economies, energy/throughput specificity, ownership-enterprise performance, and jurisdiction-specific implementation.** These should receive priority in the next research pass.
+1. **The weakest evidence zones are now machine economies, sectoral energy-transition implementation, ownership scaling infrastructure, technology/AI specificity, and jurisdiction-specific implementation.** These should receive priority in the next research pass.
 2. **The strongest conceptual architecture is boundary clarity.** Most chapters now distinguish established evidence, mixed evidence, plausible mechanisms, speculative hypotheses, normative commitments, and metaphors.
 3. **The next coherence bottleneck is implementation realism.** The manuscript knows what it wants institutionally, but it still needs detailed pilots, case comparisons, legal constraints, financing structures, and evaluation criteria.
 4. **The machine-economy chapter is now properly bounded but remains a research program.** It must not be read as a validated theory of post-money allocation.
@@ -180,6 +180,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Editorial effect:** Chapters 8, 16, and 18 now distinguish employee ownership from democratic control; treat employment stability as a resilience mechanism rather than proof of general superiority; name the compensation/retention tradeoff; reject both inevitable-degeneration and romantic-cooperative claims; and identify finance, reserve rules, membership pathways, federation, conversion support, and procurement demand as scaling conditions.
 - **Reassessed scores:** Chapter 8 ES **3** (from 2), MS **2**, BC **3**, IR **2**, CI **3** (from 2). Chapters 16 and 18 remain IR **3** in the targeted-pass assessment because their implementation matrices now include more specific cooperative scaling conditions.
 - **Residual gap:** contemporary cross-national causal evidence on cooperative conversions; financing-instrument comparisons; member versus nonmember outcomes; racial and gender inclusion; governance quality measures; cooperative failure autopsies; platform-cooperative evidence; and supply-chain/subsidiary democracy in federations remain incomplete.
+
+## Seventh targeted pass — energy, throughput, decoupling, and transition realism
+
+### Material scale, absolute decoupling, rebound, EROI, and clean-energy system composition
+
+- **Added evidence:** systematic review of 835 decoupling studies; UNEP International Resource Panel global material-extraction data and projections; final-stage fossil-fuel EROI analysis; methodological warning on EROI boundary comparability; economy-wide rebound review; IPCC evidence on solar, wind, battery cost declines, deployment, and system-integration caveats.
+- **Editorial effect:** Chapter 2 now rejects both green-growth complacency and categorical degrowth certainty. It distinguishes relative from absolute decoupling, production- from consumption-based emissions, primary from final/useful energy, generation cost from system cost, and efficiency from absolute scale reduction. It treats rebound and material scale as central mechanisms rather than footnotes while preserving the real positive evidence of clean-energy cost decline.
+- **Reassessed scores:** Chapter 2 ES **3**, MS **2**, BC **3**, IR **2**, CI **3** (from 2).
+- **Residual gap:** sectoral decarbonization and demand-reduction pathways, mineral and land-use accounting for energy transition, storage/grid cost integration, consumption-based trade leakage, circularity limits by material, EROI of fully integrated renewable systems, and jurisdiction-specific sufficiency-policy evidence remain incomplete.
 
 ## Cross-manuscript claim clusters
 
@@ -265,4 +274,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Measurement evidence pass completed for performance management, target gaming, wellbeing dashboards, SDG implementation, participatory accountability, and quantification power
 - [x] Culture evidence pass completed for arts outcomes, cultural labor, participation inequality, memory institutions, ritual durability, cultural evolution, and arts-led regeneration counterweights
 - [x] Worker-ownership evidence pass completed for performance, survival, employment stability, pay compression, degeneration, and financing constraints
+- [x] Energy evidence pass completed for material scale, decoupling, rebound, EROI boundaries, clean-energy cost decline, and system-integration limits
 - [x] Structural verification completed

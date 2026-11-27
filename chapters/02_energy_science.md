@@ -27,6 +27,24 @@ Transformations are irreversible in important ways. Concentrated, usable energy 
 
 The practical lesson is humility. Efficiency alone cannot solve a throughput problem if total scale keeps expanding. Rebound effects often consume efficiency gains. A civilization serious about regeneration must ask not only “How cleanly can we produce?” but also “How much throughput is enough, where, and for what purpose?”
 
+## Decoupling, scale, and rebound
+
+The empirical decoupling record should discipline both green-growth confidence and degrowth certainty. A systematic review of 835 peer-reviewed studies found that relative decoupling is common for material use and emissions, but long-term absolute decoupling is rare. Some industrialized countries have decoupled GDP from production-based carbon emissions and, more weakly, consumption-based emissions. Yet the review concludes that large, rapid absolute reductions in resource use and greenhouse-gas emissions cannot be achieved through observed decoupling rates alone; decoupling must be combined with sufficiency-oriented strategies and enforceable absolute reduction targets. This does not prove that absolute decoupling is impossible forever. It means the burden of proof cannot be carried by extrapolated optimism.
+
+The scale of the problem remains large. The United Nations Environment Programme's International Resource Panel estimates that global material extraction rose from about 30 billion tonnes in 1970 to roughly 106 billion tonnes in 2024 and projects around 60 percent growth in resource use by 2060 under historical trends. Extraction and processing of material resources account for over half of greenhouse-gas emissions before land-use effects are included, and biomass extraction accounts for most land-use-related biodiversity loss and water stress. Efficiency gains are occurring inside a system whose total material scale continues to rise.
+
+Rebound effects help explain why. Improved efficiency lowers the cost of using a service, which can increase direct consumption, shift spending toward other energy- and material-intensive goods, stimulate new production, and accelerate economic expansion. A review of economy-wide rebound evidence found diverse methods and substantial uncertainty, but results broadly consistent with rebound eroding more than half of expected energy savings from improved efficiency. This should not be read as a precise universal coefficient. It is a warning that efficiency without caps, pricing, planning, sufficiency, or changed demand can become a throughput accelerant rather than a reduction strategy.
+
+Circuitism therefore treats efficiency as necessary but insufficient. The design question is where efficiency gains are allowed to expand useful service, where they are captured as reduced input use, and where absolute limits must prevent scale from overwhelming technical improvement.
+
+## Energy return and transition realism
+
+Energy return on investment—EROI—measures how much usable energy a system delivers relative to the energy required to obtain it. It is a useful concept but easily abused because results depend on system boundaries. Fossil-fuel EROI is often reported at the primary extraction stage, while renewable electricity is effectively measured closer to the point of use. A global analysis found fossil-fuel EROI around 30:1 at the primary stage but only about 6:1 and declining at the final-energy stage, once transformation into usable fuels and electricity is included. This does not mean renewables automatically outperform fossil fuels in every configuration. It means simplistic comparisons are unreliable, and the energy transition must be evaluated at the point where energy services actually enter society.
+
+The positive evidence is real. The IPCC reports sustained cost declines from 2010 to 2019 of about 85 percent for solar energy, 55 percent for wind energy, and 85 percent for lithium-ion batteries, alongside large increases in deployment. Solar and wind electricity are now cheaper than fossil generation in many regions. But levelized generation cost does not include all grid-integration, storage, transmission, land-use, material, ecological, or institutional costs. The transition bottleneck is therefore not simply invention. It is system composition: grids, storage, demand flexibility, mineral supply chains, maintenance capability, spatial justice, manufacturing capacity, and the speed at which fossil infrastructure can be retired without sacrificing sufficiency.
+
+Energy realism cuts in both directions. There is no excuse for delay based on the claim that clean energy is impossible; costs and deployment have changed dramatically. There is also no excuse for techno-complacency based on the claim that cheap renewable generation automatically solves material throughput. A regenerative energy system requires rapid electrification and clean generation plus demand reduction, durability, public transit, building efficiency, land-use transformation, maintenance, and absolute fossil decline.
+
 ## Stocks and flows
 
 Ecological economics gives us a more precise vocabulary than vague appeals to growth.
@@ -76,13 +94,14 @@ The opposite of extraction is not nonuse. It is **regenerative reciprocity**: us
 
 A Circuitist dashboard would begin with biophysical indicators that cannot be negotiated away:
 
-- greenhouse gas concentrations and emissions;
-- material footprint and circularity rates;
+- greenhouse gas concentrations and production- and consumption-based emissions;
+- domestic extraction, material footprint, circularity rates, and sectoral throughput;
+- final and useful energy use alongside primary energy;
 - soil organic matter, erosion, and fertility;
 - freshwater withdrawal relative to renewal;
 - biodiversity intactness and habitat fragmentation;
 - pollution exposure and waste assimilation;
-- energy return on energy invested;
+- energy return on investment at comparable system boundaries;
 - infrastructure maintenance backlog;
 - household access to food, shelter, care, mobility, and clean energy.
 
@@ -96,9 +115,9 @@ The Circuitist imperative is therefore not “degrowth” or “growth” as a s
 
 ### Evidence anchors and tensions
 
-- **Established:** economies depend on material and energy throughput; recycling cannot be perfectly circular; ecological stocks have thresholds; planetary-boundary research indicates severe pressure on multiple Earth systems.
-- **Mixed / contested:** the magnitude and timing of specific planetary thresholds, the feasibility of absolute decoupling at sufficient speed, and the social meaning of “degrowth” remain disputed.
-- **Plausible mechanism:** reducing destructive throughput while expanding care, repair, restoration, and low-throughput wellbeing can preserve critical stocks. The precise sectoral pathway requires empirical modeling and political choice.
+- **Established:** economies depend on material and energy throughput; recycling cannot be perfectly circular; ecological stocks have thresholds; planetary-boundary research indicates severe pressure on multiple Earth systems. Global material extraction has more than tripled since 1970, while relative decoupling is much more common than long-term absolute decoupling. Solar, wind, and battery costs have fallen sharply and deployment has expanded substantially.
+- **Mixed / contested:** the magnitude and timing of specific planetary thresholds, the feasibility of absolute decoupling at sufficient speed, the social meaning of “degrowth,” economy-wide rebound magnitudes, and EROI comparisons across system boundaries remain disputed. Some countries show absolute carbon-emissions decoupling, but consumption-based effects and required global rates remain much harder.
+- **Plausible mechanism:** reducing destructive throughput while expanding care, repair, restoration, clean electrification, and low-throughput wellbeing can preserve critical stocks. The precise sectoral pathway requires empirical modeling and political choice; efficiency must be paired with sufficiency and enforceable absolute reduction targets.
 - **Normative commitment:** ecological constraints should be treated as boundaries on legitimate economic action, not merely as costs to be optimized.
 - **Metaphor boundary:** entropy is a physical constraint, not a literal theory of social value. Georgescu-Roegen and Daly provide foundations; they do not settle every institutional question raised in this book.
 

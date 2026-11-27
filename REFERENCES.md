@@ -5,20 +5,26 @@ This bibliography is not exhaustive. It provides starting points for the major i
 ## Systems, energy, and ecological economics
 
 - Börner, Jan, Kathy Baylis, Esteve Corbera, Driss Ezzine-de-Blas, Jordi Honey-Rosés, U. Martin Persson, and Sven Wunder. (2017). “The Effectiveness of Payments for Environmental Services.” *World Development*, 96, 359–374.
+- Brockway, Paul E., Anne Owen, Lina I. Brand-Correa, and Lukas Hardt. (2019). “Estimation of Global Final-Stage Energy-Return-on-Investment for Fossil Fuels with Comparison to Renewable Energy Sources.” *Nature Energy*, 4, 612–621.
+- Brockway, Paul E., Steve Sorrell, Gregor Semieniuk, Matthew Kuperus Heun, and Victor Court. (2021). “Energy Efficiency and Economy-Wide Rebound Effects: A Review of the Evidence and Its Implications.” *Renewable and Sustainable Energy Reviews*, 141, 110781.
 - Costanza, Robert, et al. (1997). “The Value of the World’s Ecosystem Services and Natural Capital.” *Nature*.
 - Daly, Herman E., and Joshua Farley. (2011). *Ecological Economics: Principles and Applications*. Island Press.
 - Gardner, Toby A., et al. (2013). “Biodiversity Offsets and the Challenge of Achieving No Net Loss.” *Conservation Biology*, 27(6), 1254–1264.
 - Georgescu-Roegen, Nicholas. (1971). *The Entropy Law and the Economic Process*. Harvard University Press.
+- Haberl, Helmut, Dominik Wiedenhofer, Doris Virág, et al. (2020). “A Systematic Review of the Evidence on Decoupling of GDP, Resource Use and GHG Emissions, Part II: Synthesizing the Insights.” *Environmental Research Letters*, 15, 065003.
+- IPCC. (2022). “Energy Systems.” In *Climate Change 2022: Mitigation of Climate Change*. Contribution of Working Group III to the Sixth Assessment Report. Cambridge University Press.
 - Jackson, Tim. (2017). *Prosperity without Growth: Foundations for the Economy of Tomorrow*. Routledge.
 - Maechler, Sylvain, and Valérie Boisvert. (2024). “Valuing Nature to Save It? The Centrality of Valuation in the New Spirit of Conservation.” *Global Environmental Politics*, 24(1), 10–30.
 - Meadows, Donella H. (2008). *Thinking in Systems: A Primer*. Chelsea Green.
 - Probst, Benedict S., et al. (2024). “Systematic Assessment of the Achieved Emission Reductions of Carbon Crediting Projects.” *Nature Communications*, 15, 9562.
+- Raugei, Marco. (2019). “Energy Return on Investment: Setting the Record Straight.” *Joule*, 3(8), 1810–1811.
 - Raworth, Kate. (2017). *Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist*. Chelsea Green.
 - Richardson, Katherine, et al. (2023). “Earth beyond Six of Nine Planetary Boundaries.” *Science Advances*.
 - Rockström, Johan, et al. (2009). “A Safe Operating Space for Humanity.” *Nature*.
 - Snilsveit, Birte, et al. (2019). “Incentives for Climate Mitigation in the Land Use Sector—the Effects of Payment for Environmental Services on Environmental and Socioeconomic Outcomes in Low- and Middle-Income Countries.” *Campbell Systematic Reviews*, 15(3), e1045.
 - Sterman, John D. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*. McGraw-Hill.
 - Tainter, Joseph A. (1988). *The Collapse of Complex Societies*. Cambridge University Press.
+- United Nations Environment Programme / International Resource Panel. (2024). *Global Resources Outlook 2024: Bend the Trend—Pathways to a Liveable Planet as Resource Use Spikes*. UNEP.
 
 ## Measurement, audit culture, and model capture
 

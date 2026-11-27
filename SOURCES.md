@@ -66,6 +66,59 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Tension:** operationalizing optimal scale remains politically and empirically difficult.
 - **Used mainly in:** Chapters 2, 11.
 
+### Helmut Haberl et al., “A Systematic Review of the Evidence on Decoupling of GDP, Resource Use and GHG Emissions, Part II” (2020)
+
+- **Bibliographic anchor:** *Environmental Research Letters*, 15, 065003. DOI `10.1088/1748-9326/ab842a`.
+- **Use in manuscript:** systematic evidence on relative and absolute decoupling.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** relative decoupling is frequent for material use and emissions, but long-term absolute decoupling is rare; some industrialized countries show production- and weaker consumption-based CO2 decoupling; large rapid absolute reductions cannot be achieved through observed decoupling rates alone.
+- **Caution:** does not prove absolute decoupling is impossible; it shows that extrapolated green-growth confidence is empirically under-supported and must be paired with sufficiency and absolute reduction targets.
+- **Used mainly in:** Chapter 2.
+
+### United Nations Environment Programme / International Resource Panel, *Global Resources Outlook 2024* (2024)
+
+- **Bibliographic anchor:** UNEP International Resource Panel, *Global Resources Outlook 2024: Bend the Trend—Pathways to a Liveable Planet as Resource Use Spikes*.
+- **Use in manuscript:** global material-extraction scale, trend, and environmental impact evidence.
+- **Status:** [E] [M] [V]
+- **Supports:** material extraction rose from about 30 billion tonnes in 1970 to roughly 106 billion tonnes in 2024; historical-trend projections imply around 60 percent growth in resource use by 2060; extraction and processing account for over half of greenhouse-gas emissions before land-use effects and biomass accounts for most land-use-related biodiversity loss and water stress.
+- **Caution:** recent-year data involve modeling and aggregation uncertainty; global totals conceal major distributional and sectoral differences.
+- **Used mainly in:** Chapter 2.
+
+### Paul E. Brockway, Anne Owen, Lina I. Brand-Correa, and Lukas Hardt, “Estimation of Global Final-Stage Energy-Return-on-Investment for Fossil Fuels” (2019)
+
+- **Bibliographic anchor:** *Nature Energy*, 4, 612–621. DOI `10.1038/s41560-019-0425-z`.
+- **Use in manuscript:** boundary-sensitive EROI evidence.
+- **Status:** [E] [M] [V]
+- **Supports:** global fossil-fuel EROI is around 30:1 at the primary stage but approximately 6:1 and declining at the final-energy stage when transformation into usable energy carriers is included.
+- **Caution:** EROI estimates depend on system boundaries, input-output methods, and energy-carrier definitions; results do not by themselves rank all possible renewable and fossil systems.
+- **Used mainly in:** Chapter 2.
+
+### Marco Raugei, “Energy Return on Investment: Setting the Record Straight” (2019)
+
+- **Bibliographic anchor:** *Joule*, 3(8), 1810–1811. DOI `10.1016/j.joule.2019.07.020`.
+- **Use in manuscript:** methodological caution on EROI comparison.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** EROI values vary substantially depending on system boundary and whether energy is measured at extraction or point of use; fossil and renewable comparisons are often misleading when boundaries are not harmonized.
+- **Used mainly in:** Chapter 2.
+
+### Paul E. Brockway, Steve Sorrell, Gregor Semieniuk, Matthew Kuperus Heun, and Victor Court, “Energy Efficiency and Economy-Wide Rebound Effects” (2021)
+
+- **Bibliographic anchor:** *Renewable and Sustainable Energy Reviews*, 141, 110781. DOI `10.1016/j.rser.2021.110781`.
+- **Use in manuscript:** rebound-effect evidence and uncertainty.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** evidence is diverse but broadly consistent with economy-wide rebound effects eroding more than half of expected energy savings from improved efficiency; many rebound mechanisms are omitted from integrated assessment and global energy models.
+- **Caution:** not a universal coefficient; rebound varies by sector, income, time horizon, policy, price, and macroeconomic context.
+- **Used mainly in:** Chapter 2.
+
+### IPCC Working Group III, *Climate Change 2022: Mitigation of Climate Change* (2022)
+
+- **Bibliographic anchor:** IPCC Sixth Assessment Report, Working Group III contribution, especially Chapter 6, “Energy Systems.” DOI `10.1017/9781009157926.008`.
+- **Use in manuscript:** positive evidence on clean-energy cost decline and deployment, plus system-integration caveats.
+- **Status:** [E] [M] [V]
+- **Supports:** sustained cost reductions from 2010 to 2019 of about 85 percent for solar energy, 55 percent for wind energy, and 85 percent for lithium-ion batteries; solar and wind are cheaper than fossil generation in many regions, but levelized cost excludes grid integration and other external costs.
+- **Caution:** cost declines and deployment do not by themselves solve transmission, storage, mineral supply, land-use, demand, maintenance, or fossil-retirement problems.
+- **Used mainly in:** Chapter 2.
+
 ### Katherine Richardson et al., “Earth beyond Six of Nine Planetary Boundaries” (2023)
 
 - **Bibliographic anchor:** *Science Advances*, 9(37), eadh2458. DOI: `10.1126/sciadv.adh2458`.
@@ -1198,6 +1251,7 @@ The next audit pass should prioritize these claim clusters:
 8. **Security:** Mach et al., von Uexkull and Buhaug, Peksen, Pinna Pintor et al., Valeriano and Maness, Hosseini et al., Sun et al., and Chenoweth now anchor climate-conflict uncertainty, sanctions limits, cyber restraint, resilience measurement, infrastructure interdependence, and civil-resistance decline. The next pass needs concrete civil-defense doctrine, cyber-incident cases, military emissions accounting, infrastructure recovery prioritization, positive post-conflict repair evidence, and comparative nonviolent civilian-defense institutions. [M]
 9. **Culture:** framing, identity-protective cognition, social norms, synchrony, arts-health evidence and critique, cultural labor and participation inequality, memory-institution experiments, youth-camp and mass-gathering evidence, arts-led regeneration counterweights, and cultural evolution are now integrated. The next pass still needs longitudinal causal evidence on durable behavior change, comparative cultural-funding models, participatory-memory governance cases, arts access for marginalized communities, non-self-report ritual measures, and direct institution-culture feedback experiments. [M]
 10. **Measurement:** composite-indicator methodology, performance-management meta-analysis, NHS gaming evidence, wellbeing-dashboard country cases, SDG political-impact evidence, participatory-accountability evidence, and quantification-as-power analysis are now integrated. The next pass needs direct comparison among dashboard architectures, data-production cost estimates, participatory evaluation quality measures, private-sector capture cases, and cases where dashboard complexity itself becomes capture. [P]
+11. **Energy and throughput:** decoupling systematic review, global material-extraction evidence, final-stage EROI, EROI boundary critique, economy-wide rebound evidence, and IPCC clean-energy cost/system evidence are now integrated. The next pass still needs sectoral decarbonization and demand-reduction pathways, mineral and land-use accounting for energy transition, storage/grid cost integration, consumption-based trade leakage, circularity limits by material, fully integrated renewable-system EROI, and jurisdiction-specific sufficiency-policy evidence. [M]
 
 ## Editorial rule for manuscript chapters
 
