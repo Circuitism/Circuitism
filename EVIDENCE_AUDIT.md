@@ -71,6 +71,42 @@ Scores below are provisional editorial judgments before revision. They are not o
 | 18 Building the New Economy | Practical but still generic | Add concrete precedents, legal constraints, and pilot evaluation criteria |
 | Conclusion | Strong synthesis | Ensure no implied certainty beyond what chapters established |
 
+## Post-pass chapter reassessment
+
+Scores are editorial judgments after the first evidence-discipline pass, using the mechanism-quality scale above. They are intended to guide revision, not to create false numerical precision.
+
+**Abbreviations:** ES = empirical support; MS = mechanism specificity; BC = boundary clarity; IR = implementation realism; CI = counterweight integration.
+
+| Chapter | ES | MS | BC | IR | CI | Main residual gap |
+|---|---:|---:|---:|---:|---:|---|
+| 00 Introduction | 1 | 2 | 3 | 2 | 2 | Needs concrete demonstrations of the allocation stack |
+| 01 Dark Psychology | 2 | 2 | 3 | 2 | 2 | Needs deeper empirical literature on incentives, status, scarcity, and institutional selection |
+| 02 Energy Science | 3 | 2 | 3 | 2 | 2 | Needs more detailed decoupling, EROI, and sectoral throughput evidence |
+| 03 Harmonic Math | 2 | 2 | 3 | 2 | 3 | Needs actual causal-loop and stock-flow examples |
+| 04 Emergent Biology | 2 | 2 | 3 | 1 | 3 | Biological analogies still require stricter translation into testable institutions |
+| 05 Anthropology | 3 | 2 | 3 | 2 | 2 | Needs more precise scaling cases and failure comparisons |
+| 06 Sociology | 2 | 2 | 3 | 2 | 3 | Needs stronger causal evidence on trust, social capital, and institutional performance |
+| 07 Money, Ownership & Power | 2 | 2 | 3 | 2 | 3 | Needs sharper technical classification of rent, credit, ownership, and value extraction |
+| 08 Labor & Value | 2 | 2 | 3 | 2 | 2 | Needs care-measurement and contribution-recognition pilots |
+| 09 Innovation | 2 | 2 | 3 | 2 | 2 | Needs comparative evidence on missions, prizes, sandboxes, procurement, and diffusion |
+| 10 Governance | 2 | 2 | 3 | 2 | 3 | Needs systematic evidence on democratic innovations across contexts |
+| 11 Ecosystem Stewardship | 3 | 2 | 3 | 2 | 3 | Needs deeper empirical treatment of offsets, ecosystem-service payments, and rights-of-nature cases |
+| 12 Technology & AI | 2 | 2 | 3 | 2 | 3 | Needs current technical, labor, energy, and regulatory specificity rather than broad AI framing |
+| 13 Machine Economies | 1 | 2 | 3 | 2 | 3 | Highest speculative load; needs bounded pilots, incentive-compatible design, and security evidence |
+| 14 Culture & Art | 1 | 1 | 3 | 1 | 2 | Least empirically specific chapter; needs stronger cultural-evidence mechanisms |
+| 15 Security & Geopolitics | 2 | 2 | 3 | 2 | 3 | Needs deeper cyber, climate-conflict, nonviolent-defense, and infrastructure-resilience evidence |
+| 16 Transition Paths | 2 | 2 | 3 | 2 | 2 | Needs comparative transition cases and clearer sequencing evidence |
+| 17 Collapse Traps | 2 | 2 | 3 | 1 | 2 | Risk heuristics need stronger organizational and historical evidence without becoming deterministic |
+| 18 Building the New Economy | 2 | 2 | 3 | 2 | 2 | Needs jurisdiction-specific legal detail, case evaluation, and pilot scorecards |
+| Conclusion | — | 2 | 3 | 1 | 2 | Synthesis is honest but depends on the weaker chapters becoming more concrete |
+
+### Immediate implications
+
+1. **The weakest evidence zones are culture, machine economies, and transition sequencing.** These should receive priority in the next research pass.
+2. **The strongest conceptual architecture is boundary clarity.** Most chapters now distinguish established evidence, mixed evidence, plausible mechanisms, speculative hypotheses, normative commitments, and metaphors.
+3. **The next coherence bottleneck is implementation realism.** The manuscript knows what it wants institutionally, but it still needs detailed pilots, case comparisons, legal constraints, financing structures, and evaluation criteria.
+4. **The machine-economy chapter is now properly bounded but remains a research program.** It must not be read as a validated theory of post-money allocation.
+
 ## Cross-manuscript claim clusters
 
 ### Cluster A: The allocation stack
@@ -148,6 +184,6 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Foundations chapters 00–06 revised
 - [x] Political-economy chapters 07–12 revised
 - [x] Systems and transition chapters 13–18 plus conclusion revised
-- [ ] Reference bibliography synchronized with `SOURCES.md`
-- [ ] Evidence sections standardized across chapters
-- [ ] Structural verification completed
+- [x] Reference bibliography synchronized with `SOURCES.md`
+- [x] Evidence sections standardized across chapters
+- [x] Structural verification completed

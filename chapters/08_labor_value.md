@@ -56,6 +56,8 @@ Possible mechanisms include:
 
 These mechanisms must not become a totalizing moral ledger. People have value independent of measurable contribution. Basic dignity, rights, healthcare, and security should not depend on demonstrating usefulness.
 
+In allocation-stack terms, labor policy is also layered. Rights floors guarantee dignity independent of labor-market performance. Commons reciprocity recognizes care and maintenance inside communities. Democratic missions fund restoration and public capability. Bounded markets reward discretionary production. Machine coordination changes how much human labor is required for routine provisioning. Contribution policy fails when these layers collapse into one generalized labor-market test.
+
 ## Ownership shapes the meaning of labor
 
 Labor cannot be understood apart from ownership and voice. A worker-owned cooperative, a state agency, a platform monopoly, a family business, and a commons project distribute risk, authority, and reward differently.

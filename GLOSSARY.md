@@ -80,7 +80,7 @@ A protected real-world environment in which regenerative institutions can be tes
 
 ## Rent
 
-Income or control derived from ownership of a scarce access point rather than from a proportional contribution to new value, maintenance, or risk-bearing. Rent becomes extractive when control over a chokepoint allows value capture without reciprocal responsibility.
+Income or control derived from ownership of a scarce access point rather than from a proportional contribution to new value, maintenance, or risk-bearing. This is an institutional political-economy usage, broader than the technical economic definition of payment above the amount required to keep a factor in its current use. Rent becomes extractive when control over a chokepoint allows value capture without reciprocal responsibility.
 
 ## Ownership
 

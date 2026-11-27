@@ -426,6 +426,31 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Supports:** ambitious real-time coordination systems are technically possible but institutionally constrained and politically vulnerable.
 - **Used mainly in:** Chapter 13.
 
+### Bryony Parrish, Phil Heptonstall, Robert Gross, and Benjamin K. Sovacool, “A Systematic Review of Motivations, Enablers and Barriers for Consumer Engagement with Residential Demand Response” (2020)
+
+- **Bibliographic anchor:** *Energy Policy*, 138, 111221. DOI `10.1016/j.enpol.2019.111221`.
+- **Use in manuscript:** evidence on smart-grid demand response, user trust, control, complexity, and engagement limits.
+- **Status:** [E] [M] [V]
+- **Supports:** automated energy coordination is technically possible but socially dependent; engagement varies widely and cannot be assumed.
+- **Used mainly in:** Chapter 13.
+
+### D. G. Broo and Jennifer Schooling, “Digital Twins in Infrastructure” (2023)
+
+- **Bibliographic anchor:** *International Journal of Construction Management*, 23(7), 1254–1263.
+- **Use in manuscript:** digital twins as bounded infrastructure modeling and maintenance tools.
+- **Status:** [E] [M]
+- **Supports:** digital representations can support forecasting, maintenance, optimization, and planning, but definitions, maturity, uncertainty, and implementation practices remain uneven.
+- **Used mainly in:** Chapter 13.
+
+### Carlos Kamienski et al., “Smart Water Management Platform” (2019)
+
+- **Bibliographic anchor:** *Sensors*, 19(2), 276. DOI `10.3390/s19020276`.
+- **Use in manuscript:** precision irrigation as an existing example of sensor-mediated resource coordination.
+- **Status:** [E] [M] [V]
+- **Supports:** IoT-based irrigation pilots can monitor and schedule water use; scalability and integration remain difficult.
+- **Caution:** pilot evidence does not demonstrate democratic legitimacy or general post-money allocation.
+- **Used mainly in:** Chapter 13.
+
 ### Nick Srnicek and Alex Williams, *Inventing the Future* (2015)
 
 - **Use in manuscript:** automation, post-work, and political strategy.
@@ -459,6 +484,14 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Use in manuscript:** broadened security beyond military force.
 - **Status:** [E]
 - **Supports:** societal, economic, environmental, and political dimensions of security.
+- **Used mainly in:** Chapter 15.
+
+### Erica Chenoweth and Maria J. Stephan, *Why Civil Resistance Works* (2011)
+
+- **Use in manuscript:** civil resistance and nonviolent defense as security capabilities.
+- **Status:** [E] [M] [V]
+- **Supports:** nonviolent campaigns have often outperformed violent campaigns in achieving stated goals, partly through broad participation and loyalty shifts.
+- **Caution:** does not prove nonviolence can stop every invasion, atrocity, or occupying force; outcomes depend on context and organization.
 - **Used mainly in:** Chapter 15.
 
 ### Daniel H. Deudney, *Bounding Power* (2007)
@@ -495,13 +528,45 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Caution:** implementation cost, quality, local variation, and state capacity remain unresolved.
 - **Used mainly in:** Chapters 16, 18.
 
+### Gianpaolo Baiocchi, *Militants and Citizens* (2005)
+
+- **Use in manuscript:** Porto Alegre participatory budgeting as a precedent for democratic allocation.
+- **Status:** [E] [M] [V]
+- **Supports:** participatory institutions can reshape access to government and public priorities under favorable political conditions.
+- **Caution:** transferability is limited; outcomes depend on political power, civil-society organization, implementation design, and durability of support.
+- **Used mainly in:** Chapters 10, 18.
+
+### Steven C. Bourassa, “Community Land Trusts and Housing Affordability” (2007)
+
+- **Use in manuscript:** community land trusts as long-term affordability institutions.
+- **Status:** [P] [M] [V]
+- **Supports:** separating land ownership from housing ownership can preserve affordability and retain subsidy value.
+- **Caution:** scale, financing, governance capacity, household wealth tradeoffs, and comparison with other housing policies require local evaluation.
+- **Used mainly in:** Chapter 18.
+
+### Sharryn Kasmir, *The Myth of Mondragon* (1996)
+
+- **Use in manuscript:** counterweight to idealized cooperative-case claims.
+- **Status:** [M] [C] [V]
+- **Supports:** even celebrated cooperative institutions contain labor conflict, hierarchy, ideology, and pressure from surrounding capitalist markets.
+- **Caution:** one critical ethnography should not be treated as a complete evaluation of Mondragon, but it prevents romanticization.
+- **Used mainly in:** Chapter 18.
+
+### Tanith C. Rose et al., “The Mental Health and Wellbeing Impact of a Community Wealth Building Programme in England” (2023)
+
+- **Bibliographic anchor:** *The Lancet Public Health*, 8. DOI `10.1016/S2468-2667(23)00059-2`.
+- **Use in manuscript:** empirical evaluation of community wealth building in Preston.
+- **Status:** [M] [V]
+- **Supports:** community wealth building was associated with improvements in some wellbeing, wage, and mental-health indicators in one city during the study period.
+- **Caution:** one place-based study cannot prove general effectiveness; causality, mechanism, durability, and transferability require further evaluation.
+- **Used mainly in:** Chapters 16, 18.
+
 ### Community wealth-building literature and practice
 
 - **Use in manuscript:** anchor institutions, local ownership, employee conversion, land trusts.
 - **Status:** [P] [M]
 - **Supports:** local ownership can recirculate value and build community capability.
-- **Caution:** localism alone does not solve macroeconomic inequality, ecological constraint, or national power concentration.
-- **Needed action:** add precise case-study sources and evaluation literature.
+- **Caution:** localism alone does not solve macroeconomic inequality, ecological constraint, or national power concentration. Preston provides encouraging but place-specific evidence; it is not proof of general transferability.
 - **Used mainly in:** Chapters 16, 18.
 
 ---
@@ -510,14 +575,14 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 
 The next audit pass should prioritize these claim clusters:
 
-1. **Mycorrhizal-network claims:** ensure all forest/mycelium language reflects Karst et al.'s critique and avoids unsupported generalization. Status: urgent because the machine-economy metaphor depends on it. [M] [C]
-2. **Machine coordination:** find empirical literature on smart grids, automated logistics, industrial control, water allocation, and digital twins. Current manuscript is conceptually coherent but under-sourced. [S]
-3. **Universal basic services and rights floors:** compare cash, services, vouchers, in-kind provision, and commons provision. [P]
-4. **Cooperative enterprise performance:** add evidence on resilience, productivity, distribution, failure, financing, and scaling constraints. [M]
-5. **Community land trusts and public banking:** add case studies with outcomes, not just advocacy literature. [P]
-6. **Participatory budgeting and citizens' assemblies:** add systematic evaluations and implementation constraints. [M]
-7. **Natural-capital accounting and ecosystem-service payments:** add evidence of greenwashing, offset failure, additionality, permanence, and leakage. [M]
-8. **Security:** add literature on civil resistance, nonviolent defense, climate-conflict uncertainty, cyber operations, and infrastructure resilience. [M]
+1. **Mycorrhizal-network claims:** Karst et al. is now integrated, but all future forest/mycelium language must continue to avoid unsupported generalization. [M] [C]
+2. **Machine coordination:** initial empirical anchors are now present for demand response, digital twins, and precision irrigation. The next pass needs deeper literature on logistics optimization, industrial control, automated rationing, incentive compatibility, and cyber-physical security. [S]
+3. **Universal basic services and rights floors:** compare cash, services, vouchers, in-kind provision, and commons provision across cost, dignity, access, administrative burden, and political durability. [P]
+4. **Cooperative enterprise performance:** Kasmir now provides a counterweight, but the manuscript still needs systematic evidence on productivity, resilience, wage distribution, governance quality, failure, financing, and scaling constraints. [M]
+5. **Community land trusts and public banking:** Bourassa now anchors CLTs; the next pass needs comparative housing evaluations and credible public-banking evidence. [P]
+6. **Participatory budgeting and citizens' assemblies:** Baiocchi now anchors Porto Alegre; add systematic reviews and implementation constraints across contexts. [M]
+7. **Natural-capital accounting and ecosystem-service payments:** add evidence of greenwashing, offset failure, additionality, permanence, leakage, and indigenous/community rights impacts. [M]
+8. **Security:** Chenoweth and Stephan now anchor civil resistance; add climate-conflict uncertainty, cyber operations, infrastructure resilience, and nonviolent civilian defense literature. [M]
 9. **Culture:** replace broad claims about narrative power with more precise evidence on framing, media effects, collective memory, and cultural evolution. [M]
 10. **Measurement:** compare plural-dashboard approaches with composite indices and evaluate capture risks empirically. [P]
 

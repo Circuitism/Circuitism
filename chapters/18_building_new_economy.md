@@ -197,8 +197,8 @@ A regenerative civilization is not declared. It is assembled.
 
 ### Evidence anchors and tensions
 
-- **Established:** cooperatives, land trusts, commons governance, public investment, participatory budgeting, community wealth institutions, and open-source production have real-world precedents.
-- **Mixed / contested:** these forms show wide variation in durability, inclusion, financial performance, scalability, and resistance to capture. Legal form alone does not guarantee democratic practice or ecological regeneration.
+- **Established:** cooperatives, land trusts, commons governance, public investment, participatory budgeting, community wealth institutions, and open-source production have real-world precedents. Mondragon, Porto Alegre, community land trusts, Preston's community wealth-building program, and open-source infrastructure all demonstrate that non-conventional institutions can operate at meaningful scale.
+- **Mixed / contested:** these forms show wide variation in durability, inclusion, financial performance, scalability, and resistance to capture. Kasmir's critique of Mondragon, evaluations of community land trusts, Baiocchi's account of Porto Alegre, and Rose and colleagues' study of Preston all warn against treating precedent as proof. Legal form alone does not guarantee democratic practice or ecological regeneration.
 - **Plausible mechanism:** federated institutions can combine local feedback with shared infrastructure, finance, bargaining power, and learning. This is a composition hypothesis requiring pilot evaluation.
 - **Normative commitment:** dignity, democratic voice, ecological responsibility, privacy, and protection from concentrated control should guide institutional design.
 - **Central tension:** institutions designed for diffuse long-term value must still survive within a hostile financial environment. The answer is not purity or capitulation, but federated capability combined with structural reform.

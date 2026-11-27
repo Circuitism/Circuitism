@@ -89,6 +89,8 @@ Culture shapes institutions, but institutions also shape culture. Cooperative ow
 
 This is why cultural transformation cannot be separated from material transition. We do not first change consciousness and then change systems, nor the reverse. They co-evolve.
 
+The allocation stack is therefore also a cultural architecture. Rights floors teach whether dignity is conditional. Commons reciprocity teaches whether responsibility is shared or extracted. Democratic missions teach whether collective action is legitimate. Bounded markets teach what kinds of appetite are rewarded. Machine coordination teaches whether technology serves life or administers it. Institutions reproduce meaning through daily operation.
+
 ## The culture conclusion
 
 A regenerative civilization must be imaginable before it can be built. Art and culture expand that imagination, but their work is not only inspirational. They help societies grieve what is ending, confront what has been hidden, preserve what must not be forgotten, and rehearse forms of life that do not yet fully exist.

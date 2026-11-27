@@ -95,6 +95,8 @@ Circuitist responses include:
 
 Automation should not be measured only by labor cost removed. It should be judged by whether it increases human agency and collective regenerative capacity.
 
+This is the technological precondition for legitimate machine coordination. The machine layer can reduce routine scarcity-management labor only when ownership is broad enough, rights floors are strong enough, privacy is protected, and democratic institutions retain control over objectives. Otherwise automation does not liberate the circuit; it concentrates command over it.
+
 ## The technologist as institutional actor
 
 Technologists are not merely solving puzzles. They are participating in the design of social power. A regenerative technology culture therefore requires new professional norms:

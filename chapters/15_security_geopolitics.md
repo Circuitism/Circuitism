@@ -157,6 +157,8 @@ The outer circuit matters. Even the most beautiful local commons can be crushed 
 
 Circuitist security is therefore defensive resilience without domination: distributed capacity, constrained force, ecological preparation, plural information systems, protected rights, arms control, and polycentric peace institutions.
 
+Security also protects the conditions under which the allocation stack can function. Rights floors are meaningless under siege or institutional collapse. Commons reciprocity cannot survive uncontrolled violence. Democratic missions require territorial and infrastructural continuity. Bounded markets depend on enforceable rights. Machine coordination is impossible when sensors, grids, networks, and ledgers are captured or destroyed. Defense is therefore circuit protection, but it must remain accountable to the civilization it protects.
+
 A civilization cannot regenerate what it cannot defend. Neither can it remain worth defending if defense destroys its freedom.
 
 ### Evidence anchors and tensions

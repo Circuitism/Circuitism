@@ -99,6 +99,8 @@ A living civilization needs governance that can learn faster than its problems c
 
 Circuitist governance is therefore a balancing architecture: polycentric but coordinated, adaptive but rights-constrained, expert-informed but democratically accountable, transparent about power but protective of vulnerable people.
 
+This is the governance system required by the allocation stack. Rights floors need constitutional enforcement. Commons reciprocity needs legitimate boundaries and appeal. Democratic missions need accountable priority-setting. Bounded markets need anti-monopoly and ecological constraint. Machine coordination needs constitutional limits and operational oversight. Without governance capable of composing those layers, the stack becomes either technocratic automation or a collage of disconnected reforms.
+
 Its central promise is not perfect agreement. It is a civilization capable of correcting itself before disagreement hardens into collapse.
 
 ### Evidence anchors and tensions

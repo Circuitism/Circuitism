@@ -64,6 +64,8 @@ A Circuitist mission framework adds several disciplines:
 
 Innovation should be ambitious, but ambition without feedback becomes hubris.
 
+Mission innovation is where democratic missions most visibly interact with bounded markets and commons reciprocity. Public institutions can define direction and share risk; enterprises can experiment and execute; commons can preserve knowledge and maintenance capacity. The allocation question is therefore inseparable from the innovation question: whoever controls funding, ownership, standards, and data helps decide which futures become technically real.
+
 ## Sandboxes, pilots, and protected niches
 
 Transformative institutions rarely emerge fully formed. They need protected niches where new practices can be tested without being crushed by incumbent rules or scaled before they are understood.

@@ -90,6 +90,8 @@ The greatest danger is not simply that the old system resists the new. It is tha
 
 Circuitism must therefore institutionalize humility. Every pilot needs dissent channels. Every metric needs audit. Every leader needs limits. Every emergency measure needs expiry. Every commons needs appeal. Every technological intervention needs accountability. Every victory needs maintenance.
 
+The allocation stack can fail in characteristic ways. Rights floors can become punitive bureaucracy. Commons reciprocity can become local domination. Democratic missions can become technocratic spectacle. Bounded markets can re-concentrate ownership. Machine coordination can become automated command. Anti-collapse design is therefore not a separate layer of the theory. It is the continuous immune function of every allocation layer.
+
 The transition will not be saved by purity, speed, or faith. It will be saved—if it is saved—by correction.
 
 ### Evidence anchors and tensions

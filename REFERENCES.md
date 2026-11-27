@@ -89,20 +89,28 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 - Bastani, Aaron. (2019). *Fully Automated Luxury Communism: A Manifesto*. Verso.
 - Beer, Stafford. (1972). *Brain of the Firm*. Herder and Herder.
+- Broo, D. G., and Jennifer Schooling. (2023). “Digital Twins in Infrastructure: Definitions, Current Practices, Challenges and Strategies.” *International Journal of Construction Management*, 23(7), 1254–1263.
 - Hayek, Friedrich A. (1945). “The Use of Knowledge in Society.” *American Economic Review*.
+- Kamienski, Carlos, et al. (2019). “Smart Water Management Platform: IoT-Based Precision Irrigation for Agriculture.” *Sensors*, 19(2), 276.
 - Medina, Eden. (2011). *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile*. MIT Press.
+- Parrish, Bryony, Phil Heptonstall, Robert Gross, and Benjamin K. Sovacool. (2020). “A Systematic Review of Motivations, Enablers and Barriers for Consumer Engagement with Residential Demand Response.” *Energy Policy*, 138, 111221.
 - Srnicek, Nick, and Alex Williams. (2015). *Inventing the Future: Postcapitalism and a World Without Work*. Verso.
 
 ## Security, geopolitics, and infrastructural power
 
 - Buzan, Barry. (1991). *People, States and Fear: An Agenda for International Security Studies in the Post-Cold War Era*. Lynne Rienner.
+- Chenoweth, Erica, and Maria J. Stephan. (2011). *Why Civil Resistance Works: The Strategic Logic of Nonviolent Conflict*. Columbia University Press.
 - Deudney, Daniel H. (2007). *Bounding Power: Republican Security Theory from the Polis to the Global Village*. Princeton University Press.
 - Farrell, Henry, and Abraham L. Newman. (2019). “Weaponized Interdependence: How Global Economic Networks Shape State Coercion.” *International Security*.
 - Schelling, Thomas C. (1966). *Arms and Influence*. Yale University Press.
 
 ## Transition design and public provisioning
 
+- Baiocchi, Gianpaolo. (2005). *Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre*. Stanford University Press.
+- Bourassa, Steven C. (2007). “Community Land Trusts and Housing Affordability.” Lincoln Institute of Land Policy.
+- Kasmir, Sharryn. (1996). *The Myth of Mondragon: Cooperatives, Politics, and Working-Class Life in a Basque Town*. SUNY Press.
 - Portes, Jonathan, Howard Reed, and Andrew Percy. (2017). *Social Prosperity for the Future: A Proposal for Universal Basic Services*. UCL Institute for Global Prosperity.
+- Rose, Tanith C., et al. (2023). “The Mental Health and Wellbeing Impact of a Community Wealth Building Programme in England: A Difference-in-Differences Study.” *The Lancet Public Health*, 8, e403–e410.
 - Wright, Erik Olin. (2010). *Envisioning Real Utopias*. Verso.
 
 ## Culture, meaning, and transition

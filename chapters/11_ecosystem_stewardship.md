@@ -108,6 +108,8 @@ The living world is not scenery. It is the infrastructure of every possible futu
 
 Circuitist stewardship aligns ecological constraint with human dignity. It treats repair as productive work, ecological thresholds as binding constraints, bioregions as governance realities, and nature as both practical foundation and more-than-human presence. It does not ask markets alone to save ecosystems. It builds institutions in which ecological reality has standing, data, guardians, rights, and economic consequence.
 
+Within the allocation stack, ecosystems cannot be left to bounded markets alone. Minimum ecological flows belong inside rights-like constraints. Watersheds and habitats often require commons reciprocity and bioregional governance. Restoration is a democratic mission. Some ecosystem services may use bounded payments, but only within hard limits. Machine coordination can support sensing and verification, never substitute for ecological or democratic judgment.
+
 ### Evidence anchors and tensions
 
 - **Established:** human economies depend on ecosystem functions; multiple planetary boundaries are under severe pressure; ecological degradation can create nonlinear and long-lasting harm.
