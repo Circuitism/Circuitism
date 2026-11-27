@@ -57,6 +57,8 @@ A serious ecological dashboard includes:
 
 Measurement should combine satellite data, field sensors, scientific surveys, indigenous and local knowledge, and citizen science. Data should be public wherever possible, while protecting sensitive species, sacred knowledge, and community privacy.
 
+Threshold estimates are not exact prophecies. They are risk judgments under uncertainty. A boundary should therefore be governed through precaution and continual revision rather than treated as a precise line below which everything is safe and above which collapse is certain.
+
 ## Natural capital accounting without total commodification
 
 Natural capital accounting can expose costs hidden by conventional economics. If a company degrades a wetland, depletes an aquifer, or emits pollution while reporting profit, the accounts are incomplete. Shadow prices, ecosystem-service valuation, natural-capital balance sheets, and full-cost accounting can help decision-makers see tradeoffs.
@@ -108,7 +110,11 @@ Circuitist stewardship aligns ecological constraint with human dignity. It treat
 
 ### Evidence anchors and tensions
 
-Planetary-boundary research, ecological economics, natural capital accounting, and commons governance provide the foundation. The central tension is valuation: failing to value ecosystems makes them invisible, but reducing them to prices can legitimate their destruction. Circuitism resolves this through plural accounting, hard ecological constraints, legal standing, and democratic stewardship.
+- **Established:** human economies depend on ecosystem functions; multiple planetary boundaries are under severe pressure; ecological degradation can create nonlinear and long-lasting harm.
+- **Mixed / contested:** ecosystem-service valuation, biodiversity offsets, carbon offsets, and payment-for-ecosystem-service programs have highly variable outcomes. Additionality, permanence, leakage, verification, and local rights are persistent problems.
+- **Plausible mechanism:** legal standing, bioregional institutions, stewardship finance, and hard constraints can make ecological feedback consequential inside economic decisions.
+- **Normative commitment:** ecosystems and species are not reducible to their usefulness to humans; some damage is not legitimately compensable.
+- **Counterweight:** failing to value ecosystems makes them invisible, but reducing them to prices can legitimate their destruction. Circuitism resolves this through plural accounting, hard ecological constraints, legal standing, and democratic stewardship—not through a single valuation method.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

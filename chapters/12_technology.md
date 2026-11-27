@@ -2,7 +2,7 @@
 
 Technology is never just a tool waiting neutrally for use. Infrastructure shapes what is easy, visible, profitable, and possible. A rail network, a database schema, a social platform, a passport system, and an AI model all encode assumptions about who can act, who can be watched, who owns the means of coordination, and whose knowledge counts.
 
-Artificial intelligence intensifies this reality. AI is not a separate deity descending on civilization. It is a sociotechnical system built from minerals, energy, labor, data, institutions, capital, and ideology. It can amplify perception, coordination, and care. It can also amplify extraction, surveillance, manipulation, and centralized control. The question is not whether AI is good or bad. The question is: **good for whom, under whose control, within which constraints, and measured by what consequences?**
+Artificial intelligence intensifies this reality. AI is not a separate deity descending on civilization. It is a sociotechnical system built from minerals, energy, labor, data, institutions, capital, and ideology. It can amplify perception, coordination, and care. It can also amplify extraction, surveillance, manipulation, and centralized control. Some harms are already documented; many benefits remain prospective, unevenly distributed, or dependent on institutional redesign. The question is not whether AI is good or bad. The question is: **good for whom, under whose control, within which constraints, and measured by what consequences?**
 
 ## From techno-solutionism to sociotechnical design
 
@@ -116,7 +116,11 @@ Circuitism does not reject advanced technology. It demands that power embedded i
 
 ### Evidence anchors and tensions
 
-Benkler shows the potential of networked commons production; Zuboff and Eubanks document surveillance and automated inequality; public-interest technology and platform-cooperative movements offer alternatives. The central tension is capability versus control: the same technical systems can liberate or dominate depending on ownership, governance, rights, and deployment context.
+- **Established:** digital platforms and automated decision systems can intensify surveillance, discrimination, exclusion, monopoly power, and behavioral manipulation. Eubanks, Zuboff, O'Neil, and empirical platform research provide strong warnings.
+- **Mixed / contested:** the benefits and risks of open-weight AI, federated learning, data trusts, public compute, and cooperative digital infrastructure remain context-dependent and immature.
+- **Plausible mechanism:** ownership, interoperability, privacy, audit, worker participation, and affected-community governance can alter whether technical capability becomes shared agency or concentrated control.
+- **Normative commitment:** consequential systems must preserve human accountability, rights, contestability, privacy, and repair.
+- **Counterweight:** technical capability is ambivalent. Decentralization can distribute power or distribute harm; openness can democratize capability or accelerate misuse. Governance must match capability and context rather than rely on technological ideology.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

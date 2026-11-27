@@ -13,7 +13,7 @@ Labor is the application of human capability to transform conditions. That trans
 - **Regenerative labor** increases future capacity: restoring soil, strengthening trust, building public knowledge, improving health, mentoring, creating resilient infrastructure.
 - **Destructive labor** actively weakens critical systems, even when it is legal, profitable, or technically sophisticated.
 
-These categories are not permanent identities of occupations. The same job can contain different mixtures depending on incentives and constraints. A nurse can regenerate health within a system that burns out nurses. A software engineer can strengthen public infrastructure or design addiction machinery. The important question is not occupational status but systemic effect.
+These categories are not permanent identities of occupations, nor are they objective measurements that can be applied without judgment. They are analytical lenses. The same job can contain different mixtures depending on incentives, ownership, constraints, and how boundaries are drawn. A nurse can regenerate health within a system that burns out nurses. A software engineer can strengthen public infrastructure or design addiction machinery. The important question is not occupational status but systemic effect—and that effect is often contested, delayed, and difficult to measure.
 
 ## The invisible foundation
 
@@ -96,7 +96,11 @@ The goal is an economy in which the most reliable way to prosper is also a credi
 
 ### Evidence anchors and tensions
 
-Care-economy research, ecological accounting, labor sociology, and cooperative-enterprise studies all support a broader account of contribution. The central tension is commodification: making invisible labor visible can protect it, but pricing every act of care can distort relationships. Circuitism must support contribution financially and institutionally without reducing persons to productivity units.
+- **Established:** unpaid and underpaid care is economically essential and systematically undervalued. Folbre, Tronto, Waring, labor sociology, and feminist economics provide central anchors.
+- **Mixed / contested:** cooperative ownership, care credits, public employment, and complementary currencies show varied outcomes depending on finance, legal support, scale, governance quality, and labor-market context.
+- **Plausible mechanism:** plural value accounting can redirect status and resources toward maintenance, care, restoration, and long-term capability—but only if measurement governance prevents capture.
+- **Normative commitment:** human dignity and access to essentials must not depend on measurable contribution.
+- **Central tension:** making invisible labor visible can protect it, but pricing every act of care can distort relationships. Circuitism must support contribution financially and institutionally without reducing persons to productivity units.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

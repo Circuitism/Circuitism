@@ -31,7 +31,7 @@ Useful mechanisms include:
 - **community benefit councils** for infrastructure, data, land, and ecological decisions;
 - **intergenerational advocates** with standing to represent future generations in defined decisions.
 
-Each mechanism has failure modes. Participatory processes can be dominated by those with time and confidence. Citizens' assemblies can be manipulated by framing. Liquid delegation can concentrate influence in charismatic brokers. Sortition can lack accountability if isolated from institutions. The answer is not to reject experimentation but to combine mechanisms with transparency, representation safeguards, appeal, and evaluation.
+Each mechanism has failure modes. Participatory processes can be dominated by those with time and confidence. Citizens' assemblies can be manipulated by framing. Liquid delegation can concentrate influence in charismatic brokers. Sortition can lack accountability if isolated from institutions. The evidence base is also uneven: some mechanisms have substantial pilot experience, while others remain mostly theoretical or digitally immature. The answer is not to reject experimentation but to combine mechanisms with transparency, representation safeguards, appeal, independent evaluation, and a clear account of which decisions they are competent to govern.
 
 ## Weighted voice: dangerous but sometimes unavoidable
 
@@ -103,7 +103,11 @@ Its central promise is not perfect agreement. It is a civilization capable of co
 
 ### Evidence anchors and tensions
 
-Ostrom's polycentric governance research, democratic innovations literature, liquid democracy analysis, and Hanson's futarchy proposal all inform this chapter. The central tension is between epistemic performance and political equality. Circuitism must use knowledge without converting citizenship into a ranked credential.
+- **Established:** polycentric institutions can govern complex common-pool problems; no single scale is adequate for all decisions; democratic innovations can improve inclusion or deliberation under particular conditions.
+- **Mixed / contested:** participatory budgeting, sortition, citizens' assemblies, liquid delegation, and prediction markets have uneven evidence and context-dependent performance. Futarchy remains a speculative institutional proposal rather than an established democratic technology.
+- **Plausible mechanism:** separating constitutional, expert, affected-interest, custodial, and operational voice can preserve political equality while recognizing differentiated knowledge and stakes.
+- **Normative commitment:** every person subject to collective power has standing to contest it; citizenship must not become a ranked credential.
+- **Counterweight:** epistemic performance and political equality can conflict. Circuitism must use knowledge without converting governance into rule by experts, markets, or credentialed participants.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

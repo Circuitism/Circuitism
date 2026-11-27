@@ -20,7 +20,7 @@ The question is not simply “money or no money.” It is which monetary functio
 
 ## Money creation is governance
 
-Modern money is a hybrid public-private system. States define legal tender, levy taxes, and anchor currency systems. Banks create much of the money supply through lending. Central banks influence liquidity, interest rates, and systemic stability. Financial markets allocate credit across firms, households, governments, and speculative assets.
+Modern money is a hybrid public-private system. States define legal tender, levy taxes, and anchor currency systems. In many modern economies, banks create most broad money through lending, subject to capital, liquidity, regulatory, interest-rate, creditworthiness, and central-bank constraints. Central banks influence liquidity, interest rates, and systemic stability. Financial markets allocate credit across firms, households, governments, and speculative assets.
 
 This means money creation is not a neutral technical event. It is a governance decision embedded in institutions. When credit flows toward housing speculation, monopoly consolidation, fossil fuel extraction, or financial leverage, the circuit is being shaped. When public institutions invest in care, ecological repair, resilient infrastructure, and broad productive capability, the circuit is also being shaped.
 
@@ -45,9 +45,9 @@ The key question is not whether ownership exists. Complex societies need enforce
 
 ## Rent, monopoly, and unearned control
 
-Profit is often narrated as the reward for innovation or risk. Sometimes it is. But much modern wealth arises from **rent**: income derived from control over scarce access rather than creation of new value.
+Profit is often narrated as the reward for innovation or risk. Sometimes it is. But modern economies also generate **rent**: income derived from control over scarce access rather than from a proportional contribution to new value. The term must be used carefully. In technical economics, rent can mean payment above the amount required to keep a factor of production in its current use. In political economy, it often refers more broadly to income sustained by monopoly, exclusion, legal privilege, positional scarcity, or control of a chokepoint. Circuitism uses the second, institutional meaning—but it does not assume that every payment to ownership, expertise, risk, or coordination is automatically rent.
 
-Examples include:
+Examples of rent-like control include:
 
 - land appreciation produced by community investment but captured by absentee owners;
 - monopoly platform fees enabled by network lock-in;
@@ -141,7 +141,11 @@ Circuitism therefore places money and ownership at the center of regeneration. I
 
 ### Evidence anchors and tensions
 
-Useful anchors include Polanyi on money and markets as institutions, Graeber on debt, McLeay and colleagues on modern money creation, Mazzucato on value extraction, Piketty on wealth concentration, and historical work on slavery, colonialism, gendered labor, and primitive accumulation by Williams, Rodney, Federici, and Beckert. The central tension is allocation: money compresses information and enables coordination, but it also obscures power and non-market value. Replacing money without replacing its coordination functions would produce failure; preserving it unchanged preserves extraction.
+- **Established:** modern money creation is a hybrid public-private process; banks create most broad money through lending; ownership distributes legally enforceable powers; wealth and control over productive assets are highly concentrated in many economies. McLeay et al., Piketty, and historical scholarship provide anchors.
+- **Mixed / contested:** economists and historians disagree over how to classify rent, exploitation, value creation, and the precise causal weight of slavery, colonialism, enclosure, and patriarchal labor regimes in capitalist development. Graeber and Federici are important but contested interpretive sources.
+- **Plausible mechanism:** unbundling monetary functions and broadening ownership can reduce chokepoint control by distributing the power to create credit, govern assets, receive surplus, and enforce claims. This must be tested in specific institutional forms.
+- **Normative commitment:** repair, democratic control of credit, protection from predatory debt, and constraints on rent are treated as requirements of legitimacy, not optional charity.
+- **Counterweight:** money compresses information and enables coordination among strangers. Replacing money without replacing its coordination functions would produce failure; preserving it unchanged preserves extraction.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

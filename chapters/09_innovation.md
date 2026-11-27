@@ -22,11 +22,13 @@ Some innovations are technological. Many are institutional, financial, social, e
 
 ## The innovation pipeline is political
 
-Innovation is often narrated as the work of isolated inventors. In reality it emerges from ecosystems: public research, education, infrastructure, finance, migration, regulation, users, maintenance workers, and cultural imagination. The smartphone depended on publicly funded research as well as private engineering. The internet emerged through public institutions and open protocols before becoming enclosed by platform monopolies.
+Innovation is often narrated as the work of isolated inventors. In reality it emerges from ecosystems: public research, education, infrastructure, finance, migration, regulation, users, maintenance workers, and cultural imagination. The smartphone integrated key component technologies with roots in publicly funded research as well as private engineering, design, manufacturing, and market coordination. The internet emerged through public institutions, research networks, and open protocols before large parts of its application layer became enclosed by platform monopolies.
 
 Because innovation is collective, its governance is political. Who funds research? Who owns the result? Who can use it? Who controls the standards? Who is exposed to risk? Which problems attract investment and which are neglected?
 
 The current system directs enormous talent toward advertising optimization, financial extraction, addictive engagement, and marginal convenience for affluent consumers—not because these are humanity's most urgent needs, but because they match existing ownership and reward structures.
+
+The mechanism is directional selection. Research agendas follow funding availability, expected appropriability, career incentives, procurement demand, infrastructure access, and the legal ability to exclude others. When short-term monetizable attention is easier to capture than diffuse ecological benefit, talent flows toward attention capture. Changing innovation therefore requires changing the opportunity structure—not merely exhorting innovators to be more ethical.
 
 ## Open knowledge and the problem of enclosure
 
@@ -99,7 +101,11 @@ The innovator becomes a systems steward: not because invention must be timid, bu
 
 ### Evidence anchors and tensions
 
-Mariana Mazzucato's work demonstrates the public foundations and mission potential of innovation; open-source and platform-cooperative research shows alternatives to enclosure; O'Neil and Zuboff warn how technical systems can amplify extraction and inequality. The central tension is diffusion versus control: broad access accelerates learning, but some innovations can cause harm when released indiscriminately. Governance must distinguish knowledge types, risk levels, and contexts rather than applying one ideology of openness or secrecy.
+- **Established:** major innovation systems depend on public research, collective infrastructure, user knowledge, and private enterprise in combination. Mazzucato's work documents the public role in innovation; open-source practice demonstrates non-market production at scale.
+- **Mixed / contested:** mission-oriented policy, prizes, patents, regulatory sandboxes, and platform cooperatives have uneven records. Success depends on governance, financing, evaluation, market structure, and implementation capacity.
+- **Plausible mechanism:** changing funding, ownership, procurement, liability, and interoperability rules can redirect innovation toward regenerative capability.
+- **Normative commitment:** innovation should be judged by systemic capability and consequence, not novelty or disruption alone.
+- **Counterweight:** broad diffusion accelerates learning, but some knowledge and technologies create misuse risks. Governance must distinguish knowledge types, risk levels, and contexts rather than applying one ideology of openness or secrecy.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 
