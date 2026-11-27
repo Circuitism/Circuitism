@@ -748,6 +748,50 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Caution:** pilot evidence does not demonstrate democratic legitimacy or general post-money allocation.
 - **Used mainly in:** Chapter 13.
 
+### Atila Abdulkadiroğlu, Parag A. Pathak, and Alvin E. Roth, New York City high-school matching studies (2005–2009)
+
+- **Bibliographic anchors:** “The New York City High School Match,” *American Economic Review*, 95(2), 364–367, DOI `10.1257/000282805774670167`; “Strategy-Proofness versus Efficiency in Matching with Indifferences: Redesigning the NYC High School Match,” *American Economic Review*, 99(5), 1954–1978, DOI `10.1257/aer.99.5.1954`.
+- **Use in manuscript:** direct evidence that mechanism design can improve large non-money allocation while preserving explicit value tradeoffs.
+- **Status:** [E] [M] [V]
+- **Supports:** the redesigned deferred-acceptance system reduced assignments to schools nowhere on student preference lists from roughly 30,000 under the older congested process to about 3,000 in its first year; subsequent analysis quantified tradeoffs among strategy-proofness, stability, and efficiency using student preference data.
+- **Caution:** school matching is a bounded allocation problem with public authority, formal preferences, and relatively well-defined capacities; it is not evidence for whole-economy machine allocation.
+- **Used mainly in:** Chapter 13.
+
+### Sumit Mohan et al., “Outcomes for Patients With a Deceased Donor Kidney Offer in the New Allocation System” (2025)
+
+- **Bibliographic anchor:** *Kidney International Reports*, 10(4), 1111–1121. DOI `10.1016/j.ekir.2025.01.021`.
+- **Use in manuscript:** high-stakes algorithmic allocation evidence and warning about confusing match-run throughput with final outcomes.
+- **Status:** [E] [M] [V]
+- **Supports:** among 249,145 incident waitlisted adults, 180,039 received at least one kidney offer; 37.7 percent received a deceased-donor transplant and 7.4 percent died waiting. Median time to first offer fell from 20 days in 2015 to 5 days in 2022, while total generated offers rose from about 7.9 million to 29.3 million, indicating severe placement inefficiency.
+- **Caution:** observational descriptive evidence in a changing clinical and policy environment; it does not isolate one causal algorithmic feature.
+- **Used mainly in:** Chapter 13.
+
+### Matthew Harding and Carlos Lamarche, “Empowering Consumers Through Data and Smart Technology” (2016)
+
+- **Bibliographic anchor:** *Journal of Policy Analysis and Management*, 35(4), 906–931. DOI `10.1002/pam.21928`.
+- **Use in manuscript:** randomized field evidence for automated residential demand response.
+- **Status:** [E] [M] [V]
+- **Supports:** informed households with smart thermostats reduced consumption during peak periods by up to 48 percent while shifting substantial demand to off-peak hours; responses varied by demographics, weather, and usage distribution.
+- **Caution:** peak-period reduction is not total energy conservation; heterogeneity, comfort, health, household capacity, and willingness to delegate control matter.
+- **Used mainly in:** Chapter 13.
+
+### Haiyan Liu and Roy Brouwer, “What Is the Future of Water Quality Trading?” (2023)
+
+- **Bibliographic anchor:** *Contemporary Economic Policy*, 41(1), 194–217. DOI `10.1111/coep.12583`.
+- **Use in manuscript:** empirical caution for scoped ecological-credit systems.
+- **Status:** [E] [M] [V]
+- **Supports:** across more than four decades of water-quality-trading programs, many schemes have limited trading volume, thin participation, high monitoring and enforcement costs, and no single universal success or failure factor.
+- **Used mainly in:** Chapter 13.
+
+### Kurt Stephenson and Leonard Shabman, “Can Water Quality Trading Fix the Agricultural Nonpoint Source Problem?” (2017)
+
+- **Bibliographic anchor:** *Annual Review of Resource Economics*, 9, 95–116. DOI `10.1146/annurev-resource-100516-053639`.
+- **Use in manuscript:** structural limits of nutrient and ecological credit trading.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** agricultural nonpoint-source participation in prevailing water-quality-trading programs is unlikely to make more than a limited contribution to overall pollutant-load reduction; stronger regulation and redesigned incentives are necessary.
+- **Importance:** counterweight to claims that digitized ecological credits can substitute for enforceable environmental obligations.
+- **Used mainly in:** Chapters 11, 13.
+
 ### Keith Stouffer et al., *Guide to Operational Technology (OT) Security*, NIST SP 800-82 Rev. 3 (2023)
 
 - **Bibliographic anchor:** NIST Special Publication 800-82r3. DOI `10.6028/NIST.SP.800-82r3`.
@@ -1321,7 +1365,7 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 The next audit pass should prioritize these claim clusters:
 
 1. **Mycorrhizal-network claims:** Karst et al. is now integrated, but all future forest/mycelium language must continue to avoid unsupported generalization. [M] [C]
-2. **Machine coordination:** mechanism design, operational-technology security, algorithmic-allocation fairness, oracle dependence, smart-meter privacy, mutual credit, and Robodebt failure evidence are now integrated. The next pass still needs logistics optimization, industrial-control performance, automated rationing case studies, empirical scoped ecological-credit pilots, and privacy-preserving implementation cost analysis. [S]
+2. **Machine coordination:** mechanism design, operational-technology security, algorithmic-allocation fairness, oracle dependence, smart-meter privacy, mutual credit, Robodebt failure evidence, school matching, organ allocation, automated demand response, and water-quality-trading counterweights are now integrated. The next pass still needs publicly auditable logistics optimization cases, industrial-control performance evidence, direct empirical scoped ecological-credit pilots beyond pollution trading, privacy-preserving implementation cost analysis, and head-to-head comparison with queues, prices, rations, and human committees. [S]
 3. **Universal basic services and rights floors:** cash, voucher, in-kind, service, and commons modalities are now explicitly compared, with humanitarian cash evidence, UCT meta-analysis, and Kenya UBI evidence integrated. The next pass needs high-income public-service comparisons, housing/healthcare/care-specific evidence, inflation and rent pass-through analysis, administrative-burden research, and political-durability comparisons. [P]
 4. **Cooperative enterprise performance:** employee-ownership and profit-sharing meta-analyses, Uruguayan and Spanish worker-managed-firm evidence, pay-compression/exit counterweights, democratic-enterprise degeneration review, and international cooperative evidence synthesis are now integrated. The next pass still needs contemporary cross-national conversion evidence, financing-instrument comparisons, member versus nonmember outcomes, racial and gender inclusion, governance-quality measures, failure autopsies, platform cooperatives, and supply-chain/subsidiary democracy in federations. [M]
 5. **Community land trusts and public banking:** Bourassa, Davis and Stokes, and Griffith-Jones and Ocampo now anchor the discussion; the next pass needs comparative housing evaluations, tenant-centered evidence, racial-equity analysis, and clearer separation between municipal public banks and national development banks. [P]

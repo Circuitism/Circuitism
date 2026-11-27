@@ -92,7 +92,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 10 Governance | 3 | 2 | 3 | 3 | 3 | Needs systematic evidence on implementation rates, cherry-picking, reversal, representativeness after non-response, and long-run distributive effects |
 | 11 Ecosystem Stewardship | 3 | 2 | 3 | 2 | 3 | Needs deeper empirical treatment of offsets, ecosystem-service payments, and rights-of-nature cases |
 | 12 Technology & AI | 3 | 3 | 3 | 3 | 3 | Needs independent model evaluation, long-run labor/distribution outcomes, data-center lifecycle accounting, open-weight security evidence, and enforcement-capacity comparisons |
-| 13 Machine Economies | 2 | 2 | 3 | 2 | 3 | Highest speculative load; needs bounded pilots, logistics cases, automated-rationing evidence, and implementation-cost analysis |
+| 13 Machine Economies | 3 | 3 | 3 | 3 | 3 | Highest speculative load remains; needs direct scoped ecological-credit pilots, logistics case evidence, implementation-cost analysis, and comparative evaluation against simpler allocation rules |
 | 14 Culture & Art | 3 | 2 | 3 | 2 | 3 | Needs longitudinal causal evidence on whether cultural institutions sustain behavior change across diverse publics |
 | 15 Security & Geopolitics | 3 | 2 | 3 | 2 | 3 | Needs concrete civil-defense doctrine, cyber-incident cases, military-emissions accounting, recovery prioritization, and comparative civilian-defense institutions |
 | 16 Transition Paths | 2 | 2 | 3 | 3 | 3 | Needs jurisdiction-specific sequencing evidence, implementation-rate comparisons, and long-run outcome evaluation |
@@ -105,7 +105,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 1. **The weakest evidence zones are now machine economies, sectoral energy-transition implementation, ownership scaling infrastructure, AI enforcement and lifecycle evaluation, and jurisdiction-specific implementation.** These should receive priority in the next research pass.
 2. **The strongest conceptual architecture is boundary clarity.** Most chapters now distinguish established evidence, mixed evidence, plausible mechanisms, speculative hypotheses, normative commitments, and metaphors.
 3. **The next coherence bottleneck is implementation realism.** The manuscript knows what it wants institutionally, but it still needs detailed pilots, case comparisons, legal constraints, financing structures, and evaluation criteria.
-4. **The machine-economy chapter is now properly bounded but remains a research program.** It must not be read as a validated theory of post-money allocation.
+4. **The machine-economy chapter is now properly bounded and grounded in live allocation cases, but it remains a research program.** School matching, organ allocation, demand response, mutual credit, and water-quality trading demonstrate components and failure modes; none validates post-money allocation at whole-economy scale.
 
 ## Second deepening pass — targeted weak zones
 
@@ -199,6 +199,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Reassessed scores:** Chapter 12 ES **3** (from 2), MS **3** (from 2), BC **3**, IR **3** (from 2), CI **3**.
 - **Residual gap:** independent model-evaluation methods, long-run labor and wage distribution effects, firm-level displacement and task-creation evidence for generative AI, lifecycle water/material/mineral accounting for data centers, comparative enforcement capacity under the EU AI Act, empirical evaluation of NIST adoption, open-weight misuse versus diffusion evidence, public-compute governance cases, and community-controlled data-institution pilots remain incomplete.
 
+## Ninth targeted pass — live machine-allocation evidence
+
+### School matching, organ allocation, automated demand response, and ecological-credit trading
+
+- **Added evidence:** New York City high-school deferred-acceptance implementation and later strategy-proofness/stability/efficiency analysis; United States deceased-donor kidney allocation outcomes and match-run inefficiency evidence; randomized smart-thermostat demand-response evidence; four-decade water-quality-trading review; structural critique of agricultural nonpoint-source trading.
+- **Editorial effect:** Chapter 13 now distinguishes component evidence from whole-system proof. It shows that explicit mechanism design can outperform congested administrative allocation, that high-stakes algorithmic matching is institutionally real, that automated demand response can coordinate physical consumption in favorable contexts, and that ecological credits often fail or remain thin because commodity definition, additionality, transaction costs, monitoring, and baseline regulation are hard. It also adds a key metric warning: faster match generation or more allocation attempts can conceal worsening final outcomes.
+- **Reassessed scores:** Chapter 13 ES **3** (from 2), MS **3** (from 2), BC **3**, IR **3** (from 2), CI **3**.
+- **Residual gap:** direct empirical pilots of scoped ecological resource credits outside pollution trading; logistics optimization case evidence suitable for public audit; implementation-cost analysis of privacy-preserving telemetry; comparisons of programmable allocation with queues, prices, rations, and human committees; failure autopsies of cyber-physical allocation systems; and whole-system democratic-governance evidence remain incomplete.
+
 ## Cross-manuscript claim clusters
 
 ### Cluster A: The allocation stack
@@ -212,10 +221,10 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 ### Cluster B: Post-money machine coordination
 
 - **Status:** [S] [P] [C]
-- **Current strength:** carefully bounded and politically aware.
-- **Evidence problem:** direct evidence for comprehensive post-money allocation is weak; existing systems are narrower.
-- **Correct treatment:** frame as experimental direction in bounded domains, not inevitable destination.
-- **Needed:** direct pilots of scoped resource credits, logistics optimization cases, oracle design, privacy-preserving telemetry, and comparative failure analysis; mechanism design, operational-technology security, smart-grid security, and algorithmic fairness have now been integrated.
+- **Current strength:** carefully bounded, politically aware, and now grounded in live non-money or cyber-physical allocation cases.
+- **Evidence problem:** direct evidence for comprehensive post-money allocation remains weak; existing systems are narrower, and ecological-credit evidence is often discouraging.
+- **Correct treatment:** frame as experimental direction in bounded domains, not inevitable destination; present school matching, organ allocation, demand response, mutual credit, and water-quality trading as component evidence with distinct failure modes.
+- **Needed:** direct pilots of scoped resource credits, logistics optimization cases, oracle design, privacy-preserving telemetry, implementation-cost analysis, and comparative failure analysis; mechanism design, operational-technology security, smart-grid security, algorithmic fairness, and live allocation-system evidence have now been integrated.
 
 ### Cluster C: Plural measurement
 
@@ -285,4 +294,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Worker-ownership evidence pass completed for performance, survival, employment stability, pay compression, degeneration, and financing constraints
 - [x] Energy evidence pass completed for material scale, decoupling, rebound, EROI boundaries, clean-energy cost decline, and system-integration limits
 - [x] Technology/AI evidence pass completed for task-level productivity, automation displacement, algorithmic proxy bias, deliberative facilitation, compute concentration, data-center energy, hidden labor, and emerging regulation
+- [x] Machine-allocation evidence pass completed for school matching, organ allocation, automated demand response, mutual credit, and water-quality trading
 - [x] Structural verification completed

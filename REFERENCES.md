@@ -124,21 +124,27 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 - Bastani, Aaron. (2019). *Fully Automated Luxury Communism: A Manifesto*. Verso.
 - Beer, Stafford. (1972). *Brain of the Firm*. Herder and Herder.
+- Abdulkadiroğlu, Atila, Parag A. Pathak, and Alvin E. Roth. (2005). “The New York City High School Match.” *American Economic Review*, 95(2), 364–367. https://doi.org/10.1257/000282805774670167
+- Abdulkadiroğlu, Atila, Parag A. Pathak, and Alvin E. Roth. (2009). “Strategy-Proofness versus Efficiency in Matching with Indifferences: Redesigning the NYC High School Match.” *American Economic Review*, 99(5), 1954–1978. https://doi.org/10.1257/aer.99.5.1954
 - Asghar, Muhammad Rizwan, György Dán, Daniele Miorandi, and Imrich Chlamtac. (2017). “Smart Meter Data Privacy: A Survey.” *IEEE Communications Surveys & Tutorials*, 19(4), 2820–2835.
 - Broo, D. G., and Jennifer Schooling. (2023). “Digital Twins in Infrastructure: Definitions, Current Practices, Challenges and Strategies.” *International Journal of Construction Management*, 23(7), 1254–1263.
 - Chohlas-Wood, Alex, Madison Coots, Sharad Goel, and Julian Nyarko. (2023). “Designing Equitable Algorithms.” *Nature Computational Science*, 3, 601–610.
 - Dini, Paolo, and Alexandros Kioupkiolis. (2019). “The Alter-Politics of Complementary Currencies: The Case of Sardex.” *Cogent Social Sciences*, 5(1), 1646625.
 - Duley, Chanelle, Leonardo Gambacorta, Rodney Garratt, and Priscilla Koo Wilkens. (2023). “The Oracle Problem and the Future of DeFi.” *BIS Bulletin*, 76.
 - Esnaashari, Saba, Jonathan Bright, John Francis, Youmna Hashem, Vincent John Straub, and Deborah Morgan. (2023). “Approaches to the Algorithmic Allocation of Public Resources: A Cross-disciplinary Review.” arXiv:2310.06475.
+- Harding, Matthew, and Carlos Lamarche. (2016). “Empowering Consumers Through Data and Smart Technology: Experimental Evidence on the Consequences of Time-of-Use Electricity Pricing Policies.” *Journal of Policy Analysis and Management*, 35(4), 906–931. https://doi.org/10.1002/pam.21928
 - Hayek, Friedrich A. (1945). “The Use of Knowledge in Society.” *American Economic Review*.
 - Hurwicz, Leonid, Eric Maskin, and Roger Myerson. (2007). Mechanism-design theory, Nobel Prize in Economic Sciences. See Nobel Prize Committee, “The Prize in Economic Sciences 2007.”
 - Kamienski, Carlos, et al. (2019). “Smart Water Management Platform: IoT-Based Precision Irrigation for Agriculture.” *Sensors*, 19(2), 276.
 - Levy, Karen, Kyla E. Chasalow, and Sarah Riley. (2021). “Algorithms and Decision-Making in the Public Sector.” *Annual Review of Law and Social Science*, 17, 309–334.
+- Liu, Haiyan, and Roy Brouwer. (2023). “What Is the Future of Water Quality Trading?” *Contemporary Economic Policy*, 41(1), 194–217. https://doi.org/10.1111/coep.12583
 - Medina, Eden. (2011). *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile*. MIT Press.
+- Mohan, Sumit, Miko Yu, Lindsey M. Maclay, Joel T. Adler, Anne M. Huml, Jesse D. Schold, and S. Ali Husain. (2025). “Outcomes for Patients With a Deceased Donor Kidney Offer in the New Allocation System.” *Kidney International Reports*, 10(4), 1111–1121. https://doi.org/10.1016/j.ekir.2025.01.021
 - Parrish, Bryony, Phil Heptonstall, Robert Gross, and Benjamin K. Sovacool. (2020). “A Systematic Review of Motivations, Enablers and Barriers for Consumer Engagement with Residential Demand Response.” *Energy Policy*, 138, 111221.
 - Reyns, Ariane, Marek Hudon, and Koen Schoors. (2025). “For Better or for Worse: How Mutual Credit Systems Bolster Resilience of Small Firms.” *Journal of Economic Behavior & Organization*, 230, 106861.
 - Royal Commission into the Robodebt Scheme. (2023). *Report of the Royal Commission into the Robodebt Scheme*. Commonwealth of Australia.
 - Srnicek, Nick, and Alex Williams. (2015). *Inventing the Future: Postcapitalism and a World Without Work*. Verso.
+- Stephenson, Kurt, and Leonard Shabman. (2017). “Can Water Quality Trading Fix the Agricultural Nonpoint Source Problem?” *Annual Review of Resource Economics*, 9, 95–116. https://doi.org/10.1146/annurev-resource-100516-053639
 - Stouffer, Keith, et al. (2023). *Guide to Operational Technology (OT) Security*. NIST Special Publication 800-82r3.
 - Wang, Wenye, and Zhuo Lu. (2013). “Cyber Security in the Smart Grid: Survey and Challenges.” *Computer Networks*, 57(5), 1344–1371.
 
