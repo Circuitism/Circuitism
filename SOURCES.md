@@ -1008,6 +1008,78 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Caution:** older meta-analysis, heterogeneous measures, possible publication and selection effects; does not prove cooperatives outperform conventional firms in all conditions.
 - **Used mainly in:** Chapters 8, 16, 18.
 
+### Ernest H. O'Boyle, Pankaj C. Patel, and Erik Gonzalez-Mulé, “Employee Ownership and Firm Performance” (2016)
+
+- **Bibliographic anchor:** *Human Resource Management Journal*, 26(4), 425–448. DOI `10.1111/1748-8583.12115`.
+- **Use in manuscript:** meta-analysis of employee ownership and firm performance.
+- **Status:** [E] [M] [V]
+- **Supports:** across 102 samples representing 56,984 firms, employee ownership has a small positive and statistically significant average association with firm performance, with little evidence of publication bias.
+- **Caution:** small average effect; employee ownership often does not entail democratic control, and selection/adoption effects complicate causal interpretation.
+- **Used mainly in:** Chapters 8, 16, 18.
+
+### Hristos Doucouliagos, Patrice Laroche, Douglas L. Kruse, and T. D. Stanley, “Is Profit Sharing Productive?” (2020)
+
+- **Bibliographic anchor:** *British Journal of Industrial Relations*, 58(2), 364–395. DOI `10.1111/bjir.12483`.
+- **Use in manuscript:** updated meta-regression evidence on profit sharing and productivity.
+- **Status:** [E] [M] [V]
+- **Supports:** meta-regression of 355 estimates from 56 studies finds positive average productivity associations, stronger in cooperative firms and where combined with employee participation or capital investment.
+- **Caution:** profit sharing is not ownership or democratic governance by itself; heterogeneity and selection remain important.
+- **Used mainly in:** Chapters 8, 16, 18.
+
+### Gabriel Burdín, “Are Worker-Managed Firms More Likely to Fail Than Conventional Enterprises?” (2014)
+
+- **Bibliographic anchor:** *Industrial and Labor Relations Review*, 67(1), 202–238. DOI `10.1177/001979391406700108`.
+- **Use in manuscript:** survival evidence for worker-managed firms.
+- **Status:** [E] [M] [V]
+- **Supports:** in a long panel of Uruguayan firms, worker-managed firms had about a 29 percent lower hazard of dissolution than conventional firms after controls; greater employment stability appears associated with survival.
+- **Caution:** country-specific evidence; survival is not the same as productivity, worker wellbeing, ecological performance, or inclusive governance.
+- **Used mainly in:** Chapters 8, 16, 18.
+
+### Gabriel Burdín and Andrés Dean, “New Evidence on Wages and Employment in Worker Cooperatives Compared with Capitalist Firms” (2009)
+
+- **Bibliographic anchor:** *Journal of Comparative Economics*, 37(4), 517–533. DOI `10.1016/j.jce.2009.08.001`.
+- **Use in manuscript:** comparative wage and employment adjustment mechanisms.
+- **Status:** [E] [M] [V]
+- **Supports:** Uruguayan worker cooperatives adjusted members' pay more and employment less than conventional firms in response to shocks, indicating a distinctive risk-sharing mechanism.
+- **Caution:** wage flexibility can distribute risk but also expose members to income volatility; findings depend on national labor institutions and cooperative law.
+- **Used mainly in:** Chapters 8, 16, 18.
+
+### Jose Garcia-Louzao, “Employment and Wages over the Business Cycle in Worker-Owned Firms” (2021)
+
+- **Bibliographic anchor:** *British Journal of Industrial Relations*, 59(2), 418–443. DOI `10.1111/bjir.12559`.
+- **Use in manuscript:** business-cycle employment-stability evidence.
+- **Status:** [E] [M] [V]
+- **Supports:** Spanish administrative evidence indicates worker-owned firms adjust employment less over the business cycle than mainstream firms, while wages and working time respond similarly across firm types under shared labor institutions.
+- **Caution:** employment stability is a resilience benefit but not proof of superior productivity, democratic quality, or worker wellbeing in every context.
+- **Used mainly in:** Chapters 8, 16, 18.
+
+### Gabriel Burdín, “Equality Under Threat by the Talented” (2016)
+
+- **Bibliographic anchor:** *Economic Journal*, 126(594), 1372–1403. DOI `10.1111/ecoj.12272`.
+- **Use in manuscript:** counterweight evidence on pay compression and talent retention.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** Uruguayan worker-managed firms redistribute toward lower-paid workers and have compressed pay structures, but high-ability members are more likely to exit—especially where compression is strong and external opportunities are attractive.
+- **Importance:** prevents romantic treatment of equality inside democratic firms; compensation structure is a real governance tradeoff.
+- **Used mainly in:** Chapters 8, 16, 18.
+
+### Christine Unterrainer, Wolfgang G. Weber, Thomas Höge, and Severin Hornung, “Organizational and Psychological Features of Successful Democratic Enterprises” (2022)
+
+- **Bibliographic anchor:** *Frontiers in Psychology*, 13, 947559. DOI `10.3389/fpsyg.2022.947559`.
+- **Use in manuscript:** systematic qualitative review of democratic-enterprise degeneration and regeneration.
+- **Status:** [E] [M] [V]
+- **Supports:** across 77 qualitative studies covering 83 democratic enterprises, 63.5 percent resisted degeneration or regenerated, 27 percent showed mixed degeneration tendencies, and 9.5 percent fully degenerated; the “iron law” framing is too deterministic.
+- **Caution:** qualitative case literature is vulnerable to selection, survivorship, and publication bias; percentages should not be treated as population-level probabilities.
+- **Used mainly in:** Chapters 8, 16, 18.
+
+### Virginie Pérotin, *What Do We Really Know about Worker Co-operatives?* (2016)
+
+- **Bibliographic anchor:** Co-operatives UK research report.
+- **Use in manuscript:** synthesis of international evidence on productivity, survival, employment adjustment, investment, and capital intensity.
+- **Status:** [E] [M] [V]
+- **Supports:** worker cooperatives can survive at least as long as conventional firms, often stabilize employment, and show productivity results at least comparable to conventional firms in several studies; capital-intensity and investment findings vary by institutional context.
+- **Caution:** synthesis published by a cooperative-sector organization rather than a peer-reviewed journal; it is useful as a map of studies but should not be treated as independent confirmation.
+- **Used mainly in:** Chapters 8, 16, 18.
+
 ### John Emmeus Davis and Alice Stokes, *Lands in Trust, Homes That Last* (2009)
 
 - **Bibliographic anchor:** Champlain Housing Trust performance evaluation, Burlington, Vermont.
@@ -1119,7 +1191,7 @@ The next audit pass should prioritize these claim clusters:
 1. **Mycorrhizal-network claims:** Karst et al. is now integrated, but all future forest/mycelium language must continue to avoid unsupported generalization. [M] [C]
 2. **Machine coordination:** mechanism design, operational-technology security, algorithmic-allocation fairness, oracle dependence, smart-meter privacy, mutual credit, and Robodebt failure evidence are now integrated. The next pass still needs logistics optimization, industrial-control performance, automated rationing case studies, empirical scoped ecological-credit pilots, and privacy-preserving implementation cost analysis. [S]
 3. **Universal basic services and rights floors:** cash, voucher, in-kind, service, and commons modalities are now explicitly compared, with humanitarian cash evidence, UCT meta-analysis, and Kenya UBI evidence integrated. The next pass needs high-income public-service comparisons, housing/healthcare/care-specific evidence, inflation and rent pass-through analysis, administrative-burden research, and political-durability comparisons. [P]
-4. **Cooperative enterprise performance:** Doucouliagos now provides a meta-analytic anchor and Kasmir a counterweight, but the manuscript still needs updated systematic evidence on survival, resilience, wage distribution, governance quality, failure, financing, degeneration, and scaling constraints. [M]
+4. **Cooperative enterprise performance:** employee-ownership and profit-sharing meta-analyses, Uruguayan and Spanish worker-managed-firm evidence, pay-compression/exit counterweights, democratic-enterprise degeneration review, and international cooperative evidence synthesis are now integrated. The next pass still needs contemporary cross-national conversion evidence, financing-instrument comparisons, member versus nonmember outcomes, racial and gender inclusion, governance-quality measures, failure autopsies, platform cooperatives, and supply-chain/subsidiary democracy in federations. [M]
 5. **Community land trusts and public banking:** Bourassa, Davis and Stokes, and Griffith-Jones and Ocampo now anchor the discussion; the next pass needs comparative housing evaluations, tenant-centered evidence, racial-equity analysis, and clearer separation between municipal public banks and national development banks. [P]
 6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., Campbell et al., OECD, Jacquet and van der Does, and Caluwaerts et al. now anchor both promise and evidence limits. The next pass needs systematic evidence on implementation rates, cherry-picking by decision-makers, political reversal, public communication quality, participant representativeness after non-response, and long-run distributive effects. [M]
 7. **Natural-capital accounting and ecosystem-service payments:** carbon-credit, biodiversity-offset, PES, and valuation-centrism counterweights are now integrated. The next pass needs indigenous and community tenure impacts, jurisdictional offset design, restoration permanence under climate change, and empirical comparison between regulation, public stewardship finance, and market instruments. [M]

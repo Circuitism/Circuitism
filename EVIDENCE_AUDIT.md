@@ -87,17 +87,17 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 05 Anthropology | 3 | 2 | 3 | 2 | 2 | Needs more precise scaling cases and failure comparisons |
 | 06 Sociology | 2 | 2 | 3 | 2 | 3 | Needs stronger causal evidence on trust, social capital, and institutional performance |
 | 07 Money, Ownership & Power | 2 | 2 | 3 | 2 | 3 | Needs sharper technical classification of rent, credit, ownership, and value extraction |
-| 08 Labor & Value | 2 | 2 | 3 | 2 | 2 | Needs care-measurement and contribution-recognition pilots |
+| 08 Labor & Value | 3 | 2 | 3 | 2 | 3 | Needs care-measurement, contribution-recognition pilots, and contemporary cross-national cooperative-conversion evidence |
 | 09 Innovation | 2 | 2 | 3 | 2 | 2 | Needs comparative evidence on missions, prizes, sandboxes, procurement, and diffusion |
 | 10 Governance | 3 | 2 | 3 | 3 | 3 | Needs systematic evidence on implementation rates, cherry-picking, reversal, representativeness after non-response, and long-run distributive effects |
 | 11 Ecosystem Stewardship | 3 | 2 | 3 | 2 | 3 | Needs deeper empirical treatment of offsets, ecosystem-service payments, and rights-of-nature cases |
 | 12 Technology & AI | 2 | 2 | 3 | 2 | 3 | Needs current technical, labor, energy, and regulatory specificity rather than broad AI framing |
-| 13 Machine Economies | 1 | 2 | 3 | 2 | 3 | Highest speculative load; needs bounded pilots, incentive-compatible design, and security evidence |
+| 13 Machine Economies | 2 | 2 | 3 | 2 | 3 | Highest speculative load; needs bounded pilots, logistics cases, automated-rationing evidence, and implementation-cost analysis |
 | 14 Culture & Art | 3 | 2 | 3 | 2 | 3 | Needs longitudinal causal evidence on whether cultural institutions sustain behavior change across diverse publics |
 | 15 Security & Geopolitics | 3 | 2 | 3 | 2 | 3 | Needs concrete civil-defense doctrine, cyber-incident cases, military-emissions accounting, recovery prioritization, and comparative civilian-defense institutions |
-| 16 Transition Paths | 2 | 2 | 3 | 2 | 2 | Needs comparative transition cases and clearer sequencing evidence |
+| 16 Transition Paths | 2 | 2 | 3 | 3 | 3 | Needs jurisdiction-specific sequencing evidence, implementation-rate comparisons, and long-run outcome evaluation |
 | 17 Collapse Traps | 2 | 2 | 3 | 1 | 2 | Risk heuristics need stronger organizational and historical evidence without becoming deterministic |
-| 18 Building the New Economy | 2 | 2 | 3 | 2 | 2 | Needs jurisdiction-specific legal detail, case evaluation, and pilot scorecards |
+| 18 Building the New Economy | 2 | 2 | 3 | 3 | 3 | Needs jurisdiction-specific legal detail, financing term sheets, case evaluation, and pilot scorecards |
 | Conclusion | — | 2 | 3 | 1 | 2 | Synthesis is honest but depends on the weaker chapters becoming more concrete |
 
 ### Immediate implications
@@ -172,6 +172,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Reassessed scores:** ES **3** (from 2), MS **2**, BC **3**, IR **2**, CI **3**.
 - **Residual gap:** longitudinal causal evidence on whether cultural institutions sustain behavior change across diverse publics; comparative evaluation of cultural-funding models; participatory-memory governance cases; arts access for marginalized communities; non-self-report measures of ritual and collective-gathering effects; and direct institution-culture feedback experiments remain incomplete.
 
+## Sixth targeted pass — worker ownership and cooperative enterprise
+
+### Performance, survival, employment stability, pay compression, degeneration, and finance
+
+- **Added evidence:** meta-analysis of employee ownership across 102 samples and nearly 57,000 firms; meta-regression of 355 profit-sharing estimates; Uruguayan survival and wage/employment-adjustment evidence; Spanish business-cycle administrative evidence; evidence on pay compression and high-ability exit; systematic qualitative review of degeneration and regeneration in democratic enterprises; international synthesis of worker-cooperative evidence.
+- **Editorial effect:** Chapters 8, 16, and 18 now distinguish employee ownership from democratic control; treat employment stability as a resilience mechanism rather than proof of general superiority; name the compensation/retention tradeoff; reject both inevitable-degeneration and romantic-cooperative claims; and identify finance, reserve rules, membership pathways, federation, conversion support, and procurement demand as scaling conditions.
+- **Reassessed scores:** Chapter 8 ES **3** (from 2), MS **2**, BC **3**, IR **2**, CI **3** (from 2). Chapters 16 and 18 remain IR **3** in the targeted-pass assessment because their implementation matrices now include more specific cooperative scaling conditions.
+- **Residual gap:** contemporary cross-national causal evidence on cooperative conversions; financing-instrument comparisons; member versus nonmember outcomes; racial and gender inclusion; governance quality measures; cooperative failure autopsies; platform-cooperative evidence; and supply-chain/subsidiary democracy in federations remain incomplete.
+
 ## Cross-manuscript claim clusters
 
 ### Cluster A: The allocation stack
@@ -204,7 +213,7 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Current strength:** strong theoretical linkage between ownership and power.
 - **Evidence problem:** cooperative and steward-owned forms have mixed performance depending on context and institutional support.
 - **Correct treatment:** avoid implying ownership form alone produces virtue.
-- **Needed:** empirical studies of cooperatives, employee ownership, land trusts, public ownership, platform cooperatives, and failure modes.
+- **Needed:** contemporary cross-national conversion evidence, financing-instrument comparisons, member/nonmember outcomes, racial and gender inclusion, governance-quality measurement, platform cooperatives, failure autopsies, and supply-chain/subsidiary democracy in federations; the core worker-ownership evidence has now been integrated.
 
 ### Cluster E: Biological and ecological analogies
 
@@ -255,4 +264,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Security evidence pass completed for climate-conflict uncertainty, sanctions, cyber operations, infrastructure resilience, and civil-resistance adaptation
 - [x] Measurement evidence pass completed for performance management, target gaming, wellbeing dashboards, SDG implementation, participatory accountability, and quantification power
 - [x] Culture evidence pass completed for arts outcomes, cultural labor, participation inequality, memory institutions, ritual durability, cultural evolution, and arts-led regeneration counterweights
+- [x] Worker-ownership evidence pass completed for performance, survival, employment stability, pay compression, degeneration, and financing constraints
 - [x] Structural verification completed

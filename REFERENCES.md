@@ -148,15 +148,23 @@ This bibliography is not exhaustive. It provides starting points for the major i
 - Barboza, Ricardo, Samuel Pessoa, Fábio Roitman, and Eduardo Pontual Ribeiro. (2023). “What Have We Learned about National Development Banks? Evidence from Brazil.” *Brazilian Journal of Political Economy*, 43(3), 646–669.
 - Bartocci, Luca, Giuseppe Grossi, Sara Giovanna Mauro, and Carol Ebdon. (2023). “The Journey of Participatory Budgeting: A Systematic Literature Review and Future Research Directions.” *International Review of Administrative Sciences*, 89(3), 757–774.
 - Bourassa, Steven C. (2007). “Community Land Trusts and Housing Affordability.” Lincoln Institute of Land Policy.
+- Burdín, Gabriel. (2014). “Are Worker-Managed Firms More Likely to Fail Than Conventional Enterprises? Evidence from Uruguay.” *Industrial and Labor Relations Review*, 67(1), 202–238.
+- Burdín, Gabriel. (2016). “Equality Under Threat by the Talented: Evidence from Worker-Managed Firms.” *Economic Journal*, 126(594), 1372–1403.
+- Burdín, Gabriel, and Andrés Dean. (2009). “New Evidence on Wages and Employment in Worker Cooperatives Compared with Capitalist Firms.” *Journal of Comparative Economics*, 37(4), 517–533.
 - Campbell, Mhairi, Oliver Escobar, Candida Fenton, and Peter Craig. (2018). “The Impact of Participatory Budgeting on Health and Wellbeing: A Scoping Review of Evaluations.” *BMC Public Health*, 18, 822.
 - Crosta, Tommaso, Dean Karlan, Finley Ong, Julius Rüschenpöhler, and Christopher R. Udry. (2024). “Unconditional Cash Transfers: A Bayesian Meta-Analysis of Randomized Evaluations in Low and Middle Income Countries.” NBER Working Paper 32779.
 - Davis, John Emmeus, and Alice Stokes. (2009). *Lands in Trust, Homes That Last: A Performance Evaluation of the Champlain Housing Trust*. Champlain Housing Trust.
 - Doocy, Shannon, and Hannah Tappis. (2017). “Cash-Based Approaches in Humanitarian Emergencies: A Systematic Review.” *Campbell Systematic Reviews*, 13(1), 1–200.
 - Doucouliagos, Chris. (1995). “Worker Participation and Productivity in Labor-Managed and Participatory Capitalist Firms: A Meta-Analysis.” *Industrial and Labor Relations Review*, 49(1), 58–77.
+- Doucouliagos, Hristos, Patrice Laroche, Douglas L. Kruse, and T. D. Stanley. (2020). “Is Profit Sharing Productive? A Meta-Regression Analysis.” *British Journal of Industrial Relations*, 58(2), 364–395.
+- Garcia-Louzao, Jose. (2021). “Employment and Wages over the Business Cycle in Worker-Owned Firms: Evidence from Spain.” *British Journal of Industrial Relations*, 59(2), 418–443.
 - Griffith-Jones, Stephany, and José Antonio Ocampo, eds. (2018). *The Future of National Development Banks*. Oxford University Press.
 - Kasmir, Sharryn. (1996). *The Myth of Mondragon: Cooperatives, Politics, and Working-Class Life in a Basque Town*. SUNY Press.
+- O'Boyle, Ernest H., Pankaj C. Patel, and Erik Gonzalez-Mulé. (2016). “Employee Ownership and Firm Performance: A Meta-Analysis.” *Human Resource Management Journal*, 26(4), 425–448.
+- Pérotin, Virginie. (2016). *What Do We Really Know about Worker Co-operatives?* Co-operatives UK.
 - Portes, Jonathan, Howard Reed, and Andrew Percy. (2017). *Social Prosperity for the Future: A Proposal for Universal Basic Services*. UCL Institute for Global Prosperity.
 - Rose, Tanith C., et al. (2023). “The Mental Health and Wellbeing Impact of a Community Wealth Building Programme in England: A Difference-in-Differences Study.” *The Lancet Public Health*, 8, e403–e410.
+- Unterrainer, Christine, Wolfgang G. Weber, Thomas Höge, and Severin Hornung. (2022). “Organizational and Psychological Features of Successful Democratic Enterprises: A Systematic Review of Qualitative Research.” *Frontiers in Psychology*, 13, 947559.
 - Wright, Erik Olin. (2010). *Envisioning Real Utopias*. Verso.
 
 ## Culture, meaning, and transition
