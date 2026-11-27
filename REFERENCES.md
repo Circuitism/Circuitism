@@ -1,6 +1,6 @@
 # Selected References and Evidence Anchors
 
-This bibliography is not exhaustive. It provides starting points for the major intellectual traditions informing the second draft. Some sources support Circuitist claims directly; others complicate them and should be read as necessary counterweights.
+This bibliography is not exhaustive. It provides starting points for the major intellectual traditions informing the manuscript. Some sources support Circuitist claims directly; others complicate them and should be read as necessary counterweights. For claim-level evidence status, verification notes, and counterweights, see [SOURCES.md](./SOURCES.md).
 
 ## Systems, energy, and ecological economics
 
@@ -14,6 +14,12 @@ This bibliography is not exhaustive. It provides starting points for the major i
 - Rockström, Johan, et al. (2009). “A Safe Operating Space for Humanity.” *Nature*.
 - Sterman, John D. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*. McGraw-Hill.
 - Tainter, Joseph A. (1988). *The Collapse of Complex Societies*. Cambridge University Press.
+
+## Measurement, audit culture, and model capture
+
+- Goodhart, Charles A. E. (1975). “Problems of Monetary Management: The UK Experience.” *Papers in Monetary Economics*, Vol. 1. Reserve Bank of Australia.
+- O'Neil, Cathy. (2016). *Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy*. Crown.
+- Strathern, Marilyn. (1997). “‘Improving Ratings’: Audit in the British University System.” *European Review*, 5(3), 305–321.
 
 ## Commons, gifts, and economic anthropology
 
@@ -38,6 +44,7 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 - Beiler, Kevin J., et al. (2010). “Architecture of the Wood-Wide Web: Rhizopogon spp. Genets Link Multiple Douglas-fir Cohorts.” *New Phytologist*.
 - Hölldobler, Bert, and Edward O. Wilson. (2009). *The Superorganism: The Beauty, Elegance, and Strangeness of Insect Societies*. W. W. Norton.
+- Karst, Justine, Melanie D. Jones, and Jason D. Hoeksema. (2023). “Positive Citation Bias and Overinterpreted Results Lead to Misinformation on Common Mycorrhizal Networks in Forests.” *Nature Ecology & Evolution*.
 - Levin, Simon A. (1999). *Fragile Dominion: Complexity and the Commons*. Perseus.
 - Sheldrake, Merlin. (2020). *Entangled Life: How Fungi Make Our Worlds, Change Our Minds and Shape Our Futures*. Random House.
 - Simard, Suzanne W., et al. (1997). “Net Transfer of Carbon between Ectomycorrhizal Tree Species in the Field.” *Nature*.
@@ -53,13 +60,17 @@ This bibliography is not exhaustive. It provides starting points for the major i
 - Surowiecki, James. (2004). *The Wisdom of Crowds*. Doubleday.
 - Woolley, Anita Williams, et al. (2010). “Evidence for a Collective Intelligence Factor in the Performance of Human Groups.” *Science*.
 
+## Labor, care, and social reproduction
+
+- Folbre, Nancy. (2001). *The Invisible Heart: Economics and Family Values*. New Press.
+- Tronto, Joan C. (1993). *Moral Boundaries: A Political Argument for an Ethic of Care*. Routledge.
+- Waring, Marilyn. (1988). *If Women Counted: A New Feminist Economics*. Harper & Row.
+
 ## Innovation, political economy, and institutional design
 
 - Mazzucato, Mariana. (2013). *The Entrepreneurial State: Debunking Public vs. Private Sector Myths*. Anthem Press.
 - Mazzucato, Mariana. (2021). *Mission Economy: A Moonshot Guide to Changing Capitalism*. Harper Business.
-- O'Neil, Cathy. (2016). *Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy*. Crown.
 - Scholz, Trebor, and Nathan Schneider, eds. (2017). *Ours to Hack and to Own: The Rise of Platform Cooperativism*. OR Books.
-- Wright, Erik Olin. (2010). *Envisioning Real Utopias*. Verso.
 
 ## Governance experiments and their limits
 
@@ -88,6 +99,11 @@ This bibliography is not exhaustive. It provides starting points for the major i
 - Deudney, Daniel H. (2007). *Bounding Power: Republican Security Theory from the Polis to the Global Village*. Princeton University Press.
 - Farrell, Henry, and Abraham L. Newman. (2019). “Weaponized Interdependence: How Global Economic Networks Shape State Coercion.” *International Security*.
 - Schelling, Thomas C. (1966). *Arms and Influence*. Yale University Press.
+
+## Transition design and public provisioning
+
+- Portes, Jonathan, Howard Reed, and Andrew Percy. (2017). *Social Prosperity for the Future: A Proposal for Universal Basic Services*. UCL Institute for Global Prosperity.
+- Wright, Erik Olin. (2010). *Envisioning Real Utopias*. Verso.
 
 ## Culture, meaning, and transition
 

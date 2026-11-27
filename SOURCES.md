@@ -1,0 +1,536 @@
+# Source Register and Evidence Map
+
+This page is the working evidence register for Circuitism. It is intentionally different from [REFERENCES.md](./REFERENCES.md).
+
+- **REFERENCES.md** is the reader-facing bibliography: a curated list of books and papers that inform the book.
+- **SOURCES.md** is the editorial evidence map: it tracks what a source can support, where it is contested, and which manuscript claims depend on it.
+
+The purpose is to prevent decorative citation. A source must not be treated as proof of an entire chapter merely because it is intellectually adjacent to the chapter.
+
+## Evidence status codes
+
+Each source is assigned one or more status codes:
+
+- **[E] Established** — widely established evidence, canonical scholarship, or a well-supported empirical finding.
+- **[M] Mixed / contested** — real evidence exists, but interpretation, magnitude, or generalization is disputed.
+- **[P] Plausible mechanism** — a credible mechanism or design inference that still requires direct testing in Circuitist form.
+- **[S] Speculative / hypothesis** — a forward-looking proposal, synthesis, or extrapolation.
+- **[N] Normative** — a value commitment or design choice, not an empirical proof.
+- **[X] Metaphor / analogy** — useful heuristically, but not literal evidence.
+- **[C] Counterweight** — included because it challenges or constrains a Circuitist claim.
+- **[V] Bibliographically checked** — existence and basic citation details verified during the current audit.
+
+Status codes are provisional. They should improve as the manuscript undergoes expert review.
+
+## Claim-quality rules
+
+1. **Do not convert analogy into evidence.** Biology, electrical circuits, music, and ecology can inspire institutional design, but they do not prove that a policy works.
+2. **Do not convert existence into necessity.** Showing that commons, cooperatives, machine coordination, or participatory governance can work does not prove they always work or scale automatically.
+3. **Do not hide counterweights.** Contested findings should remain visible near the claims they complicate.
+4. **Separate empirical claims from commitments.** “Cooperative ownership can distribute power” is empirical; “ownership should be democratized” is normative.
+5. **Track implementation distance.** A mechanism demonstrated in a small pilot is not automatically validated at national or planetary scale.
+
+---
+
+## 1. Systems, energy, and ecological economics
+
+### Donella H. Meadows, *Thinking in Systems* (2008)
+
+- **Use in manuscript:** stocks, flows, feedback loops, delays, nonlinear system behavior.
+- **Status:** [E] [P]
+- **Supports:** systems vocabulary and the importance of structure, feedback, and delay.
+- **Does not support:** any specific Circuitist institutional proposal by itself.
+- **Used mainly in:** Chapters 0, 2, 3, 17.
+
+### John D. Sterman, *Business Dynamics* (2000)
+
+- **Use in manuscript:** system dynamics, modeling, delays, overshoot, policy resistance.
+- **Status:** [E] [P]
+- **Supports:** formal modeling methods for feedback systems.
+- **Does not support:** claims that social systems can be precisely controlled.
+- **Used mainly in:** Chapters 3, 16, 17.
+
+### Nicholas Georgescu-Roegen, *The Entropy Law and the Economic Process* (1971)
+
+- **Use in manuscript:** thermodynamic constraints on economic production.
+- **Status:** [E] [M]
+- **Supports:** physical throughput and entropy as real constraints neglected by conventional economic models.
+- **Caution:** strong thermodynamic reductionism can obscure institutional and social dynamics if overextended.
+- **Used mainly in:** Chapter 2.
+
+### Herman E. Daly and Joshua Farley, *Ecological Economics* (2011)
+
+- **Use in manuscript:** throughput, scale, allocation, distribution, distinction between growth and development.
+- **Status:** [E]
+- **Supports:** economic subsystem framing, limits to material throughput, steady-state critique.
+- **Tension:** operationalizing optimal scale remains politically and empirically difficult.
+- **Used mainly in:** Chapters 2, 11.
+
+### Katherine Richardson et al., “Earth beyond Six of Nine Planetary Boundaries” (2023)
+
+- **Bibliographic anchor:** *Science Advances*, 9(37), eadh2458. DOI: `10.1126/sciadv.adh2458`.
+- **Use in manuscript:** evidence that multiple Earth-system boundaries are transgressed.
+- **Status:** [E] [M] [V]
+- **Supports:** serious ecological overshoot and systemic Earth risk.
+- **Caution:** planetary-boundary thresholds involve uncertainty and should not be treated as exact civilizational switches.
+- **Used mainly in:** Chapters 2, 11, 15.
+
+### Johan Rockström et al., “A Safe Operating Space for Humanity” (2009)
+
+- **Use in manuscript:** planetary-boundary framework.
+- **Status:** [E] [M]
+- **Supports:** global ecological constraints and nonlinearity.
+- **Caution:** boundary placement and interactions remain debated.
+- **Used mainly in:** Chapters 2, 11.
+
+### Tim Jackson, *Prosperity without Growth* (2017)
+
+- **Use in manuscript:** critique of growth dependency and the possibility of prosperity beyond throughput expansion.
+- **Status:** [E] [N]
+- **Supports:** decoupling critique, wellbeing-oriented prosperity.
+- **Tension:** does not settle how fast or where degrowth/selective contraction should occur.
+- **Used mainly in:** Chapters 2, 11, conclusion.
+
+### Kate Raworth, *Doughnut Economics* (2017)
+
+- **Use in manuscript:** social foundation plus ecological ceiling framing.
+- **Status:** [P] [N]
+- **Supports:** intuitive integration of sufficiency and planetary limits.
+- **Does not support:** detailed institutional design; it is a framing device, not a full implementation theory.
+- **Used mainly in:** Chapters 0, 2, 11, 18.
+
+---
+
+## 2. Mathematics, measurement, and complexity
+
+### Charles Goodhart, “Problems of Monetary Management: The UK Experience” (1975)
+
+- **Original formulation:** “Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes.”
+- **Use in manuscript:** measurement capture and target distortion.
+- **Status:** [E] [V]
+- **Supports:** control pressure can destabilize the statistical relationship being measured.
+- **Caution:** the popular sentence “When a measure becomes a target, it ceases to be a good measure” is commonly attributed to Goodhart but is closer to Marilyn Strathern’s later formulation.
+- **Used mainly in:** Chapters 3, 8, 17 and `MEASUREMENT_FRAMEWORK.md`.
+
+### Marilyn Strathern, “‘Improving Ratings’: Audit in the British University System” (1997)
+
+- **Use in manuscript:** audit culture and the popular formulation of target-driven metric distortion.
+- **Status:** [E] [M]
+- **Supports:** measurement systems reshape behavior and institutional values.
+- **Caution:** higher-education audit is not identical to ecological or economic measurement, but the mechanism generalizes cautiously.
+- **Used mainly in:** Chapters 3, 8, 17.
+
+### Simon A. Levin, *Fragile Dominion* (1999)
+
+- **Use in manuscript:** resilience, complexity, ecological-social interdependence.
+- **Status:** [E] [P]
+- **Supports:** diversity, redundancy, modularity, and adaptive management as resilience principles.
+- **Does not support:** simple biological analogies as political programs.
+- **Used mainly in:** Chapters 3, 4, 11.
+
+### Joseph A. Tainter, *The Collapse of Complex Societies* (1988)
+
+- **Use in manuscript:** complexity costs, diminishing returns, collapse dynamics.
+- **Status:** [E] [M]
+- **Supports:** complexity can become costly and brittle under declining marginal returns.
+- **Caution:** collapse cases are interpretive; avoid deterministic collapse narratives.
+- **Used mainly in:** Chapter 17.
+
+---
+
+## 3. Biology, ecology, and collective behavior
+
+### Justine Karst, Melanie D. Jones, and Jason D. Hoeksema, “Positive Citation Bias and Overinterpreted Results Lead to Misinformation on Common Mycorrhizal Networks in Forests” (2023)
+
+- **Bibliographic anchor:** *Nature Ecology & Evolution* (2023).
+- **Use in manuscript:** caution against overclaiming the “wood wide web.”
+- **Status:** [M] [C] [V]
+- **Supports:** claims about preferential resource transfer, widespread network effects, and plant communication are not as established as popular accounts suggest.
+- **Importance:** this is a necessary counterweight to simplistic forest/mycelium analogies.
+- **Used mainly in:** Chapters 4, 13.
+
+### Suzanne W. Simard et al., “Net Transfer of Carbon between Ectomycorrhizal Tree Species in the Field” (1997)
+
+- **Use in manuscript:** evidence that carbon transfer can occur in ecological networks.
+- **Status:** [E] [M]
+- **Supports:** measured transfer under specific experimental conditions.
+- **Does not support:** generalized claims that forests consciously share resources according to need.
+- **Used mainly in:** Chapter 4.
+
+### Kevin J. Beiler et al., “Architecture of the Wood-Wide Web” (2010)
+
+- **Use in manuscript:** mapping fungal network architecture linking multiple trees.
+- **Status:** [E] [M]
+- **Supports:** real network structure among fungal genets and tree cohorts.
+- **Does not support:** moral claims about cooperation or fairness.
+- **Used mainly in:** Chapters 4, 13.
+
+### Bert Hölldobler and Edward O. Wilson, *The Superorganism* (2009)
+
+- **Use in manuscript:** collective behavior and distributed coordination in social insects.
+- **Status:** [E] [X]
+- **Supports:** decentralized rules can generate complex collective behavior.
+- **Caution:** insect societies cannot be directly mapped onto rights-bearing human societies.
+- **Used mainly in:** Chapter 4.
+
+### Merlin Sheldrake, *Entangled Life* (2020)
+
+- **Use in manuscript:** accessible synthesis of fungal interdependence.
+- **Status:** [P] [X]
+- **Supports:** conceptual significance of fungal relationships and ecological entanglement.
+- **Caution:** popular-science synthesis must be balanced with critical primary literature such as Karst et al.
+- **Used mainly in:** Chapter 4.
+
+---
+
+## 4. Anthropology, money, debt, and commons
+
+### Marcel Mauss, *The Gift* ([1925] 1990)
+
+- **Use in manuscript:** reciprocal obligation, gift exchange, social binding.
+- **Status:** [E] [M]
+- **Supports:** gifts create obligations and relationships; exchange is socially embedded.
+- **Caution:** historical cases should not be romanticized or homogenized.
+- **Used mainly in:** Chapter 5.
+
+### Karl Polanyi, *The Great Transformation* (1944)
+
+- **Use in manuscript:** embedded/disembedded markets, commodification of land/labor/money.
+- **Status:** [E] [M]
+- **Supports:** markets are instituted rather than natural; commodification transforms society.
+- **Caution:** historical interpretations of market emergence remain debated.
+- **Used mainly in:** Chapters 5, 7.
+
+### Elinor Ostrom, *Governing the Commons* (1990)
+
+- **Use in manuscript:** commons governance design principles.
+- **Status:** [E]
+- **Supports:** communities can sustainably govern common-pool resources under identifiable institutional conditions.
+- **Does not support:** the claim that all commons automatically succeed or scale.
+- **Used mainly in:** Chapters 1, 5, 6, 10, 11, 16, 18.
+
+### Elinor Ostrom, “Beyond Markets and States” (2010)
+
+- **Use in manuscript:** polycentric governance.
+- **Status:** [E]
+- **Supports:** multi-level, overlapping institutional arrangements can govern complex systems.
+- **Used mainly in:** Chapters 10, 15, 16.
+
+### David Graeber, *Debt: The First 5,000 Years* (2011)
+
+- **Use in manuscript:** historical anthropology of debt and money.
+- **Status:** [M]
+- **Supports:** debt as moral and political relation, not merely neutral accounting.
+- **Caution:** influential but contested; use as interpretive scholarship rather than settled economic history.
+- **Used mainly in:** Chapters 5, 7.
+
+---
+
+## 5. Political economy, ownership, and extraction
+
+### Michael McLeay, Amar Radia, and Ryland Thomas, “Money Creation in the Modern Economy” (2014)
+
+- **Use in manuscript:** bank lending and modern money creation.
+- **Status:** [E]
+- **Supports:** most broad money in modern economies is created through bank lending; banks are not simple intermediaries of pre-existing deposits.
+- **Used mainly in:** Chapter 7.
+
+### Mariana Mazzucato, *The Value of Everything* (2018)
+
+- **Use in manuscript:** value creation versus value extraction.
+- **Status:** [E] [N]
+- **Supports:** critique of rent-seeking and the need to interrogate what counts as productive value.
+- **Caution:** classification of particular sectors as productive or extractive remains contested.
+- **Used mainly in:** Chapters 7, 8, 9.
+
+### Thomas Piketty, *Capital in the Twenty-First Century* (2014)
+
+- **Use in manuscript:** wealth concentration and the distributional dynamics of capital ownership.
+- **Status:** [E] [M]
+- **Supports:** long-run evidence of concentrated ownership and inequality dynamics.
+- **Caution:** policy implications and exact causal interpretation remain debated.
+- **Used mainly in:** Chapter 7.
+
+### Eric Williams, *Capitalism and Slavery* (1944)
+
+- **Use in manuscript:** slavery and capitalist development.
+- **Status:** [E] [M]
+- **Supports:** slavery and the slave trade were central to the development of Atlantic capitalism.
+- **Caution:** exact magnitude and causal weight remain debated in historiography.
+- **Used mainly in:** Chapter 7.
+
+### Walter Rodney, *How Europe Underdeveloped Africa* (1972)
+
+- **Use in manuscript:** colonial extraction and structural underdevelopment.
+- **Status:** [E] [M]
+- **Supports:** colonial relationships shaped enduring inequalities.
+- **Caution:** use as part of a broader historiography, not a complete account by itself.
+- **Used mainly in:** Chapter 7.
+
+### Sven Beckert, *Empire of Cotton* (2014)
+
+- **Use in manuscript:** global capitalism, coercion, empire, and industrial production.
+- **Status:** [E]
+- **Supports:** industrial capitalism developed through global violence, slavery, land expropriation, and imperial power as well as markets.
+- **Used mainly in:** Chapter 7.
+
+### Silvia Federici, *Caliban and the Witch* (2004)
+
+- **Use in manuscript:** primitive accumulation, gendered labor, and control over reproduction.
+- **Status:** [M] [C]
+- **Supports:** feminist critique of unpaid labor and the violence of capitalist transition.
+- **Caution:** some historical claims are contested; use as critical scholarship rather than neutral consensus.
+- **Used mainly in:** Chapters 7, 8.
+
+---
+
+## 6. Labor, care, and value
+
+### Nancy Folbre, care-economy scholarship
+
+- **Use in manuscript:** unpaid and underpaid care as economic infrastructure.
+- **Status:** [E]
+- **Supports:** care work is economically essential and systematically undervalued.
+- **Needed action:** add precise bibliographic entries during the next reference pass.
+- **Used mainly in:** Chapter 8.
+
+### Joan C. Tronto, *Moral Boundaries* (1993) and later care ethics work
+
+- **Use in manuscript:** care as social and political practice.
+- **Status:** [E] [N]
+- **Supports:** care is central to democratic life and institutionally distributed.
+- **Used mainly in:** Chapter 8.
+
+---
+
+## 7. Innovation, public investment, and knowledge commons
+
+### Mariana Mazzucato, *The Entrepreneurial State* (2013)
+
+- **Use in manuscript:** public investment in innovation systems.
+- **Status:** [E] [M]
+- **Supports:** major technologies often depend on public research and mission-oriented investment.
+- **Caution:** does not imply all public investment succeeds or that private innovation is unimportant.
+- **Used mainly in:** Chapter 9.
+
+### Mariana Mazzucato, *Mission Economy* (2021)
+
+- **Use in manuscript:** mission-oriented innovation.
+- **Status:** [P] [N]
+- **Supports:** public-purpose coordination as an innovation strategy.
+- **Caution:** implementation quality determines whether missions become participatory or technocratic.
+- **Used mainly in:** Chapters 9, 18.
+
+### Yochai Benkler, *The Wealth of Networks* (2006)
+
+- **Use in manuscript:** commons-based peer production and networked information economy.
+- **Status:** [E] [M]
+- **Supports:** non-market digital production can create substantial value.
+- **Caution:** early internet optimism must be corrected by later platform monopolization and surveillance.
+- **Used mainly in:** Chapters 9, 12.
+
+### Trebor Scholz and Nathan Schneider, eds., *Ours to Hack and to Own* (2017)
+
+- **Use in manuscript:** platform cooperativism.
+- **Status:** [P]
+- **Supports:** alternative ownership models for digital platforms.
+- **Caution:** platform cooperatives remain relatively small and face finance, governance, and scaling constraints.
+- **Used mainly in:** Chapters 9, 12, 16, 18.
+
+---
+
+## 8. Governance and democratic innovation
+
+### Christian Blum and Christina Isabel Zuber, “Liquid Democracy” (2016)
+
+- **Use in manuscript:** liquid delegation potentials and problems.
+- **Status:** [E] [M] [V]
+- **Supports:** liquid democracy has theoretical appeal but significant implementation and legitimacy concerns.
+- **Used mainly in:** Chapter 10.
+
+### Robin Hanson, “Shall We Vote on Values, But Bet on Beliefs?” (2013)
+
+- **Use in manuscript:** futarchy as an advisory possibility.
+- **Status:** [S] [M] [V]
+- **Supports:** conceptual separation of democratic ends and predictive means.
+- **Caution:** highly speculative; vulnerable to manipulation, thin markets, measure selection, and plutocratic influence.
+- **Used mainly in:** Chapter 10.
+
+### Hélène Landemore, *Open Democracy* (2020)
+
+- **Use in manuscript:** sortition, participatory institutions, democratic innovation.
+- **Status:** [E] [N]
+- **Supports:** expansion of democratic repertoires beyond elections.
+- **Caution:** institutional performance depends on design, framing, power, and integration.
+- **Used mainly in:** Chapter 10.
+
+### Vincent Ostrom, Charles Tiebout, and Robert Warren, “The Organization of Government in Metropolitan Areas” (1961)
+
+- **Use in manuscript:** polycentric metropolitan governance.
+- **Status:** [E]
+- **Supports:** overlapping governance units can coordinate public goods across complex jurisdictions.
+- **Used mainly in:** Chapter 10.
+
+---
+
+## 9. Technology, AI, data, and surveillance
+
+### Shoshana Zuboff, *The Age of Surveillance Capitalism* (2019)
+
+- **Use in manuscript:** behavioral extraction, surveillance, and platform power.
+- **Status:** [E] [M]
+- **Supports:** critique of behavioral-data accumulation and instrumentalization.
+- **Caution:** some critics dispute aspects of the theoretical framing, but the core power analysis is influential.
+- **Used mainly in:** Chapter 12.
+
+### Virginia Eubanks, *Automating Inequality* (2018)
+
+- **Use in manuscript:** automated welfare systems and algorithmic harm.
+- **Status:** [E]
+- **Supports:** automated decision systems can intensify exclusion and punishment of marginalized populations.
+- **Used mainly in:** Chapters 12, 13.
+
+### Cathy O'Neil, *Weapons of Math Destruction* (2016)
+
+- **Use in manuscript:** opaque scoring systems, feedback loops, metric harm.
+- **Status:** [E] [P]
+- **Supports:** models can scale bias and create destructive feedback.
+- **Caution:** popular synthesis; pair with primary algorithmic-accountability research in later drafts.
+- **Used mainly in:** Chapters 3, 8, 12.
+
+---
+
+## 10. Cybernetics, automation, and machine coordination
+
+### Friedrich A. Hayek, “The Use of Knowledge in Society” (1945)
+
+- **Use in manuscript:** price systems as distributed information compression.
+- **Status:** [E] [C]
+- **Supports:** prices aggregate dispersed knowledge in ways central planners struggle to replicate.
+- **Importance:** essential counterweight to post-money machine coordination claims.
+- **Does not refute:** the possibility that richer digital signals may outperform prices in some bounded domains.
+- **Used mainly in:** Chapter 13.
+
+### Stafford Beer, *Brain of the Firm* (1972)
+
+- **Use in manuscript:** cybernetic coordination, viable systems, adaptive control.
+- **Status:** [P] [M]
+- **Supports:** recursive feedback architecture and operational autonomy concepts.
+- **Caution:** cybernetic management does not resolve political legitimacy.
+- **Used mainly in:** Chapters 3, 13.
+
+### Eden Medina, *Cybernetic Revolutionaries* (2011)
+
+- **Use in manuscript:** Project Cybersyn and the political history of cybernetic socialism.
+- **Status:** [E]
+- **Supports:** ambitious real-time coordination systems are technically possible but institutionally constrained and politically vulnerable.
+- **Used mainly in:** Chapter 13.
+
+### Nick Srnicek and Alex Williams, *Inventing the Future* (2015)
+
+- **Use in manuscript:** automation, post-work, and political strategy.
+- **Status:** [S] [N]
+- **Supports:** automation can reduce necessary labor if institutions distribute productivity gains.
+- **Caution:** technologically optimistic; requires correction through labor, ecological, and ownership analysis.
+- **Used mainly in:** Chapters 12, 13.
+
+### Aaron Bastani, *Fully Automated Luxury Communism* (2019)
+
+- **Use in manuscript:** post-scarcity automation framing.
+- **Status:** [S] [N] [C]
+- **Supports:** ambitious automation/post-scarcity imagination.
+- **Caution:** often under-specifies ecological constraints, ownership, geopolitics, and implementation; use primarily as a contrast.
+- **Used mainly in:** Chapter 13.
+
+---
+
+## 11. Security and geopolitics
+
+### Thomas C. Schelling, *Arms and Influence* (1966)
+
+- **Use in manuscript:** coercion, deterrence, conflict strategy.
+- **Status:** [E]
+- **Supports:** strategic logic of threats and coercion.
+- **Caution:** rational deterrence frameworks can understate accident, misperception, domestic politics, and moral hazard.
+- **Used mainly in:** Chapter 15.
+
+### Barry Buzan, *People, States and Fear* (1991)
+
+- **Use in manuscript:** broadened security beyond military force.
+- **Status:** [E]
+- **Supports:** societal, economic, environmental, and political dimensions of security.
+- **Used mainly in:** Chapter 15.
+
+### Daniel H. Deudney, *Bounding Power* (2007)
+
+- **Use in manuscript:** republican restraint, power, security institutions.
+- **Status:** [E] [N]
+- **Supports:** security requires bounding power, not merely accumulating it.
+- **Used mainly in:** Chapter 15.
+
+### Henry Farrell and Abraham L. Newman, “Weaponized Interdependence” (2019)
+
+- **Use in manuscript:** chokepoint power in global networks.
+- **Status:** [E]
+- **Supports:** central actors can weaponize network position in finance and information systems.
+- **Used mainly in:** Chapter 15.
+
+---
+
+## 12. Transition, real utopias, and implementation
+
+### Erik Olin Wright, *Envisioning Real Utopias* (2010)
+
+- **Use in manuscript:** institutional alternatives, real utopias, social empowerment.
+- **Status:** [E] [N]
+- **Supports:** systematic thinking about feasible alternatives and institutional transformation.
+- **Used mainly in:** Chapters 16, 18.
+
+### Social Prosperity Network / UCL Institute for Global Prosperity, “Social Prosperity for the Future: A Proposal for Universal Basic Services” (2017)
+
+- **Bibliographic anchor:** UCL IGP working paper; DOI `10.14324/000.wp.10080175`.
+- **Use in manuscript:** universal basic services.
+- **Status:** [P] [N] [V]
+- **Supports:** service-based sufficiency as an alternative or complement to cash transfers.
+- **Caution:** implementation cost, quality, local variation, and state capacity remain unresolved.
+- **Used mainly in:** Chapters 16, 18.
+
+### Community wealth-building literature and practice
+
+- **Use in manuscript:** anchor institutions, local ownership, employee conversion, land trusts.
+- **Status:** [P] [M]
+- **Supports:** local ownership can recirculate value and build community capability.
+- **Caution:** localism alone does not solve macroeconomic inequality, ecological constraint, or national power concentration.
+- **Needed action:** add precise case-study sources and evaluation literature.
+- **Used mainly in:** Chapters 16, 18.
+
+---
+
+## Highest-priority verification queue
+
+The next audit pass should prioritize these claim clusters:
+
+1. **Mycorrhizal-network claims:** ensure all forest/mycelium language reflects Karst et al.'s critique and avoids unsupported generalization. Status: urgent because the machine-economy metaphor depends on it. [M] [C]
+2. **Machine coordination:** find empirical literature on smart grids, automated logistics, industrial control, water allocation, and digital twins. Current manuscript is conceptually coherent but under-sourced. [S]
+3. **Universal basic services and rights floors:** compare cash, services, vouchers, in-kind provision, and commons provision. [P]
+4. **Cooperative enterprise performance:** add evidence on resilience, productivity, distribution, failure, financing, and scaling constraints. [M]
+5. **Community land trusts and public banking:** add case studies with outcomes, not just advocacy literature. [P]
+6. **Participatory budgeting and citizens' assemblies:** add systematic evaluations and implementation constraints. [M]
+7. **Natural-capital accounting and ecosystem-service payments:** add evidence of greenwashing, offset failure, additionality, permanence, and leakage. [M]
+8. **Security:** add literature on civil resistance, nonviolent defense, climate-conflict uncertainty, cyber operations, and infrastructure resilience. [M]
+9. **Culture:** replace broad claims about narrative power with more precise evidence on framing, media effects, collective memory, and cultural evolution. [M]
+10. **Measurement:** compare plural-dashboard approaches with composite indices and evaluate capture risks empirically. [P]
+
+## Editorial rule for manuscript chapters
+
+Every chapter should end with an evidence section that makes at least three distinctions explicit:
+
+1. **What is established?**
+2. **What is contested or uncertain?**
+3. **What is a Circuitist hypothesis or normative design choice?**
+
+Where useful, chapters should also state:
+
+4. **What metaphor is being used, and where does it stop being literal?**
+
+This is the minimum standard for the next draft.

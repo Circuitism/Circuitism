@@ -18,17 +18,18 @@ The book's central claim is not that all value is literally energy. It is that e
 
 ## Status
 
-**Second draft in progress.** The first complete draft has been audited and is now undergoing a coherence-and-architecture revision. The revision preserves the central metaphor while making the theory more precise, evidence-aware, and operationally useful.
+**Third-pass evidence and mechanism audit in progress.** The manuscript has already undergone a structural coherence revision; the current pass is tightening evidentiary discipline, separating established findings from contested interpretations, hypotheses, normative commitments, and metaphors.
 
 Current editorial priorities:
 
 - distinguish physical constraints, institutional mechanisms, and meaning systems;
-- replace metaphor-as-proof with explicit mechanisms and caveats;
+- classify claims as established, contested, plausible, speculative, normative, or metaphorical;
+- replace metaphor-as-proof with explicit mechanisms and counterweights;
 - strengthen anti-capture, rights, privacy, and democratic safeguards;
 - make transition pathways more concrete and testable;
-- add evidence anchors, a glossary, and a selected bibliography.
+- maintain a source-level evidence register alongside the reader-facing bibliography.
 
-See [MANIFESTO.md](./MANIFESTO.md) for the distilled position statement, [MANUSCRIPT_AUDIT.md](./MANUSCRIPT_AUDIT.md) for the first-draft diagnosis, [COHERENCE_REVIEW.md](./COHERENCE_REVIEW.md) for the second audit loop, [GLOSSARY.md](./GLOSSARY.md) for working definitions, [MEASUREMENT_FRAMEWORK.md](./MEASUREMENT_FRAMEWORK.md) for operational metrics, and [REFERENCES.md](./REFERENCES.md) for evidence anchors.
+See [MANIFESTO.md](./MANIFESTO.md) for the distilled position statement, [MANUSCRIPT_AUDIT.md](./MANUSCRIPT_AUDIT.md) for the first-draft diagnosis, [COHERENCE_REVIEW.md](./COHERENCE_REVIEW.md) for the second audit loop, [EVIDENCE_AUDIT.md](./EVIDENCE_AUDIT.md) for the third-pass audit method, [SOURCES.md](./SOURCES.md) for the working evidence register, [GLOSSARY.md](./GLOSSARY.md) for working definitions, [MEASUREMENT_FRAMEWORK.md](./MEASUREMENT_FRAMEWORK.md) for operational metrics, and [REFERENCES.md](./REFERENCES.md) for the reader-facing bibliography.
 
 ---
 
