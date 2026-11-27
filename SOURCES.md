@@ -391,6 +391,60 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 
 ## 8. Governance and democratic innovation
 
+### OECD, *Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave* (2020)
+
+- **Bibliographic anchor:** OECD Publishing, Paris, 196 pp. DOI `10.1787/339306da-en`.
+- **Use in manuscript:** comparative evidence on representative deliberative processes, model diversity, good-practice principles, and institutionalization routes.
+- **Status:** [E] [M] [V]
+- **Supports:** 289 documented cases from 1986 to October 2019, with twelve distinct models clustered around informed recommendations, informed opinion, evaluation of ballot measures, and permanent deliberative institutions; deliberative processes are especially suited to values-based dilemmas, complex tradeoffs, and long-term issues; commissioning authorities should publicly commit to response or action and report implementation progress.
+- **Caution:** the database is descriptive and practice-oriented rather than a causal evaluation of democratic outcomes; case selection and implementation quality vary.
+- **Used mainly in:** Chapter 10.
+
+### Ramon van der Does and Vincent Jacquet, “Small-Scale Deliberation and Mass Democracy” (2023)
+
+- **Bibliographic anchor:** *Political Studies*, 71(1), 218–237. DOI `10.1177/00323217211007278`.
+- **Use in manuscript:** systematic review of spillover effects from deliberative minipublics.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** evidence for most spillover effects remains tentative; the review identifies 60 eligible studies published between 1999 and 2018 and finds the relevant body of evidence still small.
+- **Importance:** prevents overclaiming that citizens' assemblies automatically transform mass public trust, legitimacy, engagement, or depolarization.
+- **Used mainly in:** Chapter 10.
+
+### Vincent Jacquet and Ramon van der Does, “The Consequences of Deliberative Minipublics” (2021)
+
+- **Bibliographic anchor:** *Representation*, 57(1), 131–141. DOI `10.1080/00344893.2020.1778513`.
+- **Use in manuscript:** evidence map for individual and policy consequences of minipublics.
+- **Status:** [E] [M] [V]
+- **Supports:** most scholarship studies proximate consequences for participating individuals or immediate policy congruence; more distant consequences for non-participants, elites, and the political system remain under-researched.
+- **Caution:** conceptual synthesis and database overview rather than effect-size meta-analysis.
+- **Used mainly in:** Chapter 10.
+
+### Didier Caluwaerts et al., “Deliberation and Polarization: A Multi-Disciplinary Review” (2023)
+
+- **Bibliographic anchor:** *Frontiers in Political Science*, 5, 1127372. DOI `10.3389/fpos.2023.1127372`.
+- **Use in manuscript:** evidence that deliberation's depolarizing effect depends on design conditions.
+- **Status:** [E] [M] [V]
+- **Supports:** depolarization is more common in deliberative-democratic formats; in the reviewed dataset, 52.2 percent of facilitated studies showed downward polarization trends versus 23.9 percent upward, while 56 percent of non-facilitated studies showed increased polarization versus 16 percent downward.
+- **Caution:** the literature covers heterogeneous communicative encounters, not only citizens' assemblies; results identify conditions rather than guarantee outcomes.
+- **Used mainly in:** Chapter 10.
+
+### James Fishkin, Alice Siu, Larry Diamond, and Norman Bradburn, “Is Deliberation an Antidote to Extreme Partisan Polarization?” (2021)
+
+- **Bibliographic anchor:** *American Political Science Review*, 115(4), 1464–1481. DOI `10.1017/S0003055421000642`.
+- **Use in manuscript:** controlled field evidence from the 2019 America in One Room deliberative poll.
+- **Status:** [E] [M] [V]
+- **Supports:** more than 500 participating voters showed large depolarizing changes in policy attitudes and affective polarization compared with a pre-post control group under a specific deliberative design.
+- **Caution:** one event and one design; deliberative polling is not identical to an authoritative citizens' assembly and does not itself solve implementation or mass-public spillover.
+- **Used mainly in:** Chapter 10.
+
+### Takeuchi Ayano, “A Survey of Methods for Evaluating Mini-Publics” (2021)
+
+- **Bibliographic anchor:** *Asia-Pacific Journal of Regional Science*, 5, 1–19. DOI `10.1007/s41685-020-00183-3`.
+- **Use in manuscript:** evaluation-method limitations in mini-public research.
+- **Status:** [M] [V]
+- **Supports:** a systematic review of 29 evaluation papers found that evaluations mainly focus on deliberation quality and feasibility, methods are not standardized, and independent evaluations are relatively scarce.
+- **Caution:** small literature base and limited scope; use as methodological caution rather than definitive outcome evidence.
+- **Used mainly in:** Chapter 10.
+
 ### Christian Blum and Christina Isabel Zuber, “Liquid Democracy” (2016)
 
 - **Use in manuscript:** liquid delegation potentials and problems.
@@ -855,7 +909,7 @@ The next audit pass should prioritize these claim clusters:
 3. **Universal basic services and rights floors:** cash, voucher, in-kind, service, and commons modalities are now explicitly compared, with humanitarian cash evidence, UCT meta-analysis, and Kenya UBI evidence integrated. The next pass needs high-income public-service comparisons, housing/healthcare/care-specific evidence, inflation and rent pass-through analysis, administrative-burden research, and political-durability comparisons. [P]
 4. **Cooperative enterprise performance:** Doucouliagos now provides a meta-analytic anchor and Kasmir a counterweight, but the manuscript still needs updated systematic evidence on survival, resilience, wage distribution, governance quality, failure, financing, degeneration, and scaling constraints. [M]
 5. **Community land trusts and public banking:** Bourassa, Davis and Stokes, and Griffith-Jones and Ocampo now anchor the discussion; the next pass needs comparative housing evaluations, tenant-centered evidence, racial-equity analysis, and clearer separation between municipal public banks and national development banks. [P]
-6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., and Campbell et al. now anchor both promise and evidence limits; add systematic evidence on citizens' assemblies, implementation rates, political reversal, and long-run redistribution. [M]
+6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., Campbell et al., OECD, Jacquet and van der Does, and Caluwaerts et al. now anchor both promise and evidence limits. The next pass needs systematic evidence on implementation rates, cherry-picking by decision-makers, political reversal, public communication quality, participant representativeness after non-response, and long-run distributive effects. [M]
 7. **Natural-capital accounting and ecosystem-service payments:** carbon-credit, biodiversity-offset, PES, and valuation-centrism counterweights are now integrated. The next pass needs indigenous and community tenure impacts, jurisdictional offset design, restoration permanence under climate change, and empirical comparison between regulation, public stewardship finance, and market instruments. [M]
 8. **Security:** Chenoweth and Stephan now anchor civil resistance; add climate-conflict uncertainty, cyber operations, infrastructure resilience, and nonviolent civilian defense literature. [M]
 9. **Culture:** framing, identity-protective cognition, social norms, synchrony, and screen-time counterweights are now integrated. The next pass still needs evidence on collective memory, cultural institutions, arts funding, cultural evolution, and durable ritual effects outside laboratory settings. [M]

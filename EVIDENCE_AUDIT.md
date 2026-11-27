@@ -89,7 +89,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 07 Money, Ownership & Power | 2 | 2 | 3 | 2 | 3 | Needs sharper technical classification of rent, credit, ownership, and value extraction |
 | 08 Labor & Value | 2 | 2 | 3 | 2 | 2 | Needs care-measurement and contribution-recognition pilots |
 | 09 Innovation | 2 | 2 | 3 | 2 | 2 | Needs comparative evidence on missions, prizes, sandboxes, procurement, and diffusion |
-| 10 Governance | 2 | 2 | 3 | 2 | 3 | Needs systematic evidence on democratic innovations across contexts |
+| 10 Governance | 3 | 2 | 3 | 3 | 3 | Needs systematic evidence on implementation rates, cherry-picking, reversal, representativeness after non-response, and long-run distributive effects |
 | 11 Ecosystem Stewardship | 3 | 2 | 3 | 2 | 3 | Needs deeper empirical treatment of offsets, ecosystem-service payments, and rights-of-nature cases |
 | 12 Technology & AI | 2 | 2 | 3 | 2 | 3 | Needs current technical, labor, energy, and regulatory specificity rather than broad AI framing |
 | 13 Machine Economies | 1 | 2 | 3 | 2 | 3 | Highest speculative load; needs bounded pilots, incentive-compatible design, and security evidence |
@@ -144,6 +144,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Added evidence:** OECD/JRC composite-indicator methodology, including the importance of weighting, normalization, aggregation, uncertainty analysis, sensitivity analysis, and compensability.
 - **Editorial effect:** `MEASUREMENT_FRAMEWORK.md` now explicitly distinguishes non-compensable constraints, domain dashboards, and optional communication indices. It treats aggregation as a constitutional decision about what may be traded and who may interpret compressed evidence.
 - **Residual gap:** the framework still needs empirical comparison of dashboard use in real organizations, participatory evaluation quality, and cases where complexity itself becomes a capture mechanism.
+
+## Third targeted pass — democratic innovation
+
+### Citizens' assemblies and deliberative institutions
+
+- **Added evidence:** OECD comparative database of 289 representative deliberative processes and twelve institutional models; systematic reviews of minipublic consequences and spillover effects; multidisciplinary review of deliberation and polarization; controlled evidence from America in One Room; methodological review of mini-public evaluation.
+- **Editorial effect:** Chapter 10 now distinguishes internal deliberative capacity from external democratic consequence. It treats citizens' assemblies as representative learning organs whose value depends on selection quality, facilitation, evidence access, public communication, authority design, and implementation pathways—not as generic legitimacy machines. It also states that depolarization is design-conditioned and that selective implementation or superficial congruence can manufacture the appearance of impact.
+- **Reassessed scores:** ES **3** (from 2), MS **2**, BC **3**, IR **3** (from 2), CI **3**.
+- **Residual gap:** systematic evidence on implementation rates, cherry-picking by decision-makers, political reversal, participant representativeness after non-response, public communication quality, long-run distributive effects, and permanent-model performance remains incomplete.
 
 ## Cross-manuscript claim clusters
 
@@ -224,4 +233,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Systems and transition chapters 13–18 plus conclusion revised
 - [x] Reference bibliography synchronized with `SOURCES.md`
 - [x] Evidence sections standardized across chapters
+- [x] Democratic-innovation evidence pass completed for citizens' assemblies, deliberative quality, spillover limits, evaluation methods, and implementation pathways
 - [x] Structural verification completed

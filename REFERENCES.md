@@ -80,10 +80,16 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 ## Governance experiments and their limits
 
+- Ayano, Takeuchi. (2021). “A Survey of Methods for Evaluating Mini-Publics.” *Asia-Pacific Journal of Regional Science*, 5, 1–19.
 - Blum, Christian, and Christina Isabel Zuber. (2016). “Liquid Democracy: Potentials, Problems, and Perspectives.” *Journal of Political Philosophy*.
+- Caluwaerts, Didier, Kamil Bernaerts, Rebekka Kesberg, Lien Smets, and Bram Spruyt. (2023). “Deliberation and Polarization: A Multi-Disciplinary Review.” *Frontiers in Political Science*, 5, 1127372.
+- Fishkin, James, Alice Siu, Larry Diamond, and Norman Bradburn. (2021). “Is Deliberation an Antidote to Extreme Partisan Polarization? Reflections on ‘America in One Room.’” *American Political Science Review*, 115(4), 1464–1481.
 - Hanson, Robin. (2013). “Shall We Vote on Values, But Bet on Beliefs?” *Journal of Political Philosophy*.
+- Jacquet, Vincent, and Ramon van der Does. (2021). “The Consequences of Deliberative Minipublics: Systematic Overview, Conceptual Gaps, and New Directions.” *Representation*, 57(1), 131–141.
 - Landemore, Hélène. (2020). *Open Democracy: Reinventing Popular Rule for the Twenty-First Century*. Princeton University Press.
+- OECD. (2020). *Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave*. OECD Publishing.
 - Ostrom, Vincent, Charles M. Tiebout, and Robert Warren. (1961). “The Organization of Government in Metropolitan Areas: A Theoretical Inquiry.” *American Political Science Review*.
+- van der Does, Ramon, and Vincent Jacquet. (2023). “Small-Scale Deliberation and Mass Democracy: A Systematic Review of the Spillover Effects of Deliberative Minipublics.” *Political Studies*, 71(1), 218–237.
 
 ## Technology, infrastructure, and AI
 
