@@ -99,6 +99,48 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Does not support:** detailed institutional design; it is a framing device, not a full implementation theory.
 - **Used mainly in:** Chapters 0, 2, 11, 18.
 
+### Benedict S. Probst et al., “Systematic Assessment of the Achieved Emission Reductions of Carbon Crediting Projects” (2024)
+
+- **Bibliographic anchor:** *Nature Communications*, 15, 9562. DOI `10.1038/s41467-024-53645-z`.
+- **Use in manuscript:** empirical warning about carbon-offset integrity.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** across rigorous studies of 2,346 mitigation projects, less than 16 percent of issued credits in investigated projects were estimated to constitute real emission reductions, with substantial variation by project type.
+- **Caution:** does not mean every credit is worthless; it demonstrates systemic overcrediting risk and the need for fundamental reform or alternative contribution claims.
+- **Used mainly in:** Chapter 11.
+
+### Toby A. Gardner et al., “Biodiversity Offsets and the Challenge of Achieving No Net Loss” (2013)
+
+- **Bibliographic anchor:** *Conservation Biology*, 27(6), 1254–1264. DOI `10.1111/cobi.12118`.
+- **Use in manuscript:** limits of biodiversity offsetting and no-net-loss claims.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** offsets are rarely adequate alone for no-net-loss, and some impacts are too difficult, risky, or impossible to offset; gains must be additional, comparable, durable, and landscape-aware.
+- **Used mainly in:** Chapter 11.
+
+### Jan Börner et al., “The Effectiveness of Payments for Environmental Services” (2017)
+
+- **Bibliographic anchor:** *World Development*, 96, 359–374. DOI `10.1016/j.worlddev.2017.03.020`.
+- **Use in manuscript:** evidence synthesis for payments for ecosystem services.
+- **Status:** [E] [M] [V]
+- **Supports:** PES effectiveness often lags early expectations, but design and contextual determinants of success and failure are increasingly identifiable.
+- **Used mainly in:** Chapter 11.
+
+### Birte Snilsveit et al., “Incentives for Climate Mitigation in the Land Use Sector” (2019)
+
+- **Bibliographic anchor:** *Campbell Systematic Reviews*, 15(3), e1045. DOI `10.1002/cl2.1045`.
+- **Use in manuscript:** environmental and socioeconomic effects of PES in low- and middle-income countries.
+- **Status:** [E] [M] [V]
+- **Supports:** PES may increase household income, reduce deforestation, and improve forest cover, but evidence quality is low or very low and concentrated in a small number of programs; governance, targeting, and implementation context matter.
+- **Used mainly in:** Chapter 11.
+
+### Sylvain Maechler and Valérie Boisvert, “Valuing Nature to Save It?” (2024)
+
+- **Bibliographic anchor:** *Global Environmental Politics*, 24(1), 10–30. DOI `10.1162/glep_a_00734`.
+- **Use in manuscript:** critique of valuation-centrism and natural-capital accounting as conservation panacea.
+- **Status:** [M] [C] [V]
+- **Supports:** economic valuation often remains discursively central despite limited evidence that it delivers conservation outcomes; valuation frames can reinforce capitalist representations of nature and crowd out other ecological relations.
+- **Caution:** this is critical interpretive scholarship; use as counterweight rather than proof that all ecological valuation fails.
+- **Used mainly in:** Chapter 11.
+
 ---
 
 ## 2. Mathematics, measurement, and complexity
@@ -119,6 +161,14 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Supports:** measurement systems reshape behavior and institutional values.
 - **Caution:** higher-education audit is not identical to ecological or economic measurement, but the mechanism generalizes cautiously.
 - **Used mainly in:** Chapters 3, 8, 17.
+
+### OECD and European Commission Joint Research Centre, *Handbook on Constructing Composite Indicators* (2008)
+
+- **Use in manuscript:** design and uncertainty analysis of composite indicators.
+- **Status:** [E] [M] [V]
+- **Supports:** composite indicators require explicit decisions about selection, normalization, weighting, aggregation, missing data, uncertainty, and sensitivity; those decisions can substantially affect rankings and interpretation.
+- **Importance:** supports the Circuitist refusal to collapse non-substitutable ecological and social constraints into a single compensating score.
+- **Used mainly in:** `MEASUREMENT_FRAMEWORK.md`, Chapter 3.
 
 ### Simon A. Levin, *Fragile Dominion* (1999)
 
@@ -738,10 +788,10 @@ The next audit pass should prioritize these claim clusters:
 4. **Cooperative enterprise performance:** Doucouliagos now provides a meta-analytic anchor and Kasmir a counterweight, but the manuscript still needs updated systematic evidence on survival, resilience, wage distribution, governance quality, failure, financing, degeneration, and scaling constraints. [M]
 5. **Community land trusts and public banking:** Bourassa, Davis and Stokes, and Griffith-Jones and Ocampo now anchor the discussion; the next pass needs comparative housing evaluations, tenant-centered evidence, racial-equity analysis, and clearer separation between municipal public banks and national development banks. [P]
 6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., and Campbell et al. now anchor both promise and evidence limits; add systematic evidence on citizens' assemblies, implementation rates, political reversal, and long-run redistribution. [M]
-7. **Natural-capital accounting and ecosystem-service payments:** add evidence of greenwashing, offset failure, additionality, permanence, leakage, and indigenous/community rights impacts. [M]
+7. **Natural-capital accounting and ecosystem-service payments:** carbon-credit, biodiversity-offset, PES, and valuation-centrism counterweights are now integrated. The next pass needs indigenous and community tenure impacts, jurisdictional offset design, restoration permanence under climate change, and empirical comparison between regulation, public stewardship finance, and market instruments. [M]
 8. **Security:** Chenoweth and Stephan now anchor civil resistance; add climate-conflict uncertainty, cyber operations, infrastructure resilience, and nonviolent civilian defense literature. [M]
 9. **Culture:** framing, identity-protective cognition, social norms, synchrony, and screen-time counterweights are now integrated. The next pass still needs evidence on collective memory, cultural institutions, arts funding, cultural evolution, and durable ritual effects outside laboratory settings. [M]
-10. **Measurement:** compare plural-dashboard approaches with composite indices and evaluate capture risks empirically. [P]
+10. **Measurement:** composite-indicator weighting, aggregation, uncertainty, sensitivity, and compensability constraints are now integrated into the framework. The next pass needs empirical comparison of dashboard use in real organizations, participatory evaluation quality, data-capacity costs, and capture cases across public and private measurement systems. [P]
 
 ## Editorial rule for manuscript chapters
 

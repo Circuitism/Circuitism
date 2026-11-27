@@ -17,6 +17,22 @@ The purpose of measurement is not to rank human worth. It is to reveal whether i
 9. **Every metric is provisional.** Indicators require sunset clauses, adversarial review, and periodic democratic revision.
 10. **Privacy scales with vulnerability.** Measurement should not require total behavioral exposure.
 
+## 1a. Composite indices, dashboards, and capture risk
+
+Composite indices are useful because they compress complexity into forms that journalists, policymakers, and publics can compare. That is also their danger. The OECD/JRC handbook on composite indicators emphasizes that indicator selection, normalization, weighting, aggregation, missing-data treatment, and uncertainty analysis are all consequential judgment calls. Linear aggregation usually implies compensability: strong performance in one dimension can offset destruction in another. For Circuitism, that is unacceptable at the level of hard constraints. Biodiversity collapse cannot be compensated by fiscal efficiency. Destitution cannot be offset by innovation output. Legitimacy cannot be treated as a weighted average of consent and coercion.
+
+Plural dashboards avoid some of this substitutability, but they have their own capture modes: cognitive overload, selective attention, inconsistent definitions, dashboard theater, data inequality, and strategic movement of harm into unmeasured categories. A large dashboard can become so complex that only experts can interpret it, recreating technocracy in the name of pluralism.
+
+The operational rule is therefore layered:
+
+1. **Non-compensable constraints** remain outside tradeoff aggregation entirely.
+2. **Domain dashboards** track direction, distribution, uncertainty, and conflict within each critical stock.
+3. **Optional communication indices** may summarize performance only when weights, uncertainty, sensitivity, and disaggregated values are published.
+4. **No automated punishment or essential-resource allocation** may be tied to a composite score without human review and appeal.
+5. **Every aggregation rule must expose what it hides.** If the index cannot show the tradeoffs it compresses, it is not fit for governance.
+
+Measurement design is thus not a choice between one number and infinite numbers. It is a constitutional decision about what may be traded, what may not, and who has authority to interpret the evidence.
+
 ## 2. The measurement grammar
 
 Every indicator should be expressed through six questions:

@@ -4,20 +4,26 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 ## Systems, energy, and ecological economics
 
+- Börner, Jan, Kathy Baylis, Esteve Corbera, Driss Ezzine-de-Blas, Jordi Honey-Rosés, U. Martin Persson, and Sven Wunder. (2017). “The Effectiveness of Payments for Environmental Services.” *World Development*, 96, 359–374.
 - Costanza, Robert, et al. (1997). “The Value of the World’s Ecosystem Services and Natural Capital.” *Nature*.
 - Daly, Herman E., and Joshua Farley. (2011). *Ecological Economics: Principles and Applications*. Island Press.
+- Gardner, Toby A., et al. (2013). “Biodiversity Offsets and the Challenge of Achieving No Net Loss.” *Conservation Biology*, 27(6), 1254–1264.
 - Georgescu-Roegen, Nicholas. (1971). *The Entropy Law and the Economic Process*. Harvard University Press.
 - Jackson, Tim. (2017). *Prosperity without Growth: Foundations for the Economy of Tomorrow*. Routledge.
+- Maechler, Sylvain, and Valérie Boisvert. (2024). “Valuing Nature to Save It? The Centrality of Valuation in the New Spirit of Conservation.” *Global Environmental Politics*, 24(1), 10–30.
 - Meadows, Donella H. (2008). *Thinking in Systems: A Primer*. Chelsea Green.
+- Probst, Benedict S., et al. (2024). “Systematic Assessment of the Achieved Emission Reductions of Carbon Crediting Projects.” *Nature Communications*, 15, 9562.
 - Raworth, Kate. (2017). *Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist*. Chelsea Green.
 - Richardson, Katherine, et al. (2023). “Earth beyond Six of Nine Planetary Boundaries.” *Science Advances*.
 - Rockström, Johan, et al. (2009). “A Safe Operating Space for Humanity.” *Nature*.
+- Snilsveit, Birte, et al. (2019). “Incentives for Climate Mitigation in the Land Use Sector—the Effects of Payment for Environmental Services on Environmental and Socioeconomic Outcomes in Low- and Middle-Income Countries.” *Campbell Systematic Reviews*, 15(3), e1045.
 - Sterman, John D. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*. McGraw-Hill.
 - Tainter, Joseph A. (1988). *The Collapse of Complex Societies*. Cambridge University Press.
 
 ## Measurement, audit culture, and model capture
 
 - Goodhart, Charles A. E. (1975). “Problems of Monetary Management: The UK Experience.” *Papers in Monetary Economics*, Vol. 1. Reserve Bank of Australia.
+- OECD and European Commission Joint Research Centre. (2008). *Handbook on Constructing Composite Indicators: Methodology and User Guide*. OECD Publishing.
 - O'Neil, Cathy. (2016). *Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy*. Crown.
 - Strathern, Marilyn. (1997). “‘Improving Ratings’: Audit in the British University System.” *European Review*, 5(3), 305–321.
 

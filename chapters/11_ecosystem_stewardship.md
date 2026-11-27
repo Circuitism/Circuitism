@@ -72,6 +72,16 @@ But monetary valuation cannot capture all ecological value. Some thresholds shou
 
 Not everything valuable should be for sale.
 
+## Offsets and payments: evidence discipline
+
+The evidence on market-based conservation is weaker than its institutional popularity suggests. A 2024 systematic assessment of rigorous studies covering 2,346 carbon-mitigation projects estimated that less than 16 percent of the carbon credits issued to the investigated projects constituted real emission reductions, with large differences by project type. This does not prove every credit is invalid, but it is a severe warning against treating offset claims as equivalent to emissions reductions. Additionality, conservative baselines, leakage, double counting, reversal risk, verification, and permanence are not technical footnotes. They determine whether the claimed climate benefit exists at all.
+
+Biodiversity offsets face an even deeper substitution problem. Even under strong design, offsets are rarely adequate to achieve no-net-loss by themselves. Some impacts are too uncertain, delayed, ecologically specific, or irreversible to compensate. A created wetland is not automatically the same wetland; a translocated species population is not automatically a living community; a habitat protected in one place does not necessarily replace the evolutionary, cultural, hydrological, and relational specificity of what was destroyed elsewhere.
+
+Payments for ecosystem services occupy a middle position. Systematic reviews suggest they can sometimes increase household income, reduce deforestation, or improve forest cover, but much of the evidence is low or very low quality and concentrated in a small number of programs. Effectiveness depends on targeting, additionality, tenure security, local governance, monitoring, payment level, opportunity cost, and whether participants would have conserved anyway. Strong third-party monitoring and results-based payment design appear important, but greater selectivity can reduce enrollment and political feasibility. Payments can support stewardship; they cannot substitute for rights, regulation, or demand reduction.
+
+The rule is therefore strict: **payment may support stewardship where harm is avoidable, measurable, additional, durable, and legitimately governed; it must not become a license to destroy the irreplaceable.**
+
 ## The steward economy
 
 Ecosystem stewardship must become a durable economic role, not a charitable afterthought. People who restore wetlands, regenerate soil, maintain forests, monitor water, remove invasive species, and rebuild habitat perform essential civilizational labor.
@@ -113,7 +123,7 @@ Within the allocation stack, ecosystems cannot be left to bounded markets alone.
 ### Evidence anchors and tensions
 
 - **Established:** human economies depend on ecosystem functions; multiple planetary boundaries are under severe pressure; ecological degradation can create nonlinear and long-lasting harm.
-- **Mixed / contested:** ecosystem-service valuation, biodiversity offsets, carbon offsets, and payment-for-ecosystem-service programs have highly variable outcomes. Additionality, permanence, leakage, verification, and local rights are persistent problems.
+- **Mixed / contested:** ecosystem-service valuation, biodiversity offsets, carbon offsets, and payment-for-ecosystem-service programs have highly variable outcomes. A systematic assessment of carbon crediting estimated that less than 16 percent of credits issued to studied projects represented real emission reductions. PES reviews find possible income, deforestation, and forest-cover benefits but often low-quality evidence and strong dependence on targeting, monitoring, tenure, and governance. Biodiversity offsets are rarely sufficient alone and some impacts cannot be legitimately offset. Additionality, permanence, leakage, verification, and local rights are persistent problems.
 - **Plausible mechanism:** legal standing, bioregional institutions, stewardship finance, and hard constraints can make ecological feedback consequential inside economic decisions.
 - **Normative commitment:** ecosystems and species are not reducible to their usefulness to humans; some damage is not legitimately compensable.
 - **Counterweight:** failing to value ecosystems makes them invisible, but reducing them to prices can legitimate their destruction. Circuitism resolves this through plural accounting, hard ecological constraints, legal standing, and democratic stewardship—not through a single valuation method.

@@ -107,6 +107,44 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 3. **The next coherence bottleneck is implementation realism.** The manuscript knows what it wants institutionally, but it still needs detailed pilots, case comparisons, legal constraints, financing structures, and evaluation criteria.
 4. **The machine-economy chapter is now properly bounded but remains a research program.** It must not be read as a validated theory of post-money allocation.
 
+## Second deepening pass — targeted weak zones
+
+The follow-up pass addressed the three weakest evidence zones identified above plus ecological market instruments.
+
+### Machine economies
+
+- **Added evidence:** mechanism-design theory on private information and incentive compatibility; NIST operational-technology security guidance; smart-grid cyber-security survey evidence; public-sector algorithmic-decision research; cross-disciplinary review of algorithmic public-resource allocation; research on fairness-constraint tradeoffs.
+- **Editorial effect:** Chapter 13 now treats sensing, incentive design, fairness, security, and contestability as coupled problems. It is no longer sufficient to ask whether machines can optimize; the chapter asks whether actors report truthfully, whether allocation remains legitimate, and whether cyber-physical control can be secured.
+- **Reassessed scores:** ES **2** (from 1), MS **2**, BC **3**, IR **2**, CI **3**.
+- **Residual gap:** direct empirical pilots of scoped, non-speculative resource credits remain rare; logistics optimization, oracle design, privacy-preserving telemetry, and machine-economy failure cases still need deeper treatment.
+
+### Culture and meaning
+
+- **Added evidence:** meta-analysis of political-framing effects; cultural and identity-protective cognition; social-norm boomerang effects in energy conservation; meta-analyses of interpersonal synchrony and prosociality; counterweight evidence that digital-technology/wellbeing associations are small and heterogeneous.
+- **Editorial effect:** Chapter 14 now makes a more precise claim: narrative, ritual, norms, and attention environments matter, but they do not mechanically determine behavior. Framing effects are real but limited; ritual can bond or conform; norm messages can backfire; attention critique must focus on ownership and incentives rather than moral panic.
+- **Reassessed scores:** ES **2** (from 1), MS **2** (from 1), BC **3**, IR **2** (from 1), CI **3** (from 2).
+- **Residual gap:** durable cultural effects outside laboratories, arts funding, collective memory, cultural evolution, and institution-culture feedback still require stronger empirical grounding.
+
+### Transition sequencing and implementation
+
+- **Added evidence:** systematic review of participatory budgeting; scoping review of PB health/wellbeing evaluations; meta-analysis of worker participation and productivity; Champlain Housing Trust performance evaluation; development-bank evidence review; community-wealth-building and cooperative counterweights already present in the first pass.
+- **Editorial effect:** Chapter 16 now contains a comparative case matrix organized by mechanism, evidence, failure mode, and transfer condition. Chapter 18 now contains an implementation evaluation scorecard covering sufficiency, power, ecology, legitimacy, resilience, finance, measurement integrity, privacy/security, learning, and federation.
+- **Reassessed scores:** Chapter 16 ES **2**, MS **2**, BC **3**, IR **3** (from 2), CI **3** (from 2). Chapter 18 ES **2**, MS **2**, BC **3**, IR **3** (from 2), CI **3** (from 2).
+- **Residual gap:** jurisdiction-specific legal design, financing term sheets, municipal procurement detail, racial-equity effects, citizens' assemblies, and long-run outcome comparisons remain undeveloped.
+
+### Ecological market instruments
+
+- **Added evidence:** systematic assessment of carbon-credit achievement; biodiversity no-net-loss constraints; PES effectiveness reviews; critique of valuation-centrism and natural-capital accounting.
+- **Editorial effect:** Chapter 11 now states the central empirical warning directly: a 2024 systematic assessment estimated that less than 16 percent of credits issued to studied carbon-mitigation projects represented real emission reductions. The chapter distinguishes payment-supported stewardship from licenses to destroy the irreplaceable.
+- **Reassessed scores:** ES **3**, MS **2**, BC **3**, IR **2**, CI **3**.
+- **Residual gap:** indigenous and community tenure impacts, jurisdictional offset systems, permanence under climate change, and direct comparison among regulation, public stewardship finance, and market instruments still need deeper evidence.
+
+### Measurement architecture
+
+- **Added evidence:** OECD/JRC composite-indicator methodology, including the importance of weighting, normalization, aggregation, uncertainty analysis, sensitivity analysis, and compensability.
+- **Editorial effect:** `MEASUREMENT_FRAMEWORK.md` now explicitly distinguishes non-compensable constraints, domain dashboards, and optional communication indices. It treats aggregation as a constitutional decision about what may be traded and who may interpret compressed evidence.
+- **Residual gap:** the framework still needs empirical comparison of dashboard use in real organizations, participatory evaluation quality, and cases where complexity itself becomes a capture mechanism.
+
 ## Cross-manuscript claim clusters
 
 ### Cluster A: The allocation stack
@@ -123,7 +161,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 - **Current strength:** carefully bounded and politically aware.
 - **Evidence problem:** direct evidence for comprehensive post-money allocation is weak; existing systems are narrower.
 - **Correct treatment:** frame as experimental direction in bounded domains, not inevitable destination.
-- **Needed:** empirical literature on smart grids, logistics optimization, digital twins, cybernetic planning, automated rationing, and control-system security.
+- **Needed:** direct pilots of scoped resource credits, logistics optimization cases, oracle design, privacy-preserving telemetry, and comparative failure analysis; mechanism design, operational-technology security, smart-grid security, and algorithmic fairness have now been integrated.
 
 ### Cluster C: Plural measurement
 
@@ -131,7 +169,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 - **Current strength:** strong anti-Goodhart logic and operational grammar.
 - **Evidence problem:** plural dashboards can become unmanageable, inconsistent, or captured by complexity.
 - **Correct treatment:** explicitly compare dashboard complexity costs with single-index simplicity.
-- **Needed:** literature on indicator governance, audit culture, composite indices, participatory evaluation, and statistical capture.
+- **Needed:** empirical cases of dashboard use, participatory evaluation, audit capture, and organizational learning; composite-indicator methodology and compensability constraints have now been integrated.
 
 ### Cluster D: Regenerative ownership
 
