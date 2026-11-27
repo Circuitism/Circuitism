@@ -162,15 +162,25 @@ This bibliography is not exhaustive. It provides starting points for the major i
 ## Culture, meaning, and transition
 
 - Amsalem, Eran, and Alon Zoizner. (2022). “Real, but Limited: A Meta-Analytic Assessment of Framing Effects in the Political Domain.” *British Journal of Political Science*, 52(1), 221–237.
+- Balcells, Laia, Valeria Palanza, and Elsa Voytas. (2022). “Do Transitional Justice Museums Persuade Visitors? Evidence from a Field Experiment.” *Journal of Politics*, 84(1), 496–510.
+- Balcells, Laia, and Elsa Voytas. (2025). “The Troubles and Beyond: The Impact of a Museum Exhibit on a Post-Conflict Society.” *American Journal of Political Science*, advance online publication.
+- Clift, Stephen, Kate Phillips, and Stephen Pritchard. (2021). “The Need for Robust Critique of Research on Social and Health Impacts of the Arts.” *Cultural Trends*, 30(5), 442–459.
+- Fancourt, Daisy, and Saoirse Finn. (2019). *What Is the Evidence on the Role of the Arts in Improving Health and Well-Being? A Scoping Review*. WHO Regional Office for Europe, Health Evidence Network synthesis report 67.
+- Fancourt, Daisy, Katey Warran, and Henry Aughterson. (2020). *Evidence Summary for Policy: The Role of Arts in Improving Health and Wellbeing*. Report to the UK Department for Digital, Culture, Media & Sport.
+- Ghosh, Arkadev, Prerna Kundu, Matt Lowe, and Gareth Nellis. (2026). “Creating Cohesive Communities: A Youth Camp Experiment in India.” *Review of Economic Studies*, 93(1), 438–475.
+- Grodach, Carl, Nicole Foster, and James Murdoch. (2018). “Gentrification, Displacement and the Arts: Untangling the Relationship between Arts Industries and Place Change.” *Urban Studies*, 55(4), 807–825.
 - Haraway, Donna J. (2016). *Staying with the Trouble: Making Kin in the Chthulucene*. Duke University Press.
+- Henrich, Joseph. (2016). *The Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter*. Princeton University Press.
 - Kahan, Dan M., Donald Braman, Geoffrey L. Cohen, John Gastil, and Paul Slovic. (2010). “Who Fears the HPV Vaccine, Who Doesn’t, and Why? An Experimental Study of the Mechanisms of Cultural Cognition.” *Law and Human Behavior*, 34, 501–516.
 - Lakoff, George. (2010). “Why it Matters How We Frame the Environment.” *Environmental Communication*.
 - Mogan, Reneeta, Ronald Fischer, and Joseph A. Bulbulia. (2017). “To Be in Synchrony or Not? A Meta-Analysis of Synchrony’s Effects on Behavior, Perception, Cognition and Affect.” *Journal of Experimental Social Psychology*, 72, 13–20.
+- OECD. (2022). *The Culture Fix: Creative People, Places and Industries*. Local Economic and Employment Development (LEED), OECD Publishing.
 - Orben, Amy, and Andrew K. Przybylski. (2019). “The Association between Adolescent Well-Being and Digital Technology Use.” *Nature Human Behaviour*, 3, 173–182.
 - Rennung, Miriam, and Anja S. Göritz. (2016). “Prosocial Consequences of Interpersonal Synchrony: A Meta-Analysis.” *Zeitschrift für Psychologie*, 224(3), 168–189.
 - Schultz, P. Wesley, Jessica M. Nolan, Robert B. Cialdini, Noah J. Goldstein, and Vladas Griskevicius. (2007). “The Constructive, Destructive, and Reconstructive Power of Social Norms.” *Psychological Science*, 18(5), 429–434.
 - Thompson, E. P. (1963). *The Making of the English Working Class*. Victor Gollancz.
 - Tsing, Anna Lowenhaupt. (2015). *The Mushroom at the End of the World: On the Possibility of Life in Capitalist Ruins*. Princeton University Press.
+- Yudkin, Daniel A., Annayah M. B. Prosser, S. Megan Heller, Kateri McRae, Aleksandr Chakroff, and M. J. Crockett. (2022). “Prosocial Correlates of Transformative Experiences at Secular Multi-Day Mass Gatherings.” *Nature Communications*, 13, 2600.
 
 ## How citations should be used in later drafts
 

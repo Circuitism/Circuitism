@@ -93,7 +93,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 11 Ecosystem Stewardship | 3 | 2 | 3 | 2 | 3 | Needs deeper empirical treatment of offsets, ecosystem-service payments, and rights-of-nature cases |
 | 12 Technology & AI | 2 | 2 | 3 | 2 | 3 | Needs current technical, labor, energy, and regulatory specificity rather than broad AI framing |
 | 13 Machine Economies | 1 | 2 | 3 | 2 | 3 | Highest speculative load; needs bounded pilots, incentive-compatible design, and security evidence |
-| 14 Culture & Art | 1 | 1 | 3 | 1 | 2 | Least empirically specific chapter; needs stronger cultural-evidence mechanisms |
+| 14 Culture & Art | 3 | 2 | 3 | 2 | 3 | Needs longitudinal causal evidence on whether cultural institutions sustain behavior change across diverse publics |
 | 15 Security & Geopolitics | 3 | 2 | 3 | 2 | 3 | Needs concrete civil-defense doctrine, cyber-incident cases, military-emissions accounting, recovery prioritization, and comparative civilian-defense institutions |
 | 16 Transition Paths | 2 | 2 | 3 | 2 | 2 | Needs comparative transition cases and clearer sequencing evidence |
 | 17 Collapse Traps | 2 | 2 | 3 | 1 | 2 | Risk heuristics need stronger organizational and historical evidence without becoming deterministic |
@@ -102,7 +102,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 
 ### Immediate implications
 
-1. **The weakest evidence zones are culture, machine economies, and transition sequencing.** These should receive priority in the next research pass.
+1. **The weakest evidence zones are now machine economies, energy/throughput specificity, ownership-enterprise performance, and jurisdiction-specific implementation.** These should receive priority in the next research pass.
 2. **The strongest conceptual architecture is boundary clarity.** Most chapters now distinguish established evidence, mixed evidence, plausible mechanisms, speculative hypotheses, normative commitments, and metaphors.
 3. **The next coherence bottleneck is implementation realism.** The manuscript knows what it wants institutionally, but it still needs detailed pilots, case comparisons, legal constraints, financing structures, and evaluation criteria.
 4. **The machine-economy chapter is now properly bounded but remains a research program.** It must not be read as a validated theory of post-money allocation.
@@ -162,6 +162,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Editorial effect:** Chapter 15 now rejects three simplifying frames: climate determinism, cyberwar catastrophism, and sanctions as costless precision coercion. Security is treated as the preservation of critical capabilities across coupled infrastructural, ecological, informational, organizational, and military systems. Civil resistance is treated as disciplined capability rather than moral exhortation, with explicit attention to authoritarian adaptation.
 - **Reassessed scores:** ES **3** (from 2), MS **2**, BC **3**, IR **2**, CI **3**.
 - **Residual gap:** concrete civil-defense doctrine, cyber-incident case analysis, military emissions accounting, infrastructure recovery prioritization, positive post-conflict repair evidence, and comparative nonviolent civilian-defense institutions remain underdeveloped.
+
+## Fifth targeted pass — culture, memory, and cultural infrastructure
+
+### Arts evidence, collective memory, ritual durability, cultural labor, and cultural evolution
+
+- **Added evidence:** WHO scoping review of arts-health research; DCMS outcome-graded evidence summary; critical review warning that broad arts-health scoping reviews are an unsafe basis for policy; OECD comparative evidence on cultural employment, participation inequality, and public expenditure; field experiments on transitional-justice museums in Chile and Northern Ireland; randomized youth-camp evidence on intergroup cohesion and ritual components; field/longitudinal evidence on transformative experiences at secular mass gatherings; neighborhood evidence on arts-gentrification relationships; cultural-evolution research on cumulative social learning.
+- **Editorial effect:** Chapter 14 now treats culture as civic infrastructure with evidence boundaries. It distinguishes outcome-specific arts evidence from broad population-health overclaims; treats museums and memorials as context-dependent institutions rather than persuasion machines; shows that ritual effects depend on inclusive institutional embedding; ties cultural participation and production to precarity, class, public expenditure, tenure, and access; and frames cultural evolution as transmission infrastructure rather than automatic progress.
+- **Reassessed scores:** ES **3** (from 2), MS **2**, BC **3**, IR **2**, CI **3**.
+- **Residual gap:** longitudinal causal evidence on whether cultural institutions sustain behavior change across diverse publics; comparative evaluation of cultural-funding models; participatory-memory governance cases; arts access for marginalized communities; non-self-report measures of ritual and collective-gathering effects; and direct institution-culture feedback experiments remain incomplete.
 
 ## Cross-manuscript claim clusters
 
@@ -245,4 +254,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Democratic-innovation evidence pass completed for citizens' assemblies, deliberative quality, spillover limits, evaluation methods, and implementation pathways
 - [x] Security evidence pass completed for climate-conflict uncertainty, sanctions, cyber operations, infrastructure resilience, and civil-resistance adaptation
 - [x] Measurement evidence pass completed for performance management, target gaming, wellbeing dashboards, SDG implementation, participatory accountability, and quantification power
+- [x] Culture evidence pass completed for arts outcomes, cultural labor, participation inequality, memory institutions, ritual durability, cultural evolution, and arts-led regeneration counterweights
 - [x] Structural verification completed

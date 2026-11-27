@@ -882,6 +882,96 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Does not refute:** the political-economic critique of concentrated attention infrastructure, platform incentives, manipulation, or democratic attention degradation.
 - **Used mainly in:** Chapter 14.
 
+### Daisy Fancourt and Saoirse Finn, *What Is the Evidence on the Role of the Arts in Improving Health and Well-Being?* (2019)
+
+- **Bibliographic anchor:** Copenhagen: WHO Regional Office for Europe, Health Evidence Network synthesis report 67.
+- **Use in manuscript:** broad map of arts-health evidence.
+- **Status:** [E] [M] [V]
+- **Supports:** results from more than 3,000 studies identify potential roles for the arts in prevention, health promotion, and management or treatment of illness across the lifespan.
+- **Caution:** deliberately broad scoping review rather than quality-graded systematic review; it should not be used as a blanket proof that arts interventions produce population-health improvements.
+- **Used mainly in:** Chapter 14.
+
+### Daisy Fancourt, Katey Warran, and Henry Aughterson, *Evidence Summary for Policy: The Role of Arts in Improving Health and Wellbeing* (2020)
+
+- **Bibliographic anchor:** report to the UK Department for Digital, Culture, Media & Sport, April 2020.
+- **Use in manuscript:** more differentiated evidence grading for arts-health outcomes.
+- **Status:** [E] [M] [V]
+- **Supports:** stronger evidence for specific outcomes including music and infant social development; book reading and child social development; music or reading for speech and language development; aspects of social cohesion; adult wellbeing; and reduced physical decline in older age.
+- **Caution:** outcome-specific ratings matter; strong evidence for some domains does not generalize to all arts-health claims.
+- **Used mainly in:** Chapter 14.
+
+### Stephen Clift, Kate Phillips, and Stephen Pritchard, “The Need for Robust Critique of Research on Social and Health Impacts of the Arts” (2021)
+
+- **Bibliographic anchor:** *Cultural Trends*, 30(5), 442–459. DOI `10.1080/09548963.2021.1910492`.
+- **Use in manuscript:** critical counterweight on arts-health evidence synthesis.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** broad scoping reviews are ill-advised as a guide for practice and policy; whether arts engagement can substantially improve population health or reduce social and health inequalities remains undemonstrated.
+- **Importance:** prevents instrumental overclaiming while leaving room for narrower, well-evaluated interventions.
+- **Used mainly in:** Chapter 14.
+
+### OECD, *The Culture Fix: Creative People, Places and Industries* (2022)
+
+- **Bibliographic anchor:** OECD Publishing, Paris. DOI `10.1787/991bb520-en`.
+- **Use in manuscript:** cultural employment, participation inequality, public cultural expenditure, and local cultural infrastructure.
+- **Status:** [E] [M] [V]
+- **Supports:** about 29 percent of cultural and creative employees are self-employed, more than twice the average rate for all workers; cultural participation is higher among people with greater education and income; countries with higher public cultural expenditure tend to have higher participation, with likely mutually reinforcing effects.
+- **Caution:** descriptive comparative evidence does not establish that any particular funding model causes participation or inclusion.
+- **Used mainly in:** Chapter 14.
+
+### Carl Grodach, Nicole Foster, and James Murdoch, “Gentrification, Displacement and the Arts” (2018)
+
+- **Bibliographic anchor:** *Urban Studies*, 55(4), 807–825. DOI `10.1177/0042098016680169`.
+- **Use in manuscript:** counterweight to simplistic arts-led regeneration claims.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** relationships between arts industries, gentrification, and displacement are multiple, conflicting, context-dependent, and vary by type of art and place.
+- **Importance:** cultural infrastructure must be paired with tenure protection, community ownership, access, and local decision rights rather than treated as inherently inclusive.
+- **Used mainly in:** Chapter 14.
+
+### Laia Balcells, Valeria Palanza, and Elsa Voytas, “Do Transitional Justice Museums Persuade Visitors?” (2022)
+
+- **Bibliographic anchor:** *Journal of Politics*, 84(1), 496–510. DOI `10.1086/714765`.
+- **Use in manuscript:** field-experimental evidence on memory institutions.
+- **Status:** [E] [M] [V]
+- **Supports:** Chilean university-student visitors to the Museum of Memory and Human Rights showed greater support for democratic institutions, rejection of repressive institutions, and support for restorative transitional-justice policies; some effects persisted for six months.
+- **Caution:** university-student sample, single museum and national context, and selected-visitor population limit generalization.
+- **Used mainly in:** Chapter 14.
+
+### Laia Balcells and Elsa Voytas, “The Troubles and Beyond” (2025)
+
+- **Bibliographic anchor:** *American Journal of Political Science*, advance online publication. DOI `10.1111/ajps.70001`.
+- **Use in manuscript:** counterweight evidence on memory institutions in divided societies.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** evidence from focus groups, a field experiment at the Ulster Museum, and randomized survey exposure found strong emotional responses but no corresponding shifts in perceptions of past violence or preferences for addressing it; balanced curation may reduce polarization risk while limiting attitude change.
+- **Importance:** memory institutions are context-dependent civic infrastructure, not reliable persuasion machines.
+- **Used mainly in:** Chapter 14.
+
+### Arkadev Ghosh, Prerna Kundu, Matt Lowe, and Gareth Nellis, “Creating Cohesive Communities” (2026)
+
+- **Bibliographic anchor:** *Review of Economic Studies*, 93(1), 438–475. DOI `10.1093/restud/rdaf026`.
+- **Use in manuscript:** field evidence on ritual, intergroup contact, and durable cohesion.
+- **Status:** [E] [M] [V]
+- **Supports:** randomized intergroup youth camps in West Bengal reduced ingroup bias, increased willingness to interact with outgroup members, and doubled outgroup friendships one year later; the additional ritual package did not reliably outperform the regular camp at the six-week endline and had heterogeneous effects across religious groups.
+- **Importance:** ritual should be treated as one component of inclusive institutional design rather than as an independently sufficient cohesion technology.
+- **Used mainly in:** Chapter 14.
+
+### Daniel A. Yudkin et al., “Prosocial Correlates of Transformative Experiences at Secular Multi-Day Mass Gatherings” (2022)
+
+- **Bibliographic anchor:** *Nature Communications*, 13, 2600. DOI `10.1038/s41467-022-29600-1`.
+- **Use in manuscript:** field and longitudinal evidence on collective gatherings, moral expansion, and generosity.
+- **Status:** [E] [M] [V]
+- **Supports:** self-reported transformative experiences at secular mass gatherings persisted at six months and predicted generosity and moral expansion.
+- **Caution:** self-selected participants and substantial self-report measurement; evidence is correlational and does not prove generalized durable civic solidarity.
+- **Used mainly in:** Chapter 14.
+
+### Joseph Henrich, *The Secret of Our Success* (2016)
+
+- **Bibliographic anchor:** Princeton University Press.
+- **Use in manuscript:** cultural evolution and cumulative social learning.
+- **Status:** [E] [P] [M] [V]
+- **Supports:** human cooperation and technological sophistication depend heavily on cumulative culture, social learning, transmission networks, prestige dynamics, and population structure.
+- **Caution:** broad synthesis; it supplies mechanism language but not direct validation of any particular Circuitist institution.
+- **Used mainly in:** Chapter 14.
+
 ---
 
 ## 13. Transition, real utopias, and implementation
@@ -1034,7 +1124,7 @@ The next audit pass should prioritize these claim clusters:
 6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., Campbell et al., OECD, Jacquet and van der Does, and Caluwaerts et al. now anchor both promise and evidence limits. The next pass needs systematic evidence on implementation rates, cherry-picking by decision-makers, political reversal, public communication quality, participant representativeness after non-response, and long-run distributive effects. [M]
 7. **Natural-capital accounting and ecosystem-service payments:** carbon-credit, biodiversity-offset, PES, and valuation-centrism counterweights are now integrated. The next pass needs indigenous and community tenure impacts, jurisdictional offset design, restoration permanence under climate change, and empirical comparison between regulation, public stewardship finance, and market instruments. [M]
 8. **Security:** Mach et al., von Uexkull and Buhaug, Peksen, Pinna Pintor et al., Valeriano and Maness, Hosseini et al., Sun et al., and Chenoweth now anchor climate-conflict uncertainty, sanctions limits, cyber restraint, resilience measurement, infrastructure interdependence, and civil-resistance decline. The next pass needs concrete civil-defense doctrine, cyber-incident cases, military emissions accounting, infrastructure recovery prioritization, positive post-conflict repair evidence, and comparative nonviolent civilian-defense institutions. [M]
-9. **Culture:** framing, identity-protective cognition, social norms, synchrony, and screen-time counterweights are now integrated. The next pass still needs evidence on collective memory, cultural institutions, arts funding, cultural evolution, and durable ritual effects outside laboratory settings. [M]
+9. **Culture:** framing, identity-protective cognition, social norms, synchrony, arts-health evidence and critique, cultural labor and participation inequality, memory-institution experiments, youth-camp and mass-gathering evidence, arts-led regeneration counterweights, and cultural evolution are now integrated. The next pass still needs longitudinal causal evidence on durable behavior change, comparative cultural-funding models, participatory-memory governance cases, arts access for marginalized communities, non-self-report ritual measures, and direct institution-culture feedback experiments. [M]
 10. **Measurement:** composite-indicator methodology, performance-management meta-analysis, NHS gaming evidence, wellbeing-dashboard country cases, SDG political-impact evidence, participatory-accountability evidence, and quantification-as-power analysis are now integrated. The next pass needs direct comparison among dashboard architectures, data-production cost estimates, participatory evaluation quality measures, private-sector capture cases, and cases where dashboard complexity itself becomes capture. [P]
 
 ## Editorial rule for manuscript chapters
