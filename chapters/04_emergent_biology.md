@@ -12,9 +12,9 @@ The institutional lesson is not “abolish coordination.” Large-scale problems
 
 ## Mycorrhizal networks: real complexity, contested meaning
 
-Research on mycorrhizal fungi has transformed our understanding of forests. Fungal networks connect plants, mediate nutrient exchange, and influence ecology at scale. Some experiments show movement of carbon and other resources among plants. Popular accounts sometimes go further, portraying forests as altruistic superorganisms consciously sharing resources according to need.
+Research on mycorrhizal fungi has transformed our understanding of forests. Fungal networks connect plants, mediate nutrient exchange, and influence ecology at scale. Some experiments show movement of carbon and other resources among plants under particular conditions. Popular accounts sometimes go further, portraying forests as altruistic superorganisms consciously sharing resources according to need.
 
-That stronger claim is not established. The existence of transfer does not prove intention, fairness, or universal cooperation. Trees, fungi, microbes, and other organisms pursue different evolutionary interests. Networks can distribute resources, but they can also transmit disease, mediate competition, or benefit some actors at the expense of others.
+That stronger claim is not established. Karst, Jones, and Hoeksema's 2023 review argues that positive citation bias and overinterpretation have produced public misinformation about common mycorrhizal networks. Evidence for large-scale resource transfer improving seedling performance is variable, and the popular claim that mature trees preferentially provision offspring through fungal networks lacks sufficient peer-reviewed support. The existence of transfer does not prove intention, fairness, or universal cooperation. Trees, fungi, microbes, and other organisms pursue different evolutionary interests. Networks can distribute resources, but they can also transmit disease, mediate competition, or benefit some actors at the expense of others.
 
 The careful lesson is still powerful: ecological value moves through relationships that are invisible when organisms are treated as isolated competitors. Economies similarly contain hidden infrastructures of care, maintenance, trust, and knowledge. The point is not that nature is kind. The point is that interdependence is real whether or not accounting systems see it.
 
@@ -73,7 +73,11 @@ Nature shows that complexity can arise without central command. It also shows th
 
 ### Evidence anchors and tensions
 
-Research on mycorrhizal networks, collective animal behavior, resilience ecology, and complex adaptive systems supports the importance of interdependence, feedback, diversity, and distributed control. The major tension is interpretive: popular biology often turns contested findings into moral allegory. A credible Circuitism must respect scientific uncertainty and resist the temptation to make nature into propaganda.
+- **Established:** distributed coordination exists in many biological systems; diversity, redundancy, modularity, feedback, and repair contribute to resilience in many contexts.
+- **Mixed / contested:** the strength and adaptive meaning of mycorrhizal resource transfer remain unsettled. Popular claims about forest cooperation often exceed current evidence.
+- **Plausible mechanism:** institutions that distribute sensing, preserve redundancy, and maintain repair capacity should be more resilient under disturbance. This is an inference from resilience research, not proof that biological systems prescribe human institutions.
+- **Normative commitment:** human institutions must be judged by consent, justice, rights, and repair—criteria that nature itself does not supply.
+- **Metaphor boundary:** mycelium, swarms, metabolism, and cancer are diagnostic analogies. They must not be treated as literal evidence for a particular economic design.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

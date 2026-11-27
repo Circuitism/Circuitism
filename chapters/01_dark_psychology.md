@@ -23,6 +23,13 @@ Economic systems are often described as if they merely aggregate preferences. In
 
 This is the key psychological insight of Circuitism: **institutions are selection environments for human character.** They do not determine behavior completely, but they change which strategies succeed.
 
+Four mechanisms do most of the work:
+
+1. **Payoff selection.** Institutions change the costs and rewards of cooperation, extraction, honesty, domination, and care.
+2. **Role selection.** Power positions attract some personalities more than others, especially when accountability is weak.
+3. **Social learning.** People imitate strategies that appear successful and morally acceptable within their environment.
+4. **Normalization.** Repeated practice converts conduct into common sense, making extraction feel inevitable or contribution feel naive.
+
 A system that makes extraction the surest route to security and prestige will attract extractors and teach everyone else to imitate them. A system that rewards contribution while providing real security can widen the range of cooperation. Yet even a regenerative system must expect manipulation. Good design does not ask whether participants are virtuous. It asks what happens when they are frightened, ambitious, careless, captured, or cruel.
 
 ## From moral innocence to adversarial design
@@ -68,7 +75,11 @@ A regenerative civilization must honor aspiration without permitting domination,
 
 ### Evidence anchors and tensions
 
-Research on cooperation shows that humans are neither consistently selfish nor consistently altruistic; behavior depends heavily on institutions, norms, monitoring, legitimacy, and group boundaries. Elinor Ostrom's work on commons governance demonstrates that durable cooperation is possible under well-designed rules, while James C. Scott's work warns that schemes designed around simplified citizens often become instruments of control. The tension between trust and accountability cannot be solved once and for all; it must be continuously governed.
+- **Established:** human cooperation is highly context-dependent. Institutions, norms, monitoring, legitimacy, incentives, and group boundaries shape whether cooperation or defection spreads. Ostrom's commons research demonstrates that durable cooperation is possible under well-designed rules.
+- **Mixed / contested:** the degree to which institutions select pre-existing personality types versus transform behavior over time varies by context. The effects of material security on status competition and hoarding are plausible but difficult to isolate causally.
+- **Plausible mechanism:** reliable sufficiency can reduce existential pressure, while altered payoffs and ownership can make predatory strategies less rewarding. This is a design hypothesis that must be tested in specific institutions.
+- **Normative commitment:** basic dignity, dissent, redemption, and protection from domination should not depend on productivity, popularity, or moral purity.
+- **Counterweight:** James C. Scott warns that schemes designed around simplified citizens can become instruments of control. Trust and accountability cannot be solved once and for all; they must be continuously governed.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

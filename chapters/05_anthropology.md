@@ -37,6 +37,8 @@ These are not primitive customs. They are sophisticated institutional technologi
 
 Yet commons can fail. Boundaries can exclude. Local consensus can suppress dissent. Traditional authority can reproduce patriarchy, caste, or ethnic domination. Circuitism must therefore pair commons governance with rights, appeal, transparency, and pathways for participation by marginalized members.
 
+Scale changes the mechanism. In small communities, repeated interaction, direct monitoring, social memory, and reputational consequences can sustain reciprocity. As populations become larger and more mobile, those mechanisms weaken. Scaling commons therefore requires more than enlarging a village. It requires federation, interoperable rules, reliable records, rights enforceable beyond the locality, and coordination bodies that remain accountable to the communities they serve.
+
 ## Money, debt, and abstraction
 
 Money is not simply a corrupting invention. It is a tool for accounting, exchange, credit, coordination, and power. Different monetary systems encode different relationships. A coin used in a market, a debt recorded by a temple, a tax credit issued by a state, and a mutual-credit ledger maintained by a community do not mean the same thing.
@@ -78,7 +80,11 @@ History and anthropology demonstrate that economies can be organized around reci
 
 ### Evidence anchors and tensions
 
-Key anchors include Mauss on gift exchange, Polanyi on embeddedness, Graeber on debt, and Ostrom on commons governance. The central tension is scale: institutions that work in small communities do not automatically scale to mass societies. Circuitism must therefore combine local reciprocity with constitutional rights, interoperable institutions, and democratic coordination across scales.
+- **Established:** economic life has historically been organized through diverse forms of reciprocity, obligation, commons governance, redistribution, and market exchange. Mauss, Polanyi, and Ostrom are central anchors.
+- **Mixed / contested:** historical interpretations of money, debt, primitive accumulation, and the universality of particular gift or commons forms remain contested. Graeber is important but should not be treated as uncontested economic history.
+- **Plausible mechanism:** commons and reciprocal institutions can preserve local feedback because users bear consequences and participate in rule-making. At scale, those mechanisms require federation and legal recognition.
+- **Normative commitment:** learning from diverse traditions must not become appropriation or romanticization; modern rights, pluralism, and protection from local tyranny remain non-negotiable.
+- **Key tension:** institutions that work in small communities do not automatically scale to mass societies. Circuitism must combine local reciprocity with constitutional rights, interoperable institutions, and democratic coordination across scales.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

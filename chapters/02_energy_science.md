@@ -15,7 +15,9 @@ Two laws of thermodynamics matter most.
 
 ### 1. Conservation
 
-Energy and matter are transformed, not created from nothing. A smartphone embodies mined minerals, industrial energy, transport, labor, land use, water, and waste. A digital service depends on data centers, electricity, cooling, cables, maintenance, and institutions. Even apparently immaterial goods have material footprints.
+Energy and matter are transformed, not created from nothing. More precisely, mass-energy is conserved in physical processes, while the Earth is materially nearly closed but energetically open: it receives solar energy and radiates heat back to space. The economy does not “consume” matter out of existence, but it does disperse, transform, contaminate, and relocate matter in ways that can make recovery costly or practically impossible.
+
+A smartphone embodies mined minerals, industrial energy, transport, labor, land use, water, and waste. A digital service depends on data centers, electricity, cooling, cables, maintenance, and institutions. Even apparently immaterial goods have material footprints.
 
 The practical lesson is accounting honesty. Every product and service should be understood as a chain of transformations with upstream inputs and downstream consequences. “Value added” that depends on hidden depletion is not creation; it is a transfer of cost into the future or onto someone else.
 
@@ -94,7 +96,11 @@ The Circuitist imperative is therefore not “degrowth” or “growth” as a s
 
 ### Evidence anchors and tensions
 
-Nicholas Georgescu-Roegen established the importance of entropy for economics; Herman Daly and ecological economists developed the distinction between growth and development; planetary-boundary research provides evidence that several Earth-system thresholds are already under severe pressure. The unresolved tension is scale: how much material throughput can be maintained while achieving ecological repair and global sufficiency? That question cannot be answered by metaphor. It requires empirical accounting and democratic choice.
+- **Established:** economies depend on material and energy throughput; recycling cannot be perfectly circular; ecological stocks have thresholds; planetary-boundary research indicates severe pressure on multiple Earth systems.
+- **Mixed / contested:** the magnitude and timing of specific planetary thresholds, the feasibility of absolute decoupling at sufficient speed, and the social meaning of “degrowth” remain disputed.
+- **Plausible mechanism:** reducing destructive throughput while expanding care, repair, restoration, and low-throughput wellbeing can preserve critical stocks. The precise sectoral pathway requires empirical modeling and political choice.
+- **Normative commitment:** ecological constraints should be treated as boundaries on legitimate economic action, not merely as costs to be optimized.
+- **Metaphor boundary:** entropy is a physical constraint, not a literal theory of social value. Georgescu-Roegen and Daly provide foundations; they do not settle every institutional question raised in this book.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

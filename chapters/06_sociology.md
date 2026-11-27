@@ -15,6 +15,8 @@ Trust operates at multiple levels:
 
 Modern societies need generalized trust, but generalized trust is difficult when people experience institutions as rigged, predatory, or contemptuous. Trust cannot be manufactured by public relations. It is produced when systems repeatedly demonstrate that commitments are honored, harm is repaired, and power is accountable.
 
+It is important to separate trust from trustworthiness. Trust is a belief or willingness to rely on others; trustworthiness is the demonstrated reliability of the person or institution being trusted. A society can suffer from too little trust, too much misplaced trust, or institutions that are objectively untrustworthy. Survey correlations between trust and prosperity therefore require caution: trust may enable cooperation, but wealth, security, equality, competent institutions, and low corruption may also produce trust.
+
 ## The trust paradox
 
 A society needs trust to cooperate, but blind trust invites exploitation. This creates a paradox: the more we rely on verification, surveillance, and enforcement, the more we can crowd out the very trust we claim to protect.
@@ -107,7 +109,11 @@ The architecture of trust is built from repeated evidence that power can be cons
 
 ### Evidence anchors and tensions
 
-Putnam and Fukuyama provide influential accounts of social capital and trust; Woolley and colleagues identify conditions for collective intelligence; Ostrom demonstrates the institutional foundations of cooperation; Scott and O'Neil warn that formalized measurement can damage the very social worlds it claims to represent. The enduring tension is between legibility and freedom: systems need enough information to coordinate, but total legibility becomes a tool of domination.
+- **Established:** cooperation depends on institutional reliability, network structure, norms, and mechanisms for accountability. Ostrom demonstrates institutional foundations of cooperation; Woolley and colleagues identify conditions associated with collective intelligence.
+- **Mixed / contested:** causal relationships among trust, social capital, prosperity, equality, and institutional performance are difficult to separate. Putnam and Fukuyama are influential but should not be read as settling causality.
+- **Plausible mechanism:** layered assurance can reduce the need for blind trust by making commitments verifiable, power limited, and repair possible.
+- **Normative commitment:** privacy, dissent, rehabilitation, and protection from permanent reputational exclusion are necessary limits on coordination systems.
+- **Counterweight:** Scott and O'Neil warn that formalized measurement can damage the social worlds it claims to represent. Systems need enough information to coordinate, but total legibility becomes a tool of domination.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

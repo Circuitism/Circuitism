@@ -145,7 +145,7 @@ Each chapter should make it possible for a critical reader to answer:
 ## Current completion state
 
 - [x] Source register created (`SOURCES.md`)
-- [ ] Foundations chapters 00–06 revised
+- [x] Foundations chapters 00–06 revised
 - [ ] Political-economy chapters 07–12 revised
 - [ ] Systems and transition chapters 13–18 plus conclusion revised
 - [ ] Reference bibliography synchronized with `SOURCES.md`

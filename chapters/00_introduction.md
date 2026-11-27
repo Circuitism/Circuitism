@@ -62,6 +62,8 @@ A coherent economic theory must answer the allocation question: who gets what, w
 
 This stack is the theoretical spine of the book. Money can mediate parts of it, but money is not the master protocol. Markets remain useful in bounded domains. Commons are essential but not sufficient. Public institutions are necessary but dangerous when captured. Machine coordination can reduce scarcity-management friction, but it must never become unaccountable command.
 
+The stack is a design hypothesis composed from mechanisms with different evidence bases. Rights floors, commons institutions, public missions, markets, and automated coordination have each been tested in some form. The hypothesis is not that each mechanism is always virtuous. It is that their disciplined composition can allocate power more legitimately than any mechanism alone.
+
 The central design task is composition: putting each allocation mechanism in the domain where it is most legitimate and effective, then connecting them through rights, feedback, and anti-capture constraints.
 
 ## What this book is—and is not
@@ -73,6 +75,19 @@ Nor is Circuitism a utopia. It does not assume away scarcity, conflict, ambition
 The chapters ahead move from foundations to applications to transition. We begin with human motivation because systems that ignore fear and domination become machines for abuse. We then examine energy, complexity, biology, history, society, money, ownership, and power. The second part applies the framework to labor, innovation, governance, ecology, technology, machine coordination, culture, and security. The final part asks how new institutions can be built inside and alongside the old without naive revolution or passive reform.
 
 The choice is not between perfect order and freedom, growth and decline, markets and states, or technology and tradition. The real choice is whether we continue improvising civilization inside architectures that generate extraction and fragility—or learn to design institutions that can sustain life, freedom, and meaning together.
+
+## How claims should be read
+
+A serious manifesto must be honest about kinds of certainty. This book therefore uses several distinct kinds of claim:
+
+- **Established findings** are supported by substantial research or documented historical experience.
+- **Contested interpretations** are real explanations, but reasonable experts dispute their scope, causes, or implications.
+- **Plausible mechanisms** are causal proposals inferred from evidence and institutional logic; they require pilot testing.
+- **Normative commitments** are judgments about what should be protected or valued; evidence can inform them, but cannot prove them morally correct.
+- **Hypotheses** are forward-looking proposals that should be treated as experiments rather than settled truth.
+- **Metaphors** are tools for perception. They can reveal structure, but they are not evidence.
+
+The argument is strongest when these distinctions remain visible. Circuitism does not need to pretend that every mechanism has already been proven at scale. It needs to be clear about what is known, what is uncertain, what is proposed, and what must be tested.
 
 ---
 

@@ -68,7 +68,7 @@ These dimensions cannot be compressed into one number without hiding tradeoffs. 
 
 ## The mathematics of anti-capture
 
-Any system of measurement can be captured. Once indicators determine rewards, actors optimize the indicators rather than the underlying purpose. This is a version of Goodhart's law: when a measure becomes a target, it often ceases to be a good measure.
+Any system of measurement can be captured. Once indicators determine rewards, actors optimize the indicators rather than the underlying purpose. This danger is related to Charles Goodhart's warning that statistical regularities tend to collapse when pressure is placed on them for control purposes. The better-known formulation—“when a measure becomes a target, it ceases to be a good measure”—is associated with Marilyn Strathern's critique of audit culture. The details differ, but the institutional lesson converges: measures embedded in power relations change behavior.
 
 Circuitist institutions therefore need mathematical humility:
 
@@ -82,6 +82,8 @@ Circuitist institutions therefore need mathematical humility:
 
 Mathematics should make power more accountable, not less visible.
 
+For operational use, a Circuitist model should specify its stocks, flows, feedback loops, time delays, uncertainty, distributional effects, and failure modes. It should identify which relationships are empirical estimates, which are assumptions, and which are normative weights chosen by people. A model that cannot disclose those distinctions is not yet decision infrastructure.
+
 ## What “harmonic” should mean
 
 Harmony is not agreement, sameness, or tranquility. In music, harmony depends on relationship among distinct tones. Dissonance can generate movement; forced unison can deaden expression. Social coherence similarly requires difference held in workable relation.
@@ -92,7 +94,11 @@ The mathematical task of Circuitism is therefore practical: map the loops, delay
 
 ### Evidence anchors and tensions
 
-Donella Meadows's systems thinking, John Sterman's work on system dynamics, and resilience research in ecology provide the strongest foundations for this chapter. The central tension is epistemic: complex systems are partly unpredictable. Models can improve judgment, but they cannot replace experimentation, humility, rights, or democratic deliberation.
+- **Established:** feedback, delay, nonlinear thresholds, path dependence, network structure, and measurement distortion are real features of social-ecological systems. Meadows, Sterman, Levin, Goodhart, and Strathern provide key anchors.
+- **Mixed / contested:** the predictive power of system models varies widely. Model structure, parameter uncertainty, and omitted variables can dominate results.
+- **Plausible mechanism:** mapping feedback and distributional effects before intervention can reduce policy resistance and reveal capture risks earlier.
+- **Normative commitment:** mathematical models should inform accountable judgment, not silently encode political values as technical necessity.
+- **Metaphor boundary:** “harmonic” is not a claim that society literally obeys musical or fractal mathematics. It is a disciplined metaphor for dynamic relation, feedback, and coherence under difference.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 
