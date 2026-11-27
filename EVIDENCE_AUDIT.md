@@ -147,7 +147,7 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Source register created (`SOURCES.md`)
 - [x] Foundations chapters 00–06 revised
 - [x] Political-economy chapters 07–12 revised
-- [ ] Systems and transition chapters 13–18 plus conclusion revised
+- [x] Systems and transition chapters 13–18 plus conclusion revised
 - [ ] Reference bibliography synchronized with `SOURCES.md`
 - [ ] Evidence sections standardized across chapters
 - [ ] Structural verification completed

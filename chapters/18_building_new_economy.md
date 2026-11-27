@@ -4,6 +4,12 @@ A regenerative economy is not built by naming one perfect institution. It is bui
 
 This chapter offers a practical architecture. It is not a final blueprint. It is a construction kit.
 
+## 0. Precedents are evidence, not proof
+
+Circuitist institutions are not imaginary. Worker-cooperative federations such as Mondragon demonstrate that democratic enterprise can scale and endure, though not immune to market pressure, wage hierarchy, globalization, or internal inequality. Community land trusts demonstrate that land can be held for long-term affordability, though scale depends on capital, legal support, and governance capacity. Participatory budgeting in Porto Alegre demonstrated that direct participation can reshape priorities under favorable political conditions, though later experience also shows vulnerability to political reversal. Open-source software demonstrates large-scale commons production, while chronic under-maintenance reveals the weakness of commons without durable funding. Smart-grid, precision-irrigation, and logistics systems demonstrate bounded machine coordination, not a general post-money economy.
+
+These precedents matter because they disprove inevitability. They do not prove that copying their forms will produce the same outcomes elsewhere. Institutional performance depends on law, finance, culture, organizational capacity, political power, and the surrounding market environment.
+
 ## 1. The regenerative enterprise
 
 The regenerative enterprise produces goods or services while taking responsibility for the stocks it depends on. Its purpose is broader than profit, but it must be financially viable enough to sustain workers, maintenance, and mission.
@@ -191,7 +197,11 @@ A regenerative civilization is not declared. It is assembled.
 
 ### Evidence anchors and tensions
 
-Community wealth building, cooperative enterprise, platform cooperativism, public banking, commons governance, and mission-oriented public investment provide practical precedents. The central tension is viability: institutions designed for diffuse long-term value must still survive within a hostile financial environment. The answer is not purity or capitulation, but federated capability combined with structural reform.
+- **Established:** cooperatives, land trusts, commons governance, public investment, participatory budgeting, community wealth institutions, and open-source production have real-world precedents.
+- **Mixed / contested:** these forms show wide variation in durability, inclusion, financial performance, scalability, and resistance to capture. Legal form alone does not guarantee democratic practice or ecological regeneration.
+- **Plausible mechanism:** federated institutions can combine local feedback with shared infrastructure, finance, bargaining power, and learning. This is a composition hypothesis requiring pilot evaluation.
+- **Normative commitment:** dignity, democratic voice, ecological responsibility, privacy, and protection from concentrated control should guide institutional design.
+- **Central tension:** institutions designed for diffuse long-term value must still survive within a hostile financial environment. The answer is not purity or capitulation, but federated capability combined with structural reform.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

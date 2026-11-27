@@ -75,7 +75,7 @@ Security must not become total surveillance. A system that protects infrastructu
 
 ## Ecological security
 
-Ecological breakdown is not a soft humanitarian concern appended to real security. It is a direct threat multiplier. Water scarcity, crop failure, sea-level rise, extreme heat, ecosystem collapse, and zoonotic disease can destabilize regions, intensify migration, weaken states, and increase conflict risk.
+Ecological breakdown is not a soft humanitarian concern appended to real security. It is a direct threat multiplier. Water scarcity, crop failure, sea-level rise, extreme heat, ecosystem collapse, and zoonotic disease can destabilize regions, intensify migration, weaken states, and increase conflict risk. The causal pathway is not automatic: climate stress interacts with institutions, inequality, legitimacy, migration policy, pre-existing conflict, and external intervention. Ecological damage does not mechanically cause war, but it can raise the probability and severity of instability where governance is already fragile.
 
 At the same time, militaries and security states are major consumers of energy and materials. Endless militarization is itself ecologically destructive. A regenerative security framework must therefore reduce both ecological vulnerability and the resource intensity of permanent war preparation.
 
@@ -98,6 +98,12 @@ Defense cannot mean government control of truth. That would destroy democratic l
 - protection for journalists, whistleblowers, and dissidents.
 
 The goal is not one authorized narrative. It is a resilient information ecology.
+
+## Nonviolent defense and civil resistance
+
+Military defense is not the only security capability. Research by Erica Chenoweth and Maria Stephan indicates that nonviolent resistance campaigns have historically succeeded more often than violent campaigns in many struggles against regimes and occupations, partly because broad participation can shift loyalty, disrupt illegitimate power, and reduce the opponent's claim to necessity. That evidence does not prove nonviolence can stop every invasion or atrocity. It does show that security capacity is wider than armed force.
+
+A Circuitist security architecture should therefore invest in civil resistance capacity: organized noncooperation, protected communication, strike and boycott infrastructure, documentation of abuses, evacuation and shelter systems, independent media, transnational solidarity, legal defense, and institutions capable of maintaining social continuity under occupation or authoritarian pressure. These capacities are not substitutes for all defense. They are additional layers that can reduce dependence on militarized response and increase the cost of domination.
 
 ## Defense without empire
 
@@ -155,7 +161,11 @@ A civilization cannot regenerate what it cannot defend. Neither can it remain wo
 
 ### Evidence anchors and tensions
 
-Relevant anchors include Schelling on conflict strategy, Buzan on broadening security, Deudney on republican restraint and power, and Farrell and Newman on weaponized interdependence. The central tension is unavoidable: interdependence creates peace incentives and shared prosperity, but it also creates chokepoints that can be weaponized. Circuitism seeks resilient interdependence rather than either fortress isolation or vulnerable integration.
+- **Established:** security includes more than military force; economic networks can be weaponized through chokepoints; ecological stress can interact with institutional fragility; civil resistance can be strategically powerful. Schelling, Buzan, Deudney, Farrell and Newman, and Chenoweth and Stephan provide anchors.
+- **Mixed / contested:** deterrence stability, sanctions effectiveness, the exact relationship between climate stress and conflict, cyber escalation dynamics, and the conditions under which civil resistance succeeds remain contested.
+- **Plausible mechanism:** distributed infrastructure, plural information systems, civil resistance capacity, arms control, and polycentric peace institutions can reduce vulnerability without concentrating imperial power.
+- **Normative commitment:** civilian protection, democratic authorization, rights under emergency conditions, non-domination, and post-conflict repair are constraints on security policy.
+- **Counterweight:** interdependence creates peace incentives and shared prosperity, but it also creates chokepoints that can be weaponized. Circuitism seeks resilient interdependence rather than either fortress isolation or vulnerable integration.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

@@ -20,6 +20,10 @@ Circuitism offers a different design orientation.
 
 This is not a utopia. It does not promise harmony without conflict, growth without limit, decentralization without coordination, or technology without politics. It does not ask us to trust a final plan. It asks us to build systems capable of correction.
 
+The argument also does not stand at one level of certainty. Some foundations are well established: ecological constraint, feedback delay, commons possibility, concentrated ownership, measurement capture, automated inequality, and weaponized interdependence. Some are contested interpretations: the historical weight of extraction, the scalability of commons, the limits of price coordination, and the causal pathways among trust, security, and prosperity. Some are explicit hypotheses: the allocation stack, scoped resource credits, machine-coordinated provisioning, and federated transition architecture. And some are commitments: dignity, pluralism, democratic power, repair, and the refusal of domination.
+
+That mixture is not a weakness to hide. It is the honest structure of any serious civilizational design program.
+
 ## The central choice
 
 The choice before us is not simply growth or degrowth, market or state, local or global, human or machine. Those binaries hide the real work. The choice is whether we continue organizing civilization around extraction and denial, or begin organizing it around regeneration and responsibility.

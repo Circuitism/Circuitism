@@ -17,6 +17,8 @@ Transition happens through interacting mechanisms:
 
 No single lever is sufficient. Protest without construction becomes spectacle. Construction without power becomes marginal. Policy without cultural legitimacy becomes backlash. Technology without institutional change becomes capture.
 
+These mechanisms are not a deterministic sequence. Real transitions are messy: crises can precede capacity, reform can open space for construction, and defensive struggle may be necessary before constructive institutions can grow. Nor does success in one niche automatically scale. Each mechanism must be evaluated in context: What capability was built? Who gained power? What dependency was reduced? What unintended exclusion appeared? What did the experiment make possible next?
+
 The practical object of transition is not to impose one replacement system. It is to shift real domains of life into the appropriate layers of the Circuitist allocation stack. Healthcare may move toward stronger rights floors. Water may move toward commons reciprocity and bioregional stewardship. Energy may combine democratic missions, cooperative ownership, bounded markets, and machine coordination. Luxury goods may remain in bounded markets. Critical allocation infrastructure must be prevented from becoming a private chokepoint.
 
 ## Start where feedback is strongest
@@ -154,7 +156,11 @@ The future is not waiting to be predicted. It is being prototyped, contested, fi
 
 ### Evidence anchors and tensions
 
-Erik Olin Wright's work on real utopias, cooperative and platform-cooperative experiments, community wealth building, mission-oriented public investment, and transition-management literature all inform this chapter. The central tension is power: alternatives must be gentle enough to learn and strong enough to survive opposition. Circuitism cannot choose between prefiguration and political struggle; it needs both.
+- **Established:** institutional alternatives can survive and create value in particular niches; incumbents defend existing rules; successful innovations often spread through networks rather than uniform expansion.
+- **Mixed / contested:** evidence on community wealth building, cooperatives, participatory budgeting, public banking, complementary currencies, and transition management is context-dependent. Many promising pilots fail to scale because of finance, law, political opposition, capacity constraints, or capture.
+- **Plausible mechanism:** niche construction, regime pressure, coalition formation, institutionalization, federation, and crisis preparedness can reinforce one another when sequenced adaptively.
+- **Normative commitment:** transition must increase sufficiency, democratic power, ecological repair, and collective agency—not merely create alternative brands or enclaves.
+- **Counterweight:** alternatives must be gentle enough to learn and strong enough to survive opposition. Circuitism cannot choose between prefiguration and political struggle; it needs both.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

@@ -8,6 +8,8 @@ The modern economy often treats culture as content: something produced, marketed
 
 Societies coordinate through stories. The story of endless growth teaches people to measure success by expansion. The story of scarcity teaches them that generosity is naive. The story of separation teaches them that nature is raw material and other groups are threats. The story of inevitable technology teaches passivity before forces supposedly beyond control.
 
+Stories do not mechanically determine behavior. Their effects are mediated by institutions, material interests, social networks, repetition, identity, and lived experience. Yet framing can shape what people notice, which solutions feel plausible, whose suffering counts, and which futures appear realistic. Narrative power is real, but it is not magical.
+
 Circuitism needs different stories, but not propaganda. A regenerative narrative must be honest enough to include grief, conflict, complicity, and uncertainty. It cannot simply replace one myth of mastery with another. Its task is to make interdependence intelligible without erasing individuality, and responsibility meaningful without collapsing into shame.
 
 Useful stories might emphasize:
@@ -97,7 +99,11 @@ The future will not be built only through policy and code. It will be sung, dram
 
 ### Evidence anchors and tensions
 
-Work on framing, collective memory, cultural evolution, and the arts supports the claim that meaning systems shape institutional possibility. The central tension is freedom versus coordination: societies need shared stories, but imposed narrative unity becomes authoritarian. Circuitism must therefore cultivate a plural culture of responsibility rather than a single authorized mythology.
+- **Established:** framing, identity, ritual, memory, and media environments influence perception, cooperation, political judgment, and institutional legitimacy.
+- **Mixed / contested:** the size and durability of narrative or media effects vary widely. Culture does not mechanically determine economic behavior, and material institutions can overpower symbolic change.
+- **Plausible mechanism:** cultural practices can expand moral imagination, normalize stewardship, help societies metabolize grief, and sustain institutional change—but only when connected to material transformation.
+- **Normative commitment:** cultural pluralism and artistic freedom are essential; shared responsibility must not become imposed mythology.
+- **Counterweight:** societies need shared stories, but imposed narrative unity becomes authoritarian. Circuitism must cultivate a plural culture of responsibility rather than a single authorized mythology.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

@@ -2,7 +2,7 @@
 
 The transition to a regenerative civilization will not fail only because opponents resist it. It can also fail through its own contradictions: naive measurement, moral purity, centralization, fragmentation, technological hubris, and the reproduction of extraction under regenerative branding. A serious movement must study its own failure modes as carefully as it studies the failures of the incumbent system.
 
-This chapter is a field guide to traps. None is inevitable. All become more dangerous when ignored.
+This chapter is a field guide to traps. None is inevitable. All become more dangerous when ignored. These are risk heuristics drawn from historical and organizational patterns, not deterministic predictions. A movement can display a warning sign without being doomed; it can also avoid every visible sign and still fail through external shock, poor timing, or ordinary incapacity.
 
 ## 1. The authoritarian stabilization trap
 
@@ -94,7 +94,11 @@ The transition will not be saved by purity, speed, or faith. It will be saved—
 
 ### Evidence anchors and tensions
 
-Research on collapse, resilience, authoritarianism, high-modernist simplification, and movement failure all converge on the same warning: stress does not automatically produce wisdom. Joseph Tainter's work on complex societies, James C. Scott's critique of authoritarian simplification, and contemporary research on institutional resilience provide useful counterweights to naive transition optimism. The unresolved tension is speed: acting too slowly allows crises to compound, but acting too quickly can reproduce coercion and error at larger scale.
+- **Established:** crises can intensify authoritarian demand, metric gaming, institutional capture, group polarization, and destructive simplification. Tainter and Scott provide important historical and institutional anchors.
+- **Mixed / contested:** collapse dynamics are difficult to generalize; historical cases do not map mechanically onto contemporary societies. Movement-failure patterns are real but context-dependent.
+- **Plausible mechanism:** explicit safeguards—sunset clauses, appeal, distributed authority, independent audit, dissent protection, and paced scaling—can reduce the probability that transition institutions reproduce domination.
+- **Normative commitment:** ecological urgency does not justify permanent emergency power, sacrifice imposed downward, suppression of dissent, or abandonment of due process.
+- **Key uncertainty:** acting too slowly allows crises to compound, but acting too quickly can reproduce coercion and error at larger scale. There is no formula that eliminates this tension; it must be governed case by case.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 

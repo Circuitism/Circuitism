@@ -1,20 +1,20 @@
 # Chapter 13: Machine Economies — Programmable Coordination Beyond Money
 
-The deepest implication of Circuitism is not a better currency. It is a different coordination layer: a civilization in which routine resource allocation can increasingly occur through direct, machine-readable feedback among productive systems, while humans receive the fruits of that system as rights, commons dividends, and shared abundance rather than as prizes for surviving labor-market competition.
+The most far-reaching hypothesis of Circuitism is not a better currency. It is a different coordination layer: a civilization in which some routine resource allocation can occur through direct, machine-readable feedback among productive systems, while humans receive essential provisioning as rights, commons dividends, and shared infrastructure rather than solely as prizes for surviving labor-market competition. This is not an established economic model. It is a bounded research and design program whose nearest precedents exist in smart grids, logistics networks, precision agriculture, industrial control, digital twins, and cloud infrastructure.
 
 The metaphor is ecological. A tree does not invoice a fungal network for phosphorus. The fungus does not speculatively hoard carbon in anticipation of future price appreciation. Their exchange is embedded in a reciprocal, evolved signaling system. Roots, fungi, microbes, water, sunlight, insects, and soil form a living coordination mesh. Humans then pick fruit—not because they purchased the forest molecule by molecule, but because they participate in an ecology of provision.
 
-The analogy must not be taken literally. Mycelial exchange is not morally pure, consciously planned, or universally cooperative. But it points toward something important: **not all coordination requires generalized money.** Sometimes systems can coordinate through direct measurement, reciprocal signals, constrained access rights, and dynamic feedback.
+The analogy must not be taken literally. Mycelial exchange is not morally pure, consciously planned, or universally cooperative. Research on common mycorrhizal networks is also more contested than popular accounts often suggest. The analogy therefore cannot prove that a post-money economy is possible. What it can do is loosen the imagination: **not all coordination requires generalized money.** Sometimes systems can coordinate through direct measurement, reciprocal signals, constrained access rights, and dynamic feedback. Whether human institutions can do this legitimately at scale is an open empirical and political question.
 
 ## Money as a compression protocol
 
-Money is a compression technology. It reduces heterogeneous preferences, capacities, resources, and obligations into prices and transferable balances. This compression allows coordination across vast distances among strangers. It is powerful because it is simple.
+Money is a compression technology. It reduces heterogeneous preferences, capacities, resources, and obligations into prices and transferable balances. This compression allows coordination across vast distances among strangers. It is powerful because it is simple. Hayek's classic defense of prices remains the strongest challenge to any post-money proposal: prices aggregate dispersed, tacit knowledge that no central system can simply download into a database.
 
-But compression destroys information. A price does not tell us whether food regenerated soil or depleted it, whether a worker was dignified or coerced, whether water use was within renewal rates, whether a machine is idle nearby, whether a community considers a place sacred, or whether apparent demand reflects addiction rather than need.
+But compression destroys information. A price does not tell us whether food regenerated soil or depleted it, whether a worker was dignified or coerced, whether water use was within renewal rates, whether a machine is idle nearby, whether a community considers a place sacred, or whether apparent demand reflects addiction rather than need. Prices also do not merely transmit information; they distribute power. The ability to signal demand depends on the ability to pay.
 
-Digital coordination systems can transmit richer signals than price alone. Sensors can track inventory, capacity, energy availability, emissions, soil moisture, machine health, logistics congestion, and real-time demand. Automated systems can allocate production, routing, storage, maintenance, and energy use with far more granularity than any central planner of the twentieth century.
+Digital coordination systems can transmit richer signals than price alone. Sensors can track inventory, capacity, energy availability, emissions, soil moisture, machine health, logistics congestion, and real-time demand. Automated systems can allocate production, routing, storage, maintenance, and energy use with far more granularity than any central planner of the twentieth century. Yet richer data does not automatically solve the knowledge problem. Sensors can be wrong, models can omit what matters, and optimization can encode false objectives. Nor does information automatically create incentive compatibility: actors may still hide capacity, misreport need, manipulate inputs, or resist allocations they consider illegitimate.
 
-This creates the possibility of a partial post-money coordination layer—not because scarcity disappears, but because some scarcity can be managed directly rather than mediated through generalized purchasing power.
+This creates the possibility of a partial post-money coordination layer—not because scarcity disappears and not because computation abolishes politics, but because some forms of scarcity can be managed directly rather than mediated entirely through generalized purchasing power.
 
 ## What a machine economy is
 
@@ -32,7 +32,7 @@ Its components include:
 
 In such a system, an autonomous irrigation network does not “buy” water in the same way a speculator does. It receives a bounded water allocation based on watershed conditions, crop needs, ecological minimums, seasonal priorities, and community rules. A robotic manufacturing cell receives machine time, materials, and energy according to authorized production priorities. A distributed energy grid balances solar, storage, demand response, and critical loads through high-frequency machine coordination.
 
-These systems already exist in primitive forms inside logistics networks, electricity markets, cloud computing, industrial control systems, and algorithmic trading. The question is whether they will be enclosed as private extraction machinery or developed as accountable public and commons infrastructure.
+These systems already exist in bounded forms. Demand-response programs coordinate electricity use; industrial control systems schedule production; logistics platforms route inventory; precision-irrigation pilots use soil, weather, and flow sensors to inform water allocation; cloud infrastructure allocates compute dynamically; digital twins support infrastructure maintenance and scenario analysis. The evidence is real but narrow. These systems operate inside specific technical domains, often under proprietary control, and their success depends heavily on user trust, fallback rights, data quality, institutional capacity, and cyber-security. None yet demonstrates a general post-money economy. The question is whether these capabilities will be enclosed as private extraction machinery or developed as accountable public and commons infrastructure.
 
 ## The fruit-picking layer
 
@@ -85,6 +85,8 @@ The machine economy is therefore the fifth layer of the Circuitist allocation st
 Programmable money can help build this layer, but only if designed carefully. The key distinction is between **general-purpose money** and **scoped resource credits**.
 
 General-purpose money can be accumulated, transferred, leveraged, and used to command many kinds of resources. Scoped credits are narrower. A water credit cannot automatically become a weapon, a housing claim, or political influence. A machine-time allocation cannot necessarily be hoarded as generalized power. A carbon-restoration credit can be tied to verified ecological outcomes rather than abstract financial speculation.
+
+This is a design hypothesis, not a proven architecture. Narrow credits can reduce the conversion of one kind of access into generalized power, but they can also create bureaucratic fragmentation, black markets, administrative exclusion, or brittle rules. Their performance depends on convertibility boundaries, liquidity, enforcement, privacy, legal recognition, and the politics of whoever defines the scope.
 
 Useful designs might include:
 
@@ -146,6 +148,8 @@ The machine economy should not be imposed as a total system. It can grow through
 
 Each experiment should be reversible, locally governed, and compared with simpler alternatives. Sometimes a price, a queue, a ration, or a human committee is better than a programmable ledger. The point is not maximal automation. It is appropriate coordination.
 
+A credible pilot should publish its objectives, data sources, model assumptions, allocation rules, override rights, privacy impact, failure modes, energy cost, cyber-security design, and criteria for termination. It should measure not only efficiency but error distribution, exclusion, user comprehension, appeal outcomes, ecological effect, and whether people experience the system as legitimate. A technically successful allocation system that users neither understand nor trust is not yet a social success.
+
 ## The machine-economy conclusion
 
 The question is not whether robots should use money. The question is whether increasingly automated production will be owned as a private chokepoint or governed as shared infrastructure.
@@ -156,7 +160,12 @@ The mycelial image is therefore a direction, not a blueprint: a civilization in 
 
 ### Evidence anchors and tensions
 
-Relevant anchors include Hayek's account of prices as distributed information, Stafford Beer's cybernetic management experiments, Eden Medina's history of Project Cybersyn, contemporary work on automated logistics and smart grids, and post-work or fully automated abundance literature. The central tension is real: prices compress knowledge efficiently, but digital systems can transmit richer signals; automation can reduce coercion, but programmable allocation can become programmable control.
+- **Established:** cyber-physical systems already coordinate bounded resources in energy, logistics, irrigation, manufacturing, cloud computing, and industrial control. Project Cybersyn demonstrates both the ambition and institutional fragility of real-time economic coordination.
+- **Mixed / contested:** demand response, digital twins, precision irrigation, and automated allocation show promising but uneven results. User acceptance, data quality, trust, cyber-security, maintenance burden, and institutional capacity are decisive. Cybersyn was never completed, so it cannot prove what a mature system would have done.
+- **Plausible mechanism:** rich telemetry, shared protocols, and scoped resource credits can improve matching in routine cyber-physical systems where constraints are measurable and objectives are already legitimate.
+- **Speculative hypothesis:** machine-coordinated provisioning can reduce reliance on generalized purchasing power in some routine domains without creating programmable domination. No existing evidence demonstrates this at whole-economy scale.
+- **Normative commitment:** essential access, privacy, due process, appeal, interoperability, offline fallback, and democratic control are non-negotiable design constraints.
+- **Counterweight:** Hayek's knowledge problem remains serious. Digital systems can transmit richer signals than prices, but data richness does not eliminate tacit knowledge, incentive manipulation, value conflict, or the need for legitimacy. Automation can reduce coercion, but programmable allocation can become programmable control.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 
