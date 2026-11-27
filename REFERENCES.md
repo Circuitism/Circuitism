@@ -189,7 +189,12 @@ This bibliography is not exhaustive. It provides starting points for the major i
 - Doucouliagos, Hristos, Patrice Laroche, Douglas L. Kruse, and T. D. Stanley. (2020). “Is Profit Sharing Productive? A Meta-Regression Analysis.” *British Journal of Industrial Relations*, 58(2), 364–395.
 - Garcia-Louzao, Jose. (2021). “Employment and Wages over the Business Cycle in Worker-Owned Firms: Evidence from Spain.” *British Journal of Industrial Relations*, 59(2), 418–443.
 - Griffith-Jones, Stephany, and José Antonio Ocampo, eds. (2018). *The Future of National Development Banks*. Oxford University Press.
+- HM Revenue & Customs. (n.d.). “Employee-Ownership Trusts: Conditions—The Controlling Interest Requirement.” Capital Gains Manual CG67850.
+- Internal Revenue Service. (n.d.). “Employee Stock Ownership Plans (ESOPs).” United States Department of the Treasury.
 - Kasmir, Sharryn. (1996). *The Myth of Mondragon: Cooperatives, Politics, and Working-Class Life in a Basque Town*. SUNY Press.
+- Office of the Regulator of Community Interest Companies. (2025). *Community Interest Companies: Guidance Chapters*. UK Government.
+- Council of the European Union. (2003). *Council Regulation (EC) No 1435/2003 on the Statute for a European Cooperative Society (SCE)*. Official Journal of the European Union.
+- U.S. Department of Agriculture / U.S. Co-ops. (n.d.). *State Cooperative Statute Library*.
 - O'Boyle, Ernest H., Pankaj C. Patel, and Erik Gonzalez-Mulé. (2016). “Employee Ownership and Firm Performance: A Meta-Analysis.” *Human Resource Management Journal*, 26(4), 425–448.
 - Pérotin, Virginie. (2016). *What Do We Really Know about Worker Co-operatives?* Co-operatives UK.
 - Portes, Jonathan, Howard Reed, and Andrew Percy. (2017). *Social Prosperity for the Future: A Proposal for Universal Basic Services*. UCL Institute for Global Prosperity.

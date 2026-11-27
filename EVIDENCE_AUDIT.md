@@ -97,7 +97,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 15 Security & Geopolitics | 3 | 3 | 3 | 3 | 3 | Needs outcome evaluation of civil-defense institutions, additional cyber-physical incident cases, post-conflict repair evidence, and comparative democratic-control safeguards |
 | 16 Transition Paths | 2 | 2 | 3 | 3 | 3 | Needs jurisdiction-specific sequencing evidence, implementation-rate comparisons, and long-run outcome evaluation |
 | 17 Collapse Traps | 2 | 2 | 3 | 1 | 2 | Risk heuristics need stronger organizational and historical evidence without becoming deterministic |
-| 18 Building the New Economy | 2 | 2 | 3 | 3 | 3 | Needs jurisdiction-specific legal detail, financing term sheets, case evaluation, and pilot scorecards |
+| 18 Building the New Economy | 2 | 3 | 3 | 3 | 3 | Needs financing term sheets, jurisdiction-by-jurisdiction conversion pathways, case evaluation, insolvency analysis, and pilot scorecards |
 | Conclusion | — | 2 | 3 | 1 | 2 | Synthesis is honest but depends on the weaker chapters becoming more concrete |
 
 ### Immediate implications
@@ -217,6 +217,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Reassessed scores:** Chapter 15 ES **3**, MS **3** (from 2), BC **3**, IR **3** (from 2), CI **3**.
 - **Residual gap:** direct outcome evaluation of civil-defense institutions under attack or disaster; comparative evidence on which preparedness forms preserve democracy rather than expand emergency power; additional cyber-physical infrastructure incident cases; post-conflict repair and reconstruction evidence; standardized military-emissions data; and distributional recovery-time measurement remain incomplete.
 
+## Eleventh targeted pass — jurisdiction-specific enterprise implementation
+
+### Cooperative statutes, ESOPs, CIC asset locks, employee ownership trusts, and the European Cooperative Society
+
+- **Added evidence:** United States state cooperative-statute variability; IRS technical definition of ESOPs; United Kingdom statutory CIC asset-lock guidance; HMRC controlling-interest requirements for employee ownership trusts; European Union legal framework for the European Cooperative Society and associated employee-participation directive.
+- **Editorial effect:** Chapter 18 now treats legal form as institutional machinery rather than a list of inspiring labels. It distinguishes asset locks from democratic control, employee ownership vehicles from worker cooperatives, cross-border legal wrappers from effective federation, and incorporation from financing, tax, securities, labor, insolvency, and governance alignment. The implementation analysis now tests ownership, governance, finance, and mission alignment explicitly.
+- **Reassessed scores:** Chapter 18 ES **2**, MS **3** (from 2), BC **3**, IR **3**, CI **3**.
+- **Residual gap:** financing term sheets, leveraged conversion mechanics, repurchase-obligation analysis, jurisdiction-by-jurisdiction securities and tax treatment, insolvency behavior, member-entry/exit design, public-procurement eligibility, trust and trustee governance evaluation, comparative steward-ownership forms, and empirical conversion case series remain incomplete.
+
 ## Cross-manuscript claim clusters
 
 ### Cluster A: The allocation stack
@@ -305,4 +314,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Technology/AI evidence pass completed for task-level productivity, automation displacement, algorithmic proxy bias, deliberative facilitation, compute concentration, data-center energy, hidden labor, and emerging regulation
 - [x] Machine-allocation evidence pass completed for school matching, organ allocation, automated demand response, mutual credit, and water-quality trading
 - [x] Security implementation pass completed for civil-defense doctrine, recovery-time planning, NotPetya supply-chain propagation, and military-emissions accounting gaps
+- [x] Enterprise legal-implementation pass completed for state cooperative statutes, ESOPs, CIC asset locks, employee ownership trusts, and the European Cooperative Society
 - [x] Structural verification completed

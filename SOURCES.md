@@ -1407,6 +1407,45 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Caution:** one place-based study cannot prove general effectiveness; causality, mechanism, durability, and transferability require further evaluation.
 - **Used mainly in:** Chapters 16, 18.
 
+### United States Department of Agriculture / U.S. Co-ops, State Cooperative Statute Library
+
+- **Use in manuscript:** jurisdiction-specific cooperative legal variability in the United States.
+- **Status:** [E] [P] [V]
+- **Supports:** cooperative statutes differ substantially by state; cooperative development depends on incorporation, enabling, tax, securities, finance, governance, and dissolution provisions rather than a uniform national legal form.
+- **Used mainly in:** Chapter 18.
+
+### United States Internal Revenue Service, “Employee Stock Ownership Plans”
+
+- **Use in manuscript:** technical distinction between ESOPs and democratic worker cooperatives.
+- **Status:** [E] [V]
+- **Supports:** an ESOP is an IRC section 401(a) qualified defined-contribution plan designed to invest primarily in qualifying employer securities; IRS and Department of Labor share jurisdiction over some features.
+- **Caution:** legal description is not evidence of democratic governance or firm performance.
+- **Used mainly in:** Chapter 18.
+
+### United Kingdom Office of the Regulator of Community Interest Companies, CIC guidance
+
+- **Use in manuscript:** statutory asset lock as mission-protection infrastructure.
+- **Status:** [E] [V]
+- **Supports:** all community interest companies have a compulsory asset lock intended to ensure that assets and surpluses are used for community benefit.
+- **Caution:** asset lock constrains private extraction but does not guarantee democratic control, adequate finance, worker voice, or service quality.
+- **Used mainly in:** Chapter 18.
+
+### United Kingdom HM Revenue & Customs, employee-ownership trust guidance and Finance Act 2014 framework
+
+- **Use in manuscript:** legal mechanics of indirect employee ownership.
+- **Status:** [E] [V]
+- **Supports:** qualifying employee-ownership-trust arrangements require a controlling interest—more than 50 percent of ordinary share capital, voting power, profit rights, and winding-up rights—held for the benefit of eligible employees under specified conditions.
+- **Caution:** the trust form does not automatically create meaningful employee voice; trustee design, financing, succession, and governance remain decisive.
+- **Used mainly in:** Chapter 18.
+
+### Council Regulation (EC) No 1435/2003 and Directive 2003/72/EC, European Cooperative Society
+
+- **Use in manuscript:** cross-border cooperative legal infrastructure.
+- **Status:** [E] [P] [V]
+- **Supports:** the SCE creates a European legal form for cooperatives operating across member states, with employee information, consultation, and participation addressed through the supplementary directive.
+- **Caution:** the SCE does not harmonize all taxation, finance, labor relations, cooperative culture, or administrative burden; it is legal infrastructure, not proof of cooperative success.
+- **Used mainly in:** Chapter 18.
+
 ### Community wealth-building literature and practice
 
 - **Use in manuscript:** anchor institutions, local ownership, employee conversion, land trusts.
@@ -1433,6 +1472,7 @@ The next audit pass should prioritize these claim clusters:
 10. **Measurement:** composite-indicator methodology, performance-management meta-analysis, NHS gaming evidence, wellbeing-dashboard country cases, SDG political-impact evidence, participatory-accountability evidence, and quantification-as-power analysis are now integrated. The next pass needs direct comparison among dashboard architectures, data-production cost estimates, participatory evaluation quality measures, private-sector capture cases, and cases where dashboard complexity itself becomes capture. [P]
 11. **Energy and throughput:** decoupling systematic review, global material-extraction evidence, final-stage EROI, EROI boundary critique, economy-wide rebound evidence, and IPCC clean-energy cost/system evidence are now integrated. The next pass still needs sectoral decarbonization and demand-reduction pathways, mineral and land-use accounting for energy transition, storage/grid cost integration, consumption-based trade leakage, circularity limits by material, fully integrated renewable-system EROI, and jurisdiction-specific sufficiency-policy evidence. [M]
 12. **Technology and AI:** bounded generative-AI productivity evidence, automation displacement/reinstatement evidence, algorithmic proxy bias, deliberative facilitation experiments, frontier-model concentration, data-center electricity estimates, hidden labor, EU AI Act, and NIST AI RMF are now integrated. The next pass needs independent model-evaluation methods, long-run labor/distribution outcomes, data-center lifecycle water/material/mineral accounting, comparative enforcement capacity, open-weight diffusion-versus-misuse evidence, public-compute governance cases, and community-controlled data-institution pilots. [M]
+13. **Enterprise legal implementation:** United States state cooperative-statute variability, ESOP mechanics, United Kingdom CIC asset locks and EOT controlling-interest requirements, and the European Cooperative Society framework are now integrated. The next pass needs financing term sheets, leveraged conversion mechanics, repurchase-obligation analysis, comparative securities/tax treatment, insolvency behavior, member-entry/exit design, procurement eligibility, trustee governance evaluation, steward-ownership comparisons, and empirical conversion case series. [P]
 
 ## Editorial rule for manuscript chapters
 
