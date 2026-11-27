@@ -1002,6 +1002,63 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Caution:** campaign outcomes are historically contingent and should not be treated as fixed probabilities for future conflicts.
 - **Used mainly in:** Chapter 15.
 
+### NATO, “Resilience, Civil Preparedness and Article 3”
+
+- **Use in manuscript:** concrete civil-preparedness doctrine and baseline resilience functions.
+- **Status:** [E] [P] [V]
+- **Supports:** civil preparedness has continuity-of-government, continuity-of-essential-services, and civil-support functions; baseline requirements include resilient energy, food and water, health/mass-casualty capacity, communications, transport, and management of uncontrolled population movement.
+- **Caution:** alliance doctrine is design evidence, not proof of performance or democratic transferability.
+- **Used mainly in:** Chapter 15.
+
+### Government of Sweden and Swedish Civil Contingencies Agency, total-defence and civil-defence guidance
+
+- **Use in manuscript:** whole-of-society civil-defense model.
+- **Status:** [E] [M] [V]
+- **Supports:** Swedish doctrine divides total defence into military and civil defence, assigns roles to residents, agencies, municipalities, regions, firms, and voluntary organizations, and expects most households to manage independently for at least a week in serious crisis so help can target those most in need.
+- **Caution:** doctrine depends on institutional context, trust, administrative capacity, and alliance setting; it is not direct evidence of effectiveness under attack.
+- **Used mainly in:** Chapter 15.
+
+### Finnish Government, *Security Strategy for Society* (2025)
+
+- **Use in manuscript:** comprehensive-security model linking authorities, businesses, organizations, and citizens around vital societal functions.
+- **Status:** [E] [M] [V]
+- **Supports:** comprehensive security treats collaboration across societal actors as the foundation of resilience and includes psychological resilience among vital capacities.
+- **Caution:** strategy text is doctrinal rather than outcome evaluation.
+- **Used mainly in:** Chapter 15.
+
+### Therese P. McAllister, *Community Resilience Planning Guide for Buildings and Infrastructure Systems, Volume I* (2015)
+
+- **Bibliographic anchor:** NIST Special Publication 1190v1. DOI `10.6028/NIST.SP.1190v1`.
+- **Use in manuscript:** recovery-time governance and infrastructure prioritization.
+- **Status:** [E] [P] [V]
+- **Supports:** communities should compare desired performance goals with anticipated performance of existing systems, expressed as time to recovery of function, and prioritize gaps that affect social and economic recovery.
+- **Used mainly in:** Chapter 15.
+
+### Matteo Crosignani, Marco Macchiavelli, and André F. Silva, “Pirates without Borders” (2023)
+
+- **Bibliographic anchor:** *Journal of Financial Economics*, 147(2), 432–448. DOI `10.1016/j.jfineco.2022.12.002`.
+- **Use in manuscript:** empirical cyber-incident case showing supply-chain propagation.
+- **Status:** [E] [M] [V]
+- **Supports:** the NotPetya shock propagated from directly hit firms to customers, causing a fourfold amplification of the initial drop in profits; customers with fewer alternative suppliers experienced larger losses, liquidity buffers and borrowing moderated the shock, and affected customers persistently reconfigured supplier relationships toward stronger cybersecurity.
+- **Used mainly in:** Chapter 15.
+
+### Neta C. Crawford, *Pentagon Fuel Use, Climate Change, and the Costs of War* (2019)
+
+- **Use in manuscript:** United States military fuel-use and greenhouse-gas estimates.
+- **Status:** [E] [M] [V]
+- **Supports:** estimated roughly 1.2 billion metric tons of greenhouse-gas emissions from the United States military between 2001 and 2017, with more than 400 million metric tons directly attributable to war-related fuel consumption.
+- **Caution:** estimates rely on incomplete public data and are not a precise audited account; uncertainty is itself evidence of weak emissions governance.
+- **Used mainly in:** Chapter 15.
+
+### Mohammad Ali Rajaeifar et al., “Decarbonize the Military—Mandate Emissions Reporting” (2022)
+
+- **Bibliographic anchor:** *Nature*, 611(7934), 29–32. DOI `10.1038/d41586-022-03444-7`.
+- **Use in manuscript:** global military-emissions accounting gap.
+- **Status:** [M] [C] [V]
+- **Supports:** global military emissions estimates range roughly from 1 to 5 percent of global emissions, but the wide range reflects poor reporting and inconsistent accounting; militaries remain largely outside robust emissions-reporting regimes.
+- **Caution:** commentary rather than a comprehensive measurement study; use as a governance warning, not a settled emissions coefficient.
+- **Used mainly in:** Chapter 15.
+
 ---
 
 ## 12. Culture, framing, norms, and collective meaning
@@ -1371,7 +1428,7 @@ The next audit pass should prioritize these claim clusters:
 5. **Community land trusts and public banking:** Bourassa, Davis and Stokes, and Griffith-Jones and Ocampo now anchor the discussion; the next pass needs comparative housing evaluations, tenant-centered evidence, racial-equity analysis, and clearer separation between municipal public banks and national development banks. [P]
 6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., Campbell et al., OECD, Jacquet and van der Does, and Caluwaerts et al. now anchor both promise and evidence limits. The next pass needs systematic evidence on implementation rates, cherry-picking by decision-makers, political reversal, public communication quality, participant representativeness after non-response, and long-run distributive effects. [M]
 7. **Natural-capital accounting and ecosystem-service payments:** carbon-credit, biodiversity-offset, PES, and valuation-centrism counterweights are now integrated. The next pass needs indigenous and community tenure impacts, jurisdictional offset design, restoration permanence under climate change, and empirical comparison between regulation, public stewardship finance, and market instruments. [M]
-8. **Security:** Mach et al., von Uexkull and Buhaug, Peksen, Pinna Pintor et al., Valeriano and Maness, Hosseini et al., Sun et al., and Chenoweth now anchor climate-conflict uncertainty, sanctions limits, cyber restraint, resilience measurement, infrastructure interdependence, and civil-resistance decline. The next pass needs concrete civil-defense doctrine, cyber-incident cases, military emissions accounting, infrastructure recovery prioritization, positive post-conflict repair evidence, and comparative nonviolent civilian-defense institutions. [M]
+8. **Security:** climate-conflict uncertainty, sanctions limits, cyber restraint, resilience measurement, infrastructure interdependence, civil-resistance decline, NATO/Swedish/Finnish civil-preparedness doctrine, NIST recovery-time planning, NotPetya supply-chain propagation, and military-emissions accounting gaps are now integrated. The next pass needs outcome evaluation of civil-defense institutions, comparative democratic-control safeguards, additional cyber-physical incident cases, positive post-conflict repair evidence, standardized military-emissions data, and distributional recovery-time measurement. [M]
 9. **Culture:** framing, identity-protective cognition, social norms, synchrony, arts-health evidence and critique, cultural labor and participation inequality, memory-institution experiments, youth-camp and mass-gathering evidence, arts-led regeneration counterweights, and cultural evolution are now integrated. The next pass still needs longitudinal causal evidence on durable behavior change, comparative cultural-funding models, participatory-memory governance cases, arts access for marginalized communities, non-self-report ritual measures, and direct institution-culture feedback experiments. [M]
 10. **Measurement:** composite-indicator methodology, performance-management meta-analysis, NHS gaming evidence, wellbeing-dashboard country cases, SDG political-impact evidence, participatory-accountability evidence, and quantification-as-power analysis are now integrated. The next pass needs direct comparison among dashboard architectures, data-production cost estimates, participatory evaluation quality measures, private-sector capture cases, and cases where dashboard complexity itself becomes capture. [P]
 11. **Energy and throughput:** decoupling systematic review, global material-extraction evidence, final-stage EROI, EROI boundary critique, economy-wide rebound evidence, and IPCC clean-energy cost/system evidence are now integrated. The next pass still needs sectoral decarbonization and demand-reduction pathways, mineral and land-use accounting for energy transition, storage/grid cost integration, consumption-based trade leakage, circularity limits by material, fully integrated renewable-system EROI, and jurisdiction-specific sufficiency-policy evidence. [M]

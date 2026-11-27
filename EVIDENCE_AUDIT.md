@@ -94,7 +94,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 12 Technology & AI | 3 | 3 | 3 | 3 | 3 | Needs independent model evaluation, long-run labor/distribution outcomes, data-center lifecycle accounting, open-weight security evidence, and enforcement-capacity comparisons |
 | 13 Machine Economies | 3 | 3 | 3 | 3 | 3 | Highest speculative load remains; needs direct scoped ecological-credit pilots, logistics case evidence, implementation-cost analysis, and comparative evaluation against simpler allocation rules |
 | 14 Culture & Art | 3 | 2 | 3 | 2 | 3 | Needs longitudinal causal evidence on whether cultural institutions sustain behavior change across diverse publics |
-| 15 Security & Geopolitics | 3 | 2 | 3 | 2 | 3 | Needs concrete civil-defense doctrine, cyber-incident cases, military-emissions accounting, recovery prioritization, and comparative civilian-defense institutions |
+| 15 Security & Geopolitics | 3 | 3 | 3 | 3 | 3 | Needs outcome evaluation of civil-defense institutions, additional cyber-physical incident cases, post-conflict repair evidence, and comparative democratic-control safeguards |
 | 16 Transition Paths | 2 | 2 | 3 | 3 | 3 | Needs jurisdiction-specific sequencing evidence, implementation-rate comparisons, and long-run outcome evaluation |
 | 17 Collapse Traps | 2 | 2 | 3 | 1 | 2 | Risk heuristics need stronger organizational and historical evidence without becoming deterministic |
 | 18 Building the New Economy | 2 | 2 | 3 | 3 | 3 | Needs jurisdiction-specific legal detail, financing term sheets, case evaluation, and pilot scorecards |
@@ -208,6 +208,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Reassessed scores:** Chapter 13 ES **3** (from 2), MS **3** (from 2), BC **3**, IR **3** (from 2), CI **3**.
 - **Residual gap:** direct empirical pilots of scoped ecological resource credits outside pollution trading; logistics optimization case evidence suitable for public audit; implementation-cost analysis of privacy-preserving telemetry; comparisons of programmable allocation with queues, prices, rations, and human committees; failure autopsies of cyber-physical allocation systems; and whole-system democratic-governance evidence remain incomplete.
 
+## Tenth targeted pass — civil defense, infrastructure recovery, cyber propagation, and military emissions
+
+### Whole-of-society preparedness doctrine, recovery-time governance, NotPetya, and ecological cost of militarization
+
+- **Added evidence:** NATO civil-preparedness baseline requirements; Swedish total-defence/civil-defence doctrine and household preparedness guidance; Finnish comprehensive-security strategy; NIST community-resilience recovery-time methodology; NotPetya supply-chain propagation evidence; United States military fuel-use estimates; global military-emissions reporting-gap analysis.
+- **Editorial effect:** Chapter 15 now translates “resilience” into institutional doctrine and operational planning rather than using it as a slogan. It distinguishes doctrinal design from outcome evidence; treats household, municipal, corporate, civic, and psychological preparedness as security infrastructure while warning against militarization of everyday life; defines recovery prioritization around time-to-restoration of socially necessary functions; and grounds cyber and ecological-security claims in concrete cases and accounting gaps.
+- **Reassessed scores:** Chapter 15 ES **3**, MS **3** (from 2), BC **3**, IR **3** (from 2), CI **3**.
+- **Residual gap:** direct outcome evaluation of civil-defense institutions under attack or disaster; comparative evidence on which preparedness forms preserve democracy rather than expand emergency power; additional cyber-physical infrastructure incident cases; post-conflict repair and reconstruction evidence; standardized military-emissions data; and distributional recovery-time measurement remain incomplete.
+
 ## Cross-manuscript claim clusters
 
 ### Cluster A: The allocation stack
@@ -295,4 +304,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Energy evidence pass completed for material scale, decoupling, rebound, EROI boundaries, clean-energy cost decline, and system-integration limits
 - [x] Technology/AI evidence pass completed for task-level productivity, automation displacement, algorithmic proxy bias, deliberative facilitation, compute concentration, data-center energy, hidden labor, and emerging regulation
 - [x] Machine-allocation evidence pass completed for school matching, organ allocation, automated demand response, mutual credit, and water-quality trading
+- [x] Security implementation pass completed for civil-defense doctrine, recovery-time planning, NotPetya supply-chain propagation, and military-emissions accounting gaps
 - [x] Structural verification completed

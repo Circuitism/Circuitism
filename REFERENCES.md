@@ -153,12 +153,19 @@ This bibliography is not exhaustive. It provides starting points for the major i
 - Buzan, Barry. (1991). *People, States and Fear: An Agenda for International Security Studies in the Post-Cold War Era*. Lynne Rienner.
 - Chenoweth, Erica. (2020). “The Future of Nonviolent Resistance.” *Journal of Democracy*, 31(3), 69–84.
 - Chenoweth, Erica, and Maria J. Stephan. (2011). *Why Civil Resistance Works: The Strategic Logic of Nonviolent Conflict*. Columbia University Press.
+- Crawford, Neta C. (2019). *Pentagon Fuel Use, Climate Change, and the Costs of War*. Costs of War Project, Watson Institute, Brown University.
+- Crosignani, Matteo, Marco Macchiavelli, and André F. Silva. (2023). “Pirates without Borders: The Propagation of Cyberattacks through Firms' Supply Chains.” *Journal of Financial Economics*, 147(2), 432–448. https://doi.org/10.1016/j.jfineco.2022.12.002
 - Deudney, Daniel H. (2007). *Bounding Power: Republican Security Theory from the Polis to the Global Village*. Princeton University Press.
 - Farrell, Henry, and Abraham L. Newman. (2019). “Weaponized Interdependence: How Global Economic Networks Shape State Coercion.” *International Security*.
+- Finnish Government. (2025). *Security Strategy for Society*. Government Resolution, Publications of the Finnish Government 2025:3.
+- Government of Sweden. (n.d.). “Total Defence” and “This Is Civil Defence.” Government Offices of Sweden; Swedish Civil Contingencies Agency. (2024). *In Case of Crisis or War*.
 - Hosseini, Seyedmohsen, Kash Barker, and Jose E. Ramirez-Marquez. (2016). “A Review of Definitions and Measures of System Resilience.” *Reliability Engineering & System Safety*, 145, 47–61.
 - Mach, Katharine J., Caroline M. Kraan, W. Neil Adger, Halvard Buhaug, Marshall Burke, James D. Fearon, Christopher B. Field, Cullen S. Hendrix, Jean-Francois Maystadt, John O'Loughlin, Philip Roessler, Jürgen Scheffran, Kenneth A. Schultz, and Nina von Uexkull. (2019). “Climate as a Risk Factor for Armed Conflict.” *Nature*, 571, 193–197.
+- McAllister, Therese P. (2015). *Community Resilience Planning Guide for Buildings and Infrastructure Systems, Volume I*. NIST Special Publication 1190v1. https://doi.org/10.6028/NIST.SP.1190v1
+- NATO. (n.d.). “Resilience, Civil Preparedness and Article 3.” North Atlantic Treaty Organization.
 - Peksen, Dursun. (2019). “When Do Imposed Economic Sanctions Work? A Critical Review of the Sanctions Effectiveness Literature.” *Defence and Peace Economics*, 30(6), 635–647.
 - Pinna Pintor, Matteo, Marc Suhrcke, and Christoph Hamelmann. (2023). “The Impact of Economic Sanctions on Health and Health Systems in Low-Income and Middle-Income Countries: A Systematic Review and Narrative Synthesis.” *BMJ Global Health*, 8(2), e010968.
+- Rajaeifar, Mohammad Ali, Oliver Belcher, Stuart Parkinson, Benjamin Neimark, Doug Weir, Kirsti Ashworth, Reuben Larbi, and Oliver Heidrich. (2022). “Decarbonize the Military—Mandate Emissions Reporting.” *Nature*, 611(7934), 29–32. https://doi.org/10.1038/d41586-022-03444-7
 - Schelling, Thomas C. (1966). *Arms and Influence*. Yale University Press.
 - Sun, Wenjuan, Paolo Bocchini, and Brian D. Davison. (2022). “Overview of Interdependency Models of Critical Infrastructure for Resilience Assessment.” *Natural Hazards Review*, 23(1), 04021058.
 - Valeriano, Brandon, and Ryan C. Maness. (2014). “The Dynamics of Cyber Conflict between Rival Antagonists, 2001–11.” *Journal of Peace Research*, 51(3), 347–360.
