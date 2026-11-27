@@ -704,6 +704,75 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Supports:** central actors can weaponize network position in finance and information systems.
 - **Used mainly in:** Chapter 15.
 
+### Dursun Peksen, “When Do Imposed Economic Sanctions Work?” (2019)
+
+- **Bibliographic anchor:** *Defence and Peace Economics*, 30(6), 635–647. DOI `10.1080/10242694.2019.1625250`.
+- **Use in manuscript:** critical evidence discipline on sanctions effectiveness.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** sanctions scholarship is weakened by sender-biased interpretations of effectiveness, static datasets, state-centric bargaining assumptions, and difficulty isolating sanctions from incentives, diplomacy, and other instruments.
+- **Caution:** a critical review does not prove sanctions never work; it shows that success claims must define objectives, counterfactuals, time horizons, and collateral costs.
+- **Used mainly in:** Chapter 15.
+
+### Matteo Pinna Pintor, Marc Suhrcke, and Christoph Hamelmann, “The Impact of Economic Sanctions on Health and Health Systems” (2023)
+
+- **Bibliographic anchor:** *BMJ Global Health*, 8(2), e010968. DOI `10.1136/bmjgh-2022-010968`.
+- **Use in manuscript:** humanitarian and health consequences of economic sanctions.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** in a systematic review of evidence from low- and middle-income countries, 21 of 27 usable impact-estimate studies reported consistently adverse effects on health or health systems; prospective health-risk assessment is rarely incorporated into sanctions design.
+- **Caution:** evidence base is geographically concentrated, observational, and subject to multiple bias risks; use as a serious warning, not proof that every sanction has identical effects.
+- **Used mainly in:** Chapter 15.
+
+### Katharine J. Mach et al., “Climate as a Risk Factor for Armed Conflict” (2019)
+
+- **Bibliographic anchor:** *Nature*, 571, 193–197. DOI `10.1038/s41586-019-1300-6`.
+- **Use in manuscript:** calibrated climate-conflict risk assessment.
+- **Status:** [E] [M] [V]
+- **Supports:** structured expert judgment concludes that climate variability and change have affected organized armed conflict within countries; best estimates place climate influence at 3–20 percent of conflict risk over the past century, while low socioeconomic development, weak state capability, intergroup inequality, and recent violent conflict are judged more influential.
+- **Caution:** expert judgment is not direct causal measurement, and mechanisms remain a key uncertainty; do not reduce the finding to “climate causes war.”
+- **Used mainly in:** Chapter 15.
+
+### Nina von Uexkull and Halvard Buhaug, “Security Implications of Climate Change” (2021)
+
+- **Bibliographic anchor:** *Journal of Peace Research*, 58(1), 3–17. DOI `10.1177/0022343320984210`.
+- **Use in manuscript:** state of the climate-security research field.
+- **Status:** [E] [M] [V]
+- **Supports:** research has advanced in specifying indirect causal pathways and scope conditions linking climatic conditions to conflict-related outcomes, while long-term gradual climate impacts and conflict potential of policy responses remain important gaps.
+- **Used mainly in:** Chapter 15.
+
+### Brandon Valeriano and Ryan C. Maness, “The Dynamics of Cyber Conflict between Rival Antagonists, 2001–11” (2014)
+
+- **Bibliographic anchor:** *Journal of Peace Research*, 51(3), 347–360. DOI `10.1177/0022343313518940`.
+- **Use in manuscript:** empirical counterweight to cyberwar catastrophism.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** dataset of 110 cyber incidents and 45 cyber disputes found limited magnitude and frequency, substantial restraint, and regional concentration; only 20 of 126 active rivals engaged in cyber conflict during the period.
+- **Caution:** the historical record is short, classified operations are undercounted, and expanding cyber-physical coupling creates tail risks not captured by early data.
+- **Used mainly in:** Chapter 15.
+
+### Seyedmohsen Hosseini, Kash Barker, and Jose E. Ramirez-Marquez, “A Review of Definitions and Measures of System Resilience” (2016)
+
+- **Bibliographic anchor:** *Reliability Engineering & System Safety*, 145, 47–61. DOI `10.1016/j.ress.2015.08.006`.
+- **Use in manuscript:** conceptual and measurement discipline for infrastructure resilience.
+- **Status:** [E] [M] [V]
+- **Supports:** resilience is defined and measured inconsistently across disciplines; capacities include absorption, adaptation, recovery, and sometimes transformation, and no single metric captures all dimensions.
+- **Used mainly in:** Chapter 15.
+
+### Wenjuan Sun, Paolo Bocchini, and Brian D. Davison, “Overview of Interdependency Models of Critical Infrastructure for Resilience Assessment” (2022)
+
+- **Bibliographic anchor:** *Natural Hazards Review*, 23(1), 04021058. DOI `10.1061/(ASCE)NH.1527-6996.0000535`.
+- **Use in manuscript:** critical-infrastructure interdependency and cascading-failure modeling.
+- **Status:** [E] [M] [V]
+- **Supports:** critical infrastructure interdependence can introduce vulnerability and cascading failures; models include dependency tables, interaction rules, and data-driven approaches, but inconsistent usage and lack of technical guidance hinder practical application.
+- **Used mainly in:** Chapter 15.
+
+### Erica Chenoweth, “The Future of Nonviolent Resistance” (2020)
+
+- **Bibliographic anchor:** *Journal of Democracy*, 31(3), 69–84. DOI `10.1353/jod.2020.0046`.
+- **Use in manuscript:** updated evidence and caution on civil-resistance effectiveness.
+- **Status:** [E] [M] [V]
+- **Supports:** among 565 campaigns over the past 120 years, about 51 percent of nonviolent campaigns achieved outright success versus about 26 percent of violent campaigns; since 2010, less than 34 percent of nonviolent revolutionary campaigns and about 8 percent of violent campaigns succeeded, indicating declining effectiveness amid authoritarian adaptation.
+- **Caution:** campaign outcomes are historically contingent and should not be treated as fixed probabilities for future conflicts.
+- **Used mainly in:** Chapter 15.
+
 ---
 
 ## 12. Culture, framing, norms, and collective meaning
@@ -911,7 +980,7 @@ The next audit pass should prioritize these claim clusters:
 5. **Community land trusts and public banking:** Bourassa, Davis and Stokes, and Griffith-Jones and Ocampo now anchor the discussion; the next pass needs comparative housing evaluations, tenant-centered evidence, racial-equity analysis, and clearer separation between municipal public banks and national development banks. [P]
 6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., Campbell et al., OECD, Jacquet and van der Does, and Caluwaerts et al. now anchor both promise and evidence limits. The next pass needs systematic evidence on implementation rates, cherry-picking by decision-makers, political reversal, public communication quality, participant representativeness after non-response, and long-run distributive effects. [M]
 7. **Natural-capital accounting and ecosystem-service payments:** carbon-credit, biodiversity-offset, PES, and valuation-centrism counterweights are now integrated. The next pass needs indigenous and community tenure impacts, jurisdictional offset design, restoration permanence under climate change, and empirical comparison between regulation, public stewardship finance, and market instruments. [M]
-8. **Security:** Chenoweth and Stephan now anchor civil resistance; add climate-conflict uncertainty, cyber operations, infrastructure resilience, and nonviolent civilian defense literature. [M]
+8. **Security:** Mach et al., von Uexkull and Buhaug, Peksen, Pinna Pintor et al., Valeriano and Maness, Hosseini et al., Sun et al., and Chenoweth now anchor climate-conflict uncertainty, sanctions limits, cyber restraint, resilience measurement, infrastructure interdependence, and civil-resistance decline. The next pass needs concrete civil-defense doctrine, cyber-incident cases, military emissions accounting, infrastructure recovery prioritization, positive post-conflict repair evidence, and comparative nonviolent civilian-defense institutions. [M]
 9. **Culture:** framing, identity-protective cognition, social norms, synchrony, and screen-time counterweights are now integrated. The next pass still needs evidence on collective memory, cultural institutions, arts funding, cultural evolution, and durable ritual effects outside laboratory settings. [M]
 10. **Measurement:** composite-indicator weighting, aggregation, uncertainty, sensitivity, and compensability constraints are now integrated into the framework. The next pass needs empirical comparison of dashboard use in real organizations, participatory evaluation quality, data-capacity costs, and capture cases across public and private measurement systems. [P]
 

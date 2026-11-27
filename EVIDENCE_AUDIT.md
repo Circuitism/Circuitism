@@ -94,7 +94,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 12 Technology & AI | 2 | 2 | 3 | 2 | 3 | Needs current technical, labor, energy, and regulatory specificity rather than broad AI framing |
 | 13 Machine Economies | 1 | 2 | 3 | 2 | 3 | Highest speculative load; needs bounded pilots, incentive-compatible design, and security evidence |
 | 14 Culture & Art | 1 | 1 | 3 | 1 | 2 | Least empirically specific chapter; needs stronger cultural-evidence mechanisms |
-| 15 Security & Geopolitics | 2 | 2 | 3 | 2 | 3 | Needs deeper cyber, climate-conflict, nonviolent-defense, and infrastructure-resilience evidence |
+| 15 Security & Geopolitics | 3 | 2 | 3 | 2 | 3 | Needs concrete civil-defense doctrine, cyber-incident cases, military-emissions accounting, recovery prioritization, and comparative civilian-defense institutions |
 | 16 Transition Paths | 2 | 2 | 3 | 2 | 2 | Needs comparative transition cases and clearer sequencing evidence |
 | 17 Collapse Traps | 2 | 2 | 3 | 1 | 2 | Risk heuristics need stronger organizational and historical evidence without becoming deterministic |
 | 18 Building the New Economy | 2 | 2 | 3 | 2 | 2 | Needs jurisdiction-specific legal detail, case evaluation, and pilot scorecards |
@@ -153,6 +153,15 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 - **Editorial effect:** Chapter 10 now distinguishes internal deliberative capacity from external democratic consequence. It treats citizens' assemblies as representative learning organs whose value depends on selection quality, facilitation, evidence access, public communication, authority design, and implementation pathways—not as generic legitimacy machines. It also states that depolarization is design-conditioned and that selective implementation or superficial congruence can manufacture the appearance of impact.
 - **Reassessed scores:** ES **3** (from 2), MS **2**, BC **3**, IR **3** (from 2), CI **3**.
 - **Residual gap:** systematic evidence on implementation rates, cherry-picking by decision-makers, political reversal, participant representativeness after non-response, public communication quality, long-run distributive effects, and permanent-model performance remains incomplete.
+
+## Fourth targeted pass — security and geopolitical resilience
+
+### Climate-conflict, sanctions, cyber operations, infrastructure resilience, and civil resistance
+
+- **Added evidence:** expert assessment estimating climate influence on 3–20 percent of past intrastate conflict risk while ranking state capability, development, inequality, and recent violence as more influential; climate-security field review emphasizing indirect pathways and unresolved policy-response conflict risks; critical review of sanctions-effectiveness literature; systematic review of sanctions impacts on health systems; empirical cyber-conflict data showing restraint and regional concentration in early interstate interactions; engineering reviews of resilience measurement and critical-infrastructure interdependence; updated civil-resistance evidence showing both historical advantage and post-2010 decline.
+- **Editorial effect:** Chapter 15 now rejects three simplifying frames: climate determinism, cyberwar catastrophism, and sanctions as costless precision coercion. Security is treated as the preservation of critical capabilities across coupled infrastructural, ecological, informational, organizational, and military systems. Civil resistance is treated as disciplined capability rather than moral exhortation, with explicit attention to authoritarian adaptation.
+- **Reassessed scores:** ES **3** (from 2), MS **2**, BC **3**, IR **2**, CI **3**.
+- **Residual gap:** concrete civil-defense doctrine, cyber-incident case analysis, military emissions accounting, infrastructure recovery prioritization, positive post-conflict repair evidence, and comparative nonviolent civilian-defense institutions remain underdeveloped.
 
 ## Cross-manuscript claim clusters
 
@@ -234,4 +243,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Reference bibliography synchronized with `SOURCES.md`
 - [x] Evidence sections standardized across chapters
 - [x] Democratic-innovation evidence pass completed for citizens' assemblies, deliberative quality, spillover limits, evaluation methods, and implementation pathways
+- [x] Security evidence pass completed for climate-conflict uncertainty, sanctions, cyber operations, infrastructure resilience, and civil-resistance adaptation
 - [x] Structural verification completed
