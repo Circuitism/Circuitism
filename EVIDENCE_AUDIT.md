@@ -82,7 +82,7 @@ Scores are editorial judgments after the first evidence-discipline pass, using t
 | 00 Introduction | 1 | 2 | 3 | 2 | 2 | Needs concrete demonstrations of the allocation stack |
 | 01 Dark Psychology | 2 | 2 | 3 | 2 | 2 | Needs deeper empirical literature on incentives, status, scarcity, and institutional selection |
 | 02 Energy Science | 3 | 2 | 3 | 2 | 2 | Needs more detailed decoupling, EROI, and sectoral throughput evidence |
-| 03 Harmonic Math | 2 | 2 | 3 | 2 | 3 | Needs actual causal-loop and stock-flow examples |
+| 03 Harmonic Math | 2 | 2 | 3 | 2 | 3 | Needs additional empirical causal-loop examples, calibrated system-dynamic models, and clearer tests for when modeling improves intervention design |
 | 04 Emergent Biology | 2 | 2 | 3 | 1 | 3 | Biological analogies still require stricter translation into testable institutions |
 | 05 Anthropology | 3 | 2 | 3 | 2 | 2 | Needs more precise scaling cases and failure comparisons |
 | 06 Sociology | 2 | 2 | 3 | 2 | 3 | Needs stronger causal evidence on trust, social capital, and institutional performance |
@@ -141,9 +141,9 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 
 ### Measurement architecture
 
-- **Added evidence:** OECD/JRC composite-indicator methodology, including the importance of weighting, normalization, aggregation, uncertainty analysis, sensitivity analysis, and compensability.
-- **Editorial effect:** `MEASUREMENT_FRAMEWORK.md` now explicitly distinguishes non-compensable constraints, domain dashboards, and optional communication indices. It treats aggregation as a constitutional decision about what may be traded and who may interpret compressed evidence.
-- **Residual gap:** the framework still needs empirical comparison of dashboard use in real organizations, participatory evaluation quality, and cases where complexity itself becomes a capture mechanism.
+- **Added evidence:** OECD/JRC composite-indicator methodology, including the importance of weighting, normalization, aggregation, uncertainty analysis, sensitivity analysis, and compensability; public-sector performance-management meta-analysis; NHS target-and-gaming evidence; OECD wellbeing-dashboard country cases; SDG political-impact meta-analysis; realist systematic review of citizen engagement; socio-legal analysis of quantification as power.
+- **Editorial effect:** `MEASUREMENT_FRAMEWORK.md` now explicitly distinguishes non-compensable constraints, domain dashboards, and optional communication indices. It treats aggregation as a constitutional decision about what may be traded and who may interpret compressed evidence. It also distinguishes learning, constraint, and consequence-linked indicators; ties measurement value to management practice; and requires operational linkage for participatory evaluation. Chapter 3 now includes a concrete maintenance-debt stock-flow loop and a bounded empirical warning against dashboard maximalism.
+- **Residual gap:** the framework still needs direct empirical comparison among specific dashboard architectures, data-production cost estimates, participatory evaluation quality measures, private-sector capture cases, and cases where complexity itself becomes a capture mechanism.
 
 ## Third targeted pass — democratic innovation
 
@@ -244,4 +244,5 @@ Each chapter should make it possible for a critical reader to answer:
 - [x] Evidence sections standardized across chapters
 - [x] Democratic-innovation evidence pass completed for citizens' assemblies, deliberative quality, spillover limits, evaluation methods, and implementation pathways
 - [x] Security evidence pass completed for climate-conflict uncertainty, sanctions, cyber operations, infrastructure resilience, and civil-resistance adaptation
+- [x] Measurement evidence pass completed for performance management, target gaming, wellbeing dashboards, SDG implementation, participatory accountability, and quantification power
 - [x] Structural verification completed

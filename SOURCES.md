@@ -170,6 +170,59 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Importance:** supports the Circuitist refusal to collapse non-substitutable ecological and social constraints into a single compensating score.
 - **Used mainly in:** `MEASUREMENT_FRAMEWORK.md`, Chapter 3.
 
+### Ed Gerrish, “The Impact of Performance Management on Performance in Public Organizations” (2016)
+
+- **Bibliographic anchor:** *Public Administration Review*, 76(1), 48–66. DOI `10.1111/puar.12433`.
+- **Use in manuscript:** empirical evidence on whether performance measurement improves organizational performance.
+- **Status:** [E] [M] [V]
+- **Supports:** meta-analysis of 2,188 effects from 49 studies finds a small average effect of performance management, with substantially larger effects when beneficial management practices are present in higher-quality studies.
+- **Caution:** heterogeneous interventions and outcomes; does not validate any particular dashboard design.
+- **Used mainly in:** Chapter 3 and `MEASUREMENT_FRAMEWORK.md`.
+
+### Gwyn Bevan and Christopher Hood, “What's Measured Is What Matters” (2006)
+
+- **Bibliographic anchor:** *Public Administration*, 84(3), 517–538. DOI `10.1111/j.1467-9299.2006.00600.x`.
+- **Use in manuscript:** target gaming, synecdoche, and high-pressure public-service measurement.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** target-and-terror governance in the English health service combined reported performance improvements with measurement problems and gaming; treating the measured part as the whole is structurally dangerous.
+- **Caution:** one national institutional setting; use as a warning about incentive design, not proof that targets always fail.
+- **Used mainly in:** Chapter 3 and `MEASUREMENT_FRAMEWORK.md`.
+
+### Carrie Exton and Michal Shinwell, “Policy Use of Well-Being Metrics” (2018)
+
+- **Bibliographic anchor:** OECD Statistics Working Papers 2018/07. DOI `10.1787/d98eb8ed-en`.
+- **Use in manuscript:** real-world use of multidimensional wellbeing dashboards in government.
+- **Status:** [E] [M] [V]
+- **Supports:** countries use multidimensional wellbeing evidence at several stages of the policy cycle, from strategic analysis and prioritization to evaluation; many initiatives were young and depended on institutional support for durability.
+- **Caution:** descriptive country cases rather than causal evaluation of wellbeing-dashboard impact.
+- **Used mainly in:** `MEASUREMENT_FRAMEWORK.md`.
+
+### Frank Biermann et al., “Scientific Evidence on the Political Impact of the Sustainable Development Goals” (2022)
+
+- **Bibliographic anchor:** *Nature Sustainability*, 5(9), 795–800. DOI `10.1038/s41893-022-00909-5`.
+- **Use in manuscript:** evidence that global goal systems often produce discursive rather than deep institutional impact.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** meta-analysis of more than 3,000 studies found some political impact from the SDGs, largely discursive; deeper legislative, institutional, and resource-allocation effects remained rare.
+- **Importance:** prevents assuming that adopting a dashboard or goal framework itself transforms allocation.
+- **Used mainly in:** Chapter 3 and `MEASUREMENT_FRAMEWORK.md`.
+
+### Ada Sonnenfeld, Jennifer Stevenson, and Hugh Sharma Waddington, “Does Citizen Engagement Improve Development Outcomes?” (2024)
+
+- **Bibliographic anchor:** *Journal of Development Effectiveness*, 16(1), 27–60. DOI `10.1080/19439342.2022.2153380`.
+- **Use in manuscript:** conditions under which participatory monitoring and accountability mechanisms improve service outcomes.
+- **Status:** [E] [M] [V]
+- **Supports:** participatory priority-setting and accountability interventions often improve engagement and access where they facilitate direct engagement between service users and front-line providers, especially in healthcare; they are weaker where infrastructure is accessed independently of providers or participation merely pressures politicians indirectly.
+- **Caution:** evidence spans diverse sectors and mechanisms; does not validate consultation without operational linkage.
+- **Used mainly in:** `MEASUREMENT_FRAMEWORK.md`.
+
+### Sally Engle Merry, *The Seductions of Quantification* (2016)
+
+- **Use in manuscript:** power, classification, and hidden theories of change inside global indicators.
+- **Status:** [E] [M] [N] [V]
+- **Supports:** measurement systems incorporate assumptions about social change and allocate authority while presenting themselves as objective; indicator design is political as well as technical.
+- **Caution:** interpretive socio-legal scholarship rather than impact evaluation; pair with empirical measurement studies.
+- **Used mainly in:** Chapter 3 and `MEASUREMENT_FRAMEWORK.md`.
+
 ### Simon A. Levin, *Fragile Dominion* (1999)
 
 - **Use in manuscript:** resilience, complexity, ecological-social interdependence.
@@ -982,7 +1035,7 @@ The next audit pass should prioritize these claim clusters:
 7. **Natural-capital accounting and ecosystem-service payments:** carbon-credit, biodiversity-offset, PES, and valuation-centrism counterweights are now integrated. The next pass needs indigenous and community tenure impacts, jurisdictional offset design, restoration permanence under climate change, and empirical comparison between regulation, public stewardship finance, and market instruments. [M]
 8. **Security:** Mach et al., von Uexkull and Buhaug, Peksen, Pinna Pintor et al., Valeriano and Maness, Hosseini et al., Sun et al., and Chenoweth now anchor climate-conflict uncertainty, sanctions limits, cyber restraint, resilience measurement, infrastructure interdependence, and civil-resistance decline. The next pass needs concrete civil-defense doctrine, cyber-incident cases, military emissions accounting, infrastructure recovery prioritization, positive post-conflict repair evidence, and comparative nonviolent civilian-defense institutions. [M]
 9. **Culture:** framing, identity-protective cognition, social norms, synchrony, and screen-time counterweights are now integrated. The next pass still needs evidence on collective memory, cultural institutions, arts funding, cultural evolution, and durable ritual effects outside laboratory settings. [M]
-10. **Measurement:** composite-indicator weighting, aggregation, uncertainty, sensitivity, and compensability constraints are now integrated into the framework. The next pass needs empirical comparison of dashboard use in real organizations, participatory evaluation quality, data-capacity costs, and capture cases across public and private measurement systems. [P]
+10. **Measurement:** composite-indicator methodology, performance-management meta-analysis, NHS gaming evidence, wellbeing-dashboard country cases, SDG political-impact evidence, participatory-accountability evidence, and quantification-as-power analysis are now integrated. The next pass needs direct comparison among dashboard architectures, data-production cost estimates, participatory evaluation quality measures, private-sector capture cases, and cases where dashboard complexity itself becomes capture. [P]
 
 ## Editorial rule for manuscript chapters
 

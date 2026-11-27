@@ -31,6 +31,17 @@ System dynamics asks us to map how stocks accumulate and drain. For example:
 
 These systems often contain thresholds. Below a threshold, damage may be recoverable. Beyond it, the system can shift into a new regime: fishery collapse, violent polarization, chronic institutional distrust, ecosystem conversion, or financial contagion. The purpose of mathematics here is not to predict every event. It is to identify structural sensitivities and intervene before compounding dynamics take control.
 
+A worked example makes the structure clearer. Consider maintenance capacity:
+
+1. a budget cuts routine maintenance;
+2. maintenance backlog accumulates as a hidden stock;
+3. backlog raises failure frequency and emergency-repair cost;
+4. emergency costs consume discretionary budget;
+5. less money remains for routine maintenance;
+6. backlog grows further.
+
+The visible flow is this year's expenditure. The decisive stock is accumulated maintenance debt. A dashboard that reports only cost savings will call the first stage efficient even as it increases future fragility. A Circuitist model must therefore track backlog, failure rate, response time, worker capacity, asset condition, and the distribution of exposure to failure. Similar stock-flow structures apply to caregiver exhaustion, ecological restoration debt, institutional trust, and software maintenance.
+
 ## Attractors without determinism
 
 In dynamical systems, an attractor is a pattern toward which behavior tends under given rules. Societies are not deterministic equations, but institutions can create attractor-like patterns.
@@ -70,6 +81,8 @@ These dimensions cannot be compressed into one number without hiding tradeoffs. 
 
 Any system of measurement can be captured. Once indicators determine rewards, actors optimize the indicators rather than the underlying purpose. This danger is related to Charles Goodhart's warning that statistical regularities tend to collapse when pressure is placed on them for control purposes. The better-known formulation—“when a measure becomes a target, it ceases to be a good measure”—is associated with Marilyn Strathern's critique of audit culture. The details differ, but the institutional lesson converges: measures embedded in power relations change behavior.
 
+The empirical record is equally sobering. Public-sector performance management has only a small average effect across available studies, with better results when it is embedded in high-quality management practice rather than treated as dashboard magic. High-pressure targets can produce gaming and measure-part-for-whole distortion. International goal systems such as the Sustainable Development Goals have changed discourse more reliably than legislation or resource allocation. The lesson is not that measurement is useless. It is that measurement without institutional capability, anti-gaming audit, and pathways into decisions becomes ritual compliance.
+
 Circuitist institutions therefore need mathematical humility:
 
 1. use multiple indicators rather than one scalar score;
@@ -95,7 +108,7 @@ The mathematical task of Circuitism is therefore practical: map the loops, delay
 ### Evidence anchors and tensions
 
 - **Established:** feedback, delay, nonlinear thresholds, path dependence, network structure, and measurement distortion are real features of social-ecological systems. Meadows, Sterman, Levin, Goodhart, and Strathern provide key anchors.
-- **Mixed / contested:** the predictive power of system models varies widely. Model structure, parameter uncertainty, and omitted variables can dominate results.
+- **Mixed / contested:** the predictive power of system models varies widely. Model structure, parameter uncertainty, and omitted variables can dominate results. Performance-management systems show small average effects that depend heavily on implementation quality; target systems can simultaneously improve measured performance and induce gaming; global goal frameworks often produce stronger discursive than material effects.
 - **Plausible mechanism:** mapping feedback and distributional effects before intervention can reduce policy resistance and reveal capture risks earlier.
 - **Normative commitment:** mathematical models should inform accountable judgment, not silently encode political values as technical necessity.
 - **Metaphor boundary:** “harmonic” is not a claim that society literally obeys musical or fractal mathematics. It is a disciplined metaphor for dynamic relation, feedback, and coherence under difference.

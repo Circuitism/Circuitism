@@ -33,6 +33,19 @@ The operational rule is therefore layered:
 
 Measurement design is thus not a choice between one number and infinite numbers. It is a constitutional decision about what may be traded, what may not, and who has authority to interpret the evidence.
 
+## 1b. What empirical evidence adds
+
+The evidence does not support either measurement maximalism or measurement nihilism. It supports disciplined measurement tied to management capability, legitimate interpretation, and anti-gaming design.
+
+- **Performance management has a small average effect, but implementation quality matters.** A meta-analysis of 2,188 effects from 49 studies of public organizations found a small average performance effect. Effects were substantially larger in higher-quality studies when beneficial management practices were present. The lesson is not that dashboards inherently improve performance. It is that measurement becomes useful when embedded in management routines, learning capacity, credible follow-up, and organizational attention.
+- **Targets create gaming as well as focus.** English NHS evidence shows that high-pressure target systems can improve performance on measured dimensions while generating distortion, gaming, and synecdoche—the treatment of the measured part as if it were the whole service. Any target regime must therefore measure side effects, audit gaming, and separate learning metrics from punitive consequences.
+- **Wellbeing dashboards can enter the policy cycle, but usually unevenly.** OECD country cases show multidimensional wellbeing evidence being used for agenda setting, strategic analysis, budgeting, and evaluation. Most initiatives were young, and institutional support was crucial to durability. A dashboard can change what governments notice before it changes what governments fund.
+- **Global goals often change language faster than resource allocation.** A meta-analysis of more than 3,000 studies on the Sustainable Development Goals found some political impact, but mostly discursive: the SDGs shaped how actors understand and communicate sustainable development. Deeper legislative, institutional, and resource-allocation effects remained rare. Goal architecture is not self-executing.
+- **Participation improves measurement when connected to operational power.** A realist-informed systematic review of citizen engagement found that participatory priority-setting and accountability mechanisms often improve engagement and access where they create direct relationships between service users and front-line providers. They are weaker where people receive infrastructure independently of provider relationships or where participation merely asks politicians to pressure distant bureaucracies. Participatory measurement therefore needs operational linkage, not just consultation.
+- **Quantification embeds theories of power and change.** Indicator systems are never neutral descriptions. They classify what counts, who is visible, which causal theory is assumed, and who gains authority to judge. Those choices must be disclosed rather than hidden inside technical procedure.
+
+The design consequence is clear: measure less than everything, but govern more than the metric. A Circuitist dashboard should distinguish **learning indicators** from **constraint indicators** and **consequence-linked indicators**. Learning indicators are allowed to be experimental. Constraint indicators mark non-compensable boundaries. Consequence-linked indicators trigger review, support, correction, or sanctions only with human accountability, gaming audit, distributional analysis, and appeal. The stronger the consequence, the stronger the evidentiary and procedural burden must be.
+
 ## 2. The measurement grammar
 
 Every indicator should be expressed through six questions:
@@ -253,6 +266,7 @@ No measurement system is complete without safeguards:
 - explicit uncertainty reporting;
 - periodic abolition or replacement of metrics that create harmful incentives;
 - separation between measurement and automatic punishment;
+- explicit accounting of data-production cost, reporting burden, and administrative capacity;
 - data minimization and privacy-preserving methods;
 - legal protection against discriminatory use.
 

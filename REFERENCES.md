@@ -22,9 +22,15 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 ## Measurement, audit culture, and model capture
 
+- Bevan, Gwyn, and Christopher Hood. (2006). “What's Measured Is What Matters: Targets and Gaming in the English Public Health Care System.” *Public Administration*, 84(3), 517–538.
+- Biermann, Frank, et al. (2022). “Scientific Evidence on the Political Impact of the Sustainable Development Goals.” *Nature Sustainability*, 5(9), 795–800.
+- Exton, Carrie, and Michal Shinwell. (2018). “Policy Use of Well-Being Metrics: Describing Countries' Experiences.” OECD Statistics Working Papers 2018/07.
+- Gerrish, Ed. (2016). “The Impact of Performance Management on Performance in Public Organizations: A Meta-Analysis.” *Public Administration Review*, 76(1), 48–66.
 - Goodhart, Charles A. E. (1975). “Problems of Monetary Management: The UK Experience.” *Papers in Monetary Economics*, Vol. 1. Reserve Bank of Australia.
+- Merry, Sally Engle. (2016). *The Seductions of Quantification: Measuring Human Rights, Gender Violence, and Sex Trafficking*. University of Chicago Press.
 - OECD and European Commission Joint Research Centre. (2008). *Handbook on Constructing Composite Indicators: Methodology and User Guide*. OECD Publishing.
 - O'Neil, Cathy. (2016). *Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy*. Crown.
+- Sonnenfeld, Ada, Jennifer Stevenson, and Hugh Sharma Waddington. (2024). “Does Citizen Engagement Improve Development Outcomes? A Realist-Informed Systematic Review of Participation and Accountability Mechanisms.” *Journal of Development Effectiveness*, 16(1), 27–60.
 - Strathern, Marilyn. (1997). “‘Improving Ratings’: Audit in the British University System.” *European Review*, 5(3), 305–321.
 
 ## Commons, gifts, and economic anthropology
