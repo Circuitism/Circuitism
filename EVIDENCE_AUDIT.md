@@ -113,10 +113,10 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 
 ### Machine economies
 
-- **Added evidence:** mechanism-design theory on private information and incentive compatibility; NIST operational-technology security guidance; smart-grid cyber-security survey evidence; public-sector algorithmic-decision research; cross-disciplinary review of algorithmic public-resource allocation; research on fairness-constraint tradeoffs.
-- **Editorial effect:** Chapter 13 now treats sensing, incentive design, fairness, security, and contestability as coupled problems. It is no longer sufficient to ask whether machines can optimize; the chapter asks whether actors report truthfully, whether allocation remains legitimate, and whether cyber-physical control can be secured.
+- **Added evidence:** mechanism-design theory on private information and incentive compatibility; NIST operational-technology security guidance; smart-grid cyber-security survey evidence; public-sector algorithmic-decision research; cross-disciplinary review of algorithmic public-resource allocation; research on fairness-constraint tradeoffs; Sardex and firm-level mutual-credit evidence; oracle-problem research; smart-meter privacy literature; and the Robodebt failure case.
+- **Editorial effect:** Chapter 13 now treats sensing, incentive design, fairness, security, privacy, oracle integrity, liquidity, and contestability as coupled problems. It is no longer sufficient to ask whether machines can optimize; the chapter asks whether actors report truthfully, whether external data are trustworthy, whether scoped exchange has real liquidity, whether allocation remains legitimate, and whether cyber-physical control can be secured.
 - **Reassessed scores:** ES **2** (from 1), MS **2**, BC **3**, IR **2**, CI **3**.
-- **Residual gap:** direct empirical pilots of scoped, non-speculative resource credits remain rare; logistics optimization, oracle design, privacy-preserving telemetry, and machine-economy failure cases still need deeper treatment.
+- **Residual gap:** direct empirical pilots of scoped ecological or resource-specific credits remain rare; logistics optimization, industrial-control performance, automated rationing cases, privacy-preserving implementation costs, and machine-economy failure cases still need deeper treatment.
 
 ### Culture and meaning
 
@@ -127,10 +127,10 @@ The follow-up pass addressed the three weakest evidence zones identified above p
 
 ### Transition sequencing and implementation
 
-- **Added evidence:** systematic review of participatory budgeting; scoping review of PB health/wellbeing evaluations; meta-analysis of worker participation and productivity; Champlain Housing Trust performance evaluation; development-bank evidence review; community-wealth-building and cooperative counterweights already present in the first pass.
-- **Editorial effect:** Chapter 16 now contains a comparative case matrix organized by mechanism, evidence, failure mode, and transfer condition. Chapter 18 now contains an implementation evaluation scorecard covering sufficiency, power, ecology, legitimacy, resilience, finance, measurement integrity, privacy/security, learning, and federation.
+- **Added evidence:** systematic review of participatory budgeting; scoping review of PB health/wellbeing evaluations; meta-analysis of worker participation and productivity; Champlain Housing Trust performance evaluation; development-bank evidence review; humanitarian cash-versus-voucher/in-kind evidence; unconditional-cash-transfer meta-analysis; Kenya UBI experimental evidence; community-wealth-building and cooperative counterweights already present in the first pass.
+- **Editorial effect:** Chapter 16 now contains a comparative case matrix organized by mechanism, evidence, failure mode, and transfer condition. Chapter 18 now contains an implementation evaluation scorecard and a rights-floor modality comparison covering cash, universal services, vouchers/scoped entitlements, in-kind provision, and commons provision.
 - **Reassessed scores:** Chapter 16 ES **2**, MS **2**, BC **3**, IR **3** (from 2), CI **3** (from 2). Chapter 18 ES **2**, MS **2**, BC **3**, IR **3** (from 2), CI **3** (from 2).
-- **Residual gap:** jurisdiction-specific legal design, financing term sheets, municipal procurement detail, racial-equity effects, citizens' assemblies, and long-run outcome comparisons remain undeveloped.
+- **Residual gap:** jurisdiction-specific legal design, financing term sheets, municipal procurement detail, racial-equity effects, citizens' assemblies, high-income service comparisons, inflation/rent pass-through, administrative burden, and long-run outcome comparisons remain undeveloped.
 
 ### Ecological market instruments
 

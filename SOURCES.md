@@ -551,6 +551,48 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Supports:** popular formal fairness constraints can conflict with one another and can sometimes worsen outcomes for marginalized groups; fairness requires contextual institutional judgment.
 - **Used mainly in:** Chapters 12, 13.
 
+### Paolo Dini and Alexandros Kioupkiolis, “The Alter-Politics of Complementary Currencies: The Case of Sardex” (2019)
+
+- **Bibliographic anchor:** *Cogent Social Sciences*, 5(1), 1646625. DOI `10.1080/23311886.2019.1646625`.
+- **Use in manuscript:** institutional evidence for mutual credit and scoped exchange.
+- **Status:** [M] [P] [V]
+- **Supports:** Sardex demonstrates that mutual credit can become durable regional infrastructure when embedded in trust, active brokerage, conservative credit rules, local economic linkages, and institutional mediation.
+- **Caution:** qualitative and partly insider-adjacent research; Sardex is not proof that programmable resource credits scale automatically.
+- **Used mainly in:** Chapter 13.
+
+### Ariane Reyns, Marek Hudon, and Koen Schoors, “For Better or for Worse” (2025)
+
+- **Bibliographic anchor:** *Journal of Economic Behavior & Organization*, 230, 106861. DOI `10.1016/j.jebo.2024.106861`.
+- **Use in manuscript:** firm-level quantitative evidence on mutual-credit resilience.
+- **Status:** [E] [M] [V]
+- **Supports:** mutual-credit membership may carry costs in stable periods but improve firm liquidity and revenue resilience during economic turbulence, especially for smaller and more active firms.
+- **Caution:** one empirical setting and method; results support resilience functions, not universal superiority of mutual credit.
+- **Used mainly in:** Chapter 13.
+
+### Chanelle Duley, Leonardo Gambacorta, Rodney Garratt, and Priscilla Koo Wilkens, “The Oracle Problem and the Future of DeFi” (2023)
+
+- **Bibliographic anchor:** Bank for International Settlements, *BIS Bulletin* 76.
+- **Use in manuscript:** oracle dependence and truthfulness of external data in programmable systems.
+- **Status:** [E] [M] [V]
+- **Supports:** smart contracts and programmable systems cannot make off-chain/off-system data truthful merely by decentralizing execution; oracles reintroduce trust, centralization, manipulation, and efficiency tradeoffs.
+- **Used mainly in:** Chapter 13.
+
+### Muhammad Rizwan Asghar, György Dán, Daniele Miorandi, and Imrich Chlamtac, “Smart Meter Data Privacy: A Survey” (2017)
+
+- **Bibliographic anchor:** *IEEE Communications Surveys & Tutorials*, 19(4), 2820–2835. DOI `10.1109/COMST.2017.2720195`.
+- **Use in manuscript:** privacy risks and privacy-preserving methods for high-resolution smart-grid telemetry.
+- **Status:** [E] [M] [V]
+- **Supports:** fine-grained energy data can expose sensitive household behavior; privacy-preserving billing, operations, and demand-response methods involve tradeoffs in accuracy, overhead, complexity, and trust.
+- **Used mainly in:** Chapter 13.
+
+### Royal Commission into the Robodebt Scheme, *Report* (2023)
+
+- **Use in manuscript:** documented failure case for automated welfare allocation.
+- **Status:** [E] [C] [V]
+- **Supports:** automated or semi-automated debt calculation based on income averaging scaled inaccurate and unlawful claims; affected people bore the burden of correction while institutions resisted accountability.
+- **Importance:** grounds the automated-feudalism warning in an actual public-system failure rather than hypothetical risk.
+- **Used mainly in:** Chapters 12, 13.
+
 ### Nick Srnicek and Alex Williams, *Inventing the Future* (2015)
 
 - **Use in manuscript:** automation, post-work, and political strategy.
@@ -735,6 +777,32 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Caution:** implementation cost, quality, local variation, and state capacity remain unresolved.
 - **Used mainly in:** Chapters 16, 18.
 
+### Shannon Doocy and Hannah Tappis, “Cash-Based Approaches in Humanitarian Emergencies” (2017)
+
+- **Bibliographic anchor:** *Campbell Systematic Reviews*, 13(1), 1–200. DOI `10.4073/csr.2017.17`.
+- **Use in manuscript:** comparative evidence on cash, vouchers, and in-kind humanitarian assistance.
+- **Status:** [E] [M] [V]
+- **Supports:** unconditional cash and vouchers may improve or maintain household food security; unconditional cash often has lower cost per beneficiary than vouchers, which often cost less than in-kind food distribution; outcomes differ by objective and context.
+- **Caution:** humanitarian emergencies are not equivalent to permanent national rights floors, but the modality comparison is directly relevant to implementation design.
+- **Used mainly in:** Chapter 18.
+
+### Tommaso Crosta, Dean Karlan, Finley Ong, Julius Rüschenpöhler, and Christopher R. Udry, “Unconditional Cash Transfers” (2024)
+
+- **Bibliographic anchor:** NBER Working Paper 32779. DOI `10.3386/w32779`.
+- **Use in manuscript:** evidence on unconditional cash-transfer outcomes in low- and middle-income countries.
+- **Status:** [M] [P] [V]
+- **Supports:** Bayesian meta-analysis of randomized evaluations reports positive average effects across consumption, income, food security, psychological wellbeing, assets, schooling, and other outcomes, with little support for simple dependency caricatures.
+- **Caution:** working-paper status, low- and middle-income-country evidence base, and program-design heterogeneity; does not settle permanent universal-basic-income financing, inflation, political durability, or high-income-country effects.
+- **Used mainly in:** Chapter 18.
+
+### Abhijit Banerjee, Michael Faye, Alan Krueger, Paul Niehaus, and Tavneet Suri, “Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya” (2023)
+
+- **Use in manuscript:** experimental evidence on long-term UBI commitments.
+- **Status:** [M] [P] [V]
+- **Supports:** in rural Kenya, long-term UBI commitments were associated with local economic expansion, more enterprise activity, no overall labor-supply reduction, and a shift toward self-employment.
+- **Caution:** short-term results from a particular rural setting; does not prove long-run national affordability, macroeconomic stability, or transferability across institutional contexts.
+- **Used mainly in:** Chapter 18.
+
 ### Gianpaolo Baiocchi, *Militants and Citizens* (2005)
 
 - **Use in manuscript:** Porto Alegre participatory budgeting as a precedent for democratic allocation.
@@ -783,8 +851,8 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 The next audit pass should prioritize these claim clusters:
 
 1. **Mycorrhizal-network claims:** Karst et al. is now integrated, but all future forest/mycelium language must continue to avoid unsupported generalization. [M] [C]
-2. **Machine coordination:** mechanism design, operational-technology security, smart-grid security, and algorithmic-allocation fairness are now integrated. The next pass still needs logistics optimization, industrial-control performance, automated rationing case studies, oracle design, privacy-preserving telemetry, and empirical scoped-credit pilots. [S]
-3. **Universal basic services and rights floors:** compare cash, services, vouchers, in-kind provision, and commons provision across cost, dignity, access, administrative burden, and political durability. [P]
+2. **Machine coordination:** mechanism design, operational-technology security, algorithmic-allocation fairness, oracle dependence, smart-meter privacy, mutual credit, and Robodebt failure evidence are now integrated. The next pass still needs logistics optimization, industrial-control performance, automated rationing case studies, empirical scoped ecological-credit pilots, and privacy-preserving implementation cost analysis. [S]
+3. **Universal basic services and rights floors:** cash, voucher, in-kind, service, and commons modalities are now explicitly compared, with humanitarian cash evidence, UCT meta-analysis, and Kenya UBI evidence integrated. The next pass needs high-income public-service comparisons, housing/healthcare/care-specific evidence, inflation and rent pass-through analysis, administrative-burden research, and political-durability comparisons. [P]
 4. **Cooperative enterprise performance:** Doucouliagos now provides a meta-analytic anchor and Kasmir a counterweight, but the manuscript still needs updated systematic evidence on survival, resilience, wage distribution, governance quality, failure, financing, degeneration, and scaling constraints. [M]
 5. **Community land trusts and public banking:** Bourassa, Davis and Stokes, and Griffith-Jones and Ocampo now anchor the discussion; the next pass needs comparative housing evaluations, tenant-centered evidence, racial-equity analysis, and clearer separation between municipal public banks and national development banks. [P]
 6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., and Campbell et al. now anchor both promise and evidence limits; add systematic evidence on citizens' assemblies, implementation rates, political reversal, and long-run redistribution. [M]

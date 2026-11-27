@@ -95,8 +95,11 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 - Bastani, Aaron. (2019). *Fully Automated Luxury Communism: A Manifesto*. Verso.
 - Beer, Stafford. (1972). *Brain of the Firm*. Herder and Herder.
+- Asghar, Muhammad Rizwan, György Dán, Daniele Miorandi, and Imrich Chlamtac. (2017). “Smart Meter Data Privacy: A Survey.” *IEEE Communications Surveys & Tutorials*, 19(4), 2820–2835.
 - Broo, D. G., and Jennifer Schooling. (2023). “Digital Twins in Infrastructure: Definitions, Current Practices, Challenges and Strategies.” *International Journal of Construction Management*, 23(7), 1254–1263.
 - Chohlas-Wood, Alex, Madison Coots, Sharad Goel, and Julian Nyarko. (2023). “Designing Equitable Algorithms.” *Nature Computational Science*, 3, 601–610.
+- Dini, Paolo, and Alexandros Kioupkiolis. (2019). “The Alter-Politics of Complementary Currencies: The Case of Sardex.” *Cogent Social Sciences*, 5(1), 1646625.
+- Duley, Chanelle, Leonardo Gambacorta, Rodney Garratt, and Priscilla Koo Wilkens. (2023). “The Oracle Problem and the Future of DeFi.” *BIS Bulletin*, 76.
 - Esnaashari, Saba, Jonathan Bright, John Francis, Youmna Hashem, Vincent John Straub, and Deborah Morgan. (2023). “Approaches to the Algorithmic Allocation of Public Resources: A Cross-disciplinary Review.” arXiv:2310.06475.
 - Hayek, Friedrich A. (1945). “The Use of Knowledge in Society.” *American Economic Review*.
 - Hurwicz, Leonid, Eric Maskin, and Roger Myerson. (2007). Mechanism-design theory, Nobel Prize in Economic Sciences. See Nobel Prize Committee, “The Prize in Economic Sciences 2007.”
@@ -104,6 +107,8 @@ This bibliography is not exhaustive. It provides starting points for the major i
 - Levy, Karen, Kyla E. Chasalow, and Sarah Riley. (2021). “Algorithms and Decision-Making in the Public Sector.” *Annual Review of Law and Social Science*, 17, 309–334.
 - Medina, Eden. (2011). *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile*. MIT Press.
 - Parrish, Bryony, Phil Heptonstall, Robert Gross, and Benjamin K. Sovacool. (2020). “A Systematic Review of Motivations, Enablers and Barriers for Consumer Engagement with Residential Demand Response.” *Energy Policy*, 138, 111221.
+- Reyns, Ariane, Marek Hudon, and Koen Schoors. (2025). “For Better or for Worse: How Mutual Credit Systems Bolster Resilience of Small Firms.” *Journal of Economic Behavior & Organization*, 230, 106861.
+- Royal Commission into the Robodebt Scheme. (2023). *Report of the Royal Commission into the Robodebt Scheme*. Commonwealth of Australia.
 - Srnicek, Nick, and Alex Williams. (2015). *Inventing the Future: Postcapitalism and a World Without Work*. Verso.
 - Stouffer, Keith, et al. (2023). *Guide to Operational Technology (OT) Security*. NIST Special Publication 800-82r3.
 - Wang, Wenye, and Zhuo Lu. (2013). “Cyber Security in the Smart Grid: Survey and Challenges.” *Computer Networks*, 57(5), 1344–1371.
@@ -119,11 +124,14 @@ This bibliography is not exhaustive. It provides starting points for the major i
 ## Transition design and public provisioning
 
 - Baiocchi, Gianpaolo. (2005). *Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre*. Stanford University Press.
+- Banerjee, Abhijit, Michael Faye, Alan Krueger, Paul Niehaus, and Tavneet Suri. (2023). “Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya.” Working paper.
 - Barboza, Ricardo, Samuel Pessoa, Fábio Roitman, and Eduardo Pontual Ribeiro. (2023). “What Have We Learned about National Development Banks? Evidence from Brazil.” *Brazilian Journal of Political Economy*, 43(3), 646–669.
 - Bartocci, Luca, Giuseppe Grossi, Sara Giovanna Mauro, and Carol Ebdon. (2023). “The Journey of Participatory Budgeting: A Systematic Literature Review and Future Research Directions.” *International Review of Administrative Sciences*, 89(3), 757–774.
 - Bourassa, Steven C. (2007). “Community Land Trusts and Housing Affordability.” Lincoln Institute of Land Policy.
 - Campbell, Mhairi, Oliver Escobar, Candida Fenton, and Peter Craig. (2018). “The Impact of Participatory Budgeting on Health and Wellbeing: A Scoping Review of Evaluations.” *BMC Public Health*, 18, 822.
+- Crosta, Tommaso, Dean Karlan, Finley Ong, Julius Rüschenpöhler, and Christopher R. Udry. (2024). “Unconditional Cash Transfers: A Bayesian Meta-Analysis of Randomized Evaluations in Low and Middle Income Countries.” NBER Working Paper 32779.
 - Davis, John Emmeus, and Alice Stokes. (2009). *Lands in Trust, Homes That Last: A Performance Evaluation of the Champlain Housing Trust*. Champlain Housing Trust.
+- Doocy, Shannon, and Hannah Tappis. (2017). “Cash-Based Approaches in Humanitarian Emergencies: A Systematic Review.” *Campbell Systematic Reviews*, 13(1), 1–200.
 - Doucouliagos, Chris. (1995). “Worker Participation and Productivity in Labor-Managed and Participatory Capitalist Firms: A Meta-Analysis.” *Industrial and Labor Relations Review*, 49(1), 58–77.
 - Griffith-Jones, Stephany, and José Antonio Ocampo, eds. (2018). *The Future of National Development Banks*. Oxford University Press.
 - Kasmir, Sharryn. (1996). *The Myth of Mondragon: Cooperatives, Politics, and Working-Class Life in a Basque Town*. SUNY Press.
