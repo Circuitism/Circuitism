@@ -12,6 +12,8 @@ The book's central claim is not that all value is literally energy. It is that e
 
 **Core principle:** value is not measured merely by accumulation or throughput. It is assessed by whether an action contributes to sufficiency, resilience, regeneration, and legitimate coordination across the whole circuit.
 
+**Start here:** read [The Circuitist Manifesto](./MANIFESTO.md) for the concise public statement, then continue into the full manuscript below.
+
 ---
 
 ## Status
@@ -26,7 +28,7 @@ Current editorial priorities:
 - make transition pathways more concrete and testable;
 - add evidence anchors, a glossary, and a selected bibliography.
 
-See [MANUSCRIPT_AUDIT.md](./MANUSCRIPT_AUDIT.md) for the editorial diagnosis, [GLOSSARY.md](./GLOSSARY.md) for working definitions, and [REFERENCES.md](./REFERENCES.md) for evidence anchors.
+See [MANIFESTO.md](./MANIFESTO.md) for the distilled position statement, [MANUSCRIPT_AUDIT.md](./MANUSCRIPT_AUDIT.md) for the first-draft diagnosis, [COHERENCE_REVIEW.md](./COHERENCE_REVIEW.md) for the second audit loop, [GLOSSARY.md](./GLOSSARY.md) for working definitions, [MEASUREMENT_FRAMEWORK.md](./MEASUREMENT_FRAMEWORK.md) for operational metrics, and [REFERENCES.md](./REFERENCES.md) for evidence anchors.
 
 ---
 

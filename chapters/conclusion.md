@@ -10,6 +10,7 @@ Circuitism offers a different design orientation.
 - Value is plural and cannot be reduced to one price, score, or unit of energy.
 - Critical stocks—ecological, social, institutional, cultural, and cognitive—must be regenerated rather than silently consumed.
 - Sufficiency and circulation are prerequisites for freedom.
+- Allocation must be plural: rights floors, commons reciprocity, democratic missions, bounded markets, and machine coordination each have legitimate but limited domains.
 - Money, credit, ownership, and rent are governance technologies, not neutral facts of nature.
 - Governance must be polycentric, adaptive, rights-constrained, and resistant to capture.
 - Technology and machine coordination must expand shared agency rather than consolidate infrastructural domination.
@@ -60,6 +61,8 @@ Begin where you have agency. Map the circuit you inhabit. Identify the critical 
 The future is not a destination designed by prophets. It is an ongoing practice of responsibility.
 
 The old circuit is unstable. The new one is unfinished. The work begins wherever energy, care, knowledge, and power can be brought back into regenerative relation.
+
+The orchard must belong to everyone. The machines must serve life. The circuit must learn to heal itself.
 
 ---
 

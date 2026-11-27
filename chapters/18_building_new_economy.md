@@ -1,6 +1,6 @@
 # Chapter 18: Building the New Economy — A Practical Field Guide
 
-A regenerative economy is not built by naming one perfect institution. It is built by composing mutually reinforcing forms: enterprises, commons, public institutions, financial vehicles, data systems, legal rights, and cultural practices. The question is not which single structure replaces capitalism or the state. The question is how a diverse ecosystem of institutions can provide sufficiency, distribute power, regenerate critical stocks, and adapt over time.
+A regenerative economy is not built by naming one perfect institution. It is built by composing mutually reinforcing forms: enterprises, commons, public institutions, financial vehicles, data systems, legal rights, machine-coordination protocols, and cultural practices. The question is not which single structure replaces capitalism or the state. The question is how the Circuitist allocation stack—rights floors, commons reciprocity, democratic missions, bounded markets, and machine coordination—can be instantiated in durable institutions that provide sufficiency, distribute power, regenerate critical stocks, and adapt over time.
 
 This chapter offers a practical architecture. It is not a final blueprint. It is a construction kit.
 
@@ -119,7 +119,7 @@ A practical measurement stack includes:
 - resilience under disruption;
 - complaints, conflicts, repairs, and unresolved harms.
 
-Data should be proportionate. Small organizations should not be crushed under reporting requirements designed for corporations. Public funders can support shared measurement infrastructure, independent auditors, and participatory evaluation.
+Data should be proportionate. Small organizations should not be crushed under reporting requirements designed for corporations. Public funders can support shared measurement infrastructure, independent auditors, and participatory evaluation. See [the Circuitist Measurement Framework](../MEASUREMENT_FRAMEWORK.md) for a more detailed operational model.
 
 ## 8. A first pilot sequence
 

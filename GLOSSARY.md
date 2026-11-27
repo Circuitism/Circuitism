@@ -6,6 +6,10 @@ These definitions are normative and architectural rather than literal scientific
 
 A network of interdependent actors, institutions, infrastructures, ecosystems, and practices through which matter, energy, money, information, care, risk, legitimacy, and meaning move.
 
+## Circuitist allocation stack
+
+The five complementary allocation layers through which Circuitism provisions life: rights floors for essentials, commons reciprocity for shared resources, democratic missions for collective priorities, bounded markets for discretionary exchange, and machine coordination for routine cyber-physical logistics. No layer is sovereign; each is constrained by the others and by rights, ecology, and anti-capture design.
+
 ## Stock
 
 An accumulated capacity or condition that persists over time and shapes future possibility. Examples include soil fertility, public trust, biodiversity, infrastructure, health, knowledge, institutional legitimacy, and cultural memory.

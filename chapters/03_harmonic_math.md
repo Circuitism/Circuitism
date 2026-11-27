@@ -2,7 +2,7 @@
 
 If energy science establishes the material boundaries of civilization, mathematics helps us understand its dynamics. Economies are nonlinear, adaptive systems. They contain feedback loops, delays, thresholds, path dependence, network effects, and unintended consequences. Small causes can have large effects; large interventions can produce almost nothing. Stability can conceal accumulating fragility. Growth in one variable can degrade the capacity that made growth possible.
 
-The first draft used fractals as its central mathematical image. Fractals are useful reminders that simple rules can generate complex patterns, but they are not evidence that a society is healthy. A Mandelbrot set is not a moral diagram. A Burning Ship fractal is not a model of capitalism. If Circuitism is to become coherent, its mathematics must move from visual mystique to systems discipline.
+It is tempting to use fractals as the central mathematical image of living order. Fractals are useful reminders that simple rules can generate complex patterns, but they are not evidence that a society is healthy. A Mandelbrot set is not a moral diagram. A Burning Ship fractal is not a model of capitalism. If Circuitism is to become coherent, its mathematics must move from visual mystique to systems discipline.
 
 ## Feedback: how consequences return
 
@@ -56,7 +56,7 @@ Modularity is not isolation. The goal is to contain failure locally while enabli
 
 ## Coherence is not a single score
 
-The first draft treated “systemic coherence” as if it could become a master metric. That would repeat the central error of reductionist economics. Coherence has multiple dimensions that sometimes conflict:
+It is equally tempting to treat “systemic coherence” as if it could become a master metric. That would repeat the central error of reductionist economics. Coherence has multiple dimensions that sometimes conflict:
 
 - **ecological coherence:** human flows fit within regenerative capacities;
 - **institutional coherence:** rules are legible, legitimate, and mutually compatible;

@@ -54,7 +54,7 @@ Ritual must remain plural and voluntary. State-enforced meaning becomes propagan
 
 ## Cultural immune system, used carefully
 
-The first draft called culture the immune system of the soul. The metaphor is evocative but risky. Immune systems distinguish self from other; in politics that language can easily slide into exclusion. A better framing is that culture helps a society metabolize experience: it digests memory, transforms pain, identifies threat, integrates novelty, and sometimes rejects what would destroy coherence.
+Culture is sometimes described as the immune system of the soul. The metaphor is evocative but risky. Immune systems distinguish self from other; in politics that language can easily slide into exclusion. A better framing is that culture helps a society metabolize experience: it digests memory, transforms pain, identifies threat, integrates novelty, and sometimes rejects what would destroy coherence.
 
 But cultural immune systems can overreact. They can treat outsiders as infection, dissent as contamination, or change as disease. A regenerative culture must therefore protect interpretive pluralism. It should be capable of defending shared values without becoming paranoid purity enforcement.
 

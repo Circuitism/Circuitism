@@ -17,6 +17,8 @@ Transition happens through interacting mechanisms:
 
 No single lever is sufficient. Protest without construction becomes spectacle. Construction without power becomes marginal. Policy without cultural legitimacy becomes backlash. Technology without institutional change becomes capture.
 
+The practical object of transition is not to impose one replacement system. It is to shift real domains of life into the appropriate layers of the Circuitist allocation stack. Healthcare may move toward stronger rights floors. Water may move toward commons reciprocity and bioregional stewardship. Energy may combine democratic missions, cooperative ownership, bounded markets, and machine coordination. Luxury goods may remain in bounded markets. Critical allocation infrastructure must be prevented from becoming a private chokepoint.
+
 ## Start where feedback is strongest
 
 The best first projects are those where consequences can be seen, participants have real authority, and regenerative outcomes can be measured without reducing everything to one metric. Examples include:

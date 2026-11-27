@@ -25,7 +25,7 @@ A Circuitist economy must make the maintenance of life economically visible with
 
 ## Plural value, not a universal score
 
-The first draft proposed measuring value as systemic coherence. That phrase remains useful, but coherence cannot be reduced to one number. Value is plural and sometimes incommensurable.
+Systemic coherence is a useful way to describe value, but coherence cannot be reduced to one number. Value is plural and sometimes incommensurable.
 
 A practical value framework should track at least six dimensions:
 

@@ -36,7 +36,7 @@ These systems already exist in primitive forms inside logistics networks, electr
 
 ## The fruit-picking layer
 
-The most radical possibility is that humans increasingly access essential goods without each unit of survival being mediated by wages and prices. Food, energy, housing, connectivity, mobility, healthcare, education, and cultural resources could be provisioned through a combination of automated production, commons ownership, universal services, and ecological stewardship.
+The most radical possibility is that humans increasingly access essential goods without each unit of survival being mediated by wages and prices. Food, energy, housing, connectivity, mobility, healthcare, education, and cultural resources could be provisioned through a combination of automated production, commons ownership, universal services, and ecological stewardship. In this metaphor, “picking fruit” does not necessarily mean personally harvesting. It means sharing in the output of a productive ecology whose infrastructure is held in common rather than begged from as a private gatekeeper.
 
 This does not mean humans become passive consumers while machines rule. It means survival is no longer hostage to continuous transactional performance. People still create, govern, care, maintain, design, invent, and participate—but from security rather than existential coercion.
 
@@ -73,6 +73,12 @@ The correct architecture is layered:
 3. **Human meaning layer:** purpose, culture, care, beauty, belonging, and the interpretation of a good life.
 
 When these layers collapse into one another, danger follows. Machines must not define values. Institutions must not micromanage every technical operation. Meaning must not be reduced to metrics.
+
+## The machine is not the circuit
+
+This distinction is essential. Circuitism describes civilization as a living circuit; it does not propose replacing that living circuit with a machine. The machine economy is only the operational substrate—the roots and mycelial signaling layer, to extend the ecological metaphor. It can sense conditions, route energy, balance inventories, coordinate machines, and reduce waste. It cannot tell us why the orchard matters, who belongs within it, what kind of life is worth living, or when efficiency must yield to dignity.
+
+The machine economy is therefore the fifth layer of the Circuitist allocation stack, not the whole stack. Rights floors, commons reciprocity, democratic missions, and bounded markets continue to do work that optimization cannot legitimately perform. Machine coordination succeeds when it disappears into reliable infrastructure. It fails when it becomes a total social operating system.
 
 ## Programmable currencies and scoped credits
 

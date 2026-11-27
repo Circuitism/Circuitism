@@ -44,7 +44,7 @@ A regenerative civilization needs both: communities strong enough to care for th
 
 Reputation is a social memory of conduct. It helps strangers assess risk, reward contribution, and sanction betrayal. Digital systems have made reputation explicit through ratings, credit scores, engagement metrics, professional profiles, and platform histories.
 
-The first draft treated reputation as a foundation for a multi-dimensional economy. That remains plausible, but only with serious safeguards. Reputation systems can become systems of surveillance, discrimination, conformism, and permanent punishment. They can amplify bias, reward popularity over truth, punish unpopular dissent, and convert every interaction into strategic self-presentation.
+Reputation may appear to offer a foundation for a multi-dimensional economy. It can help coordinate trust at scale, but only with serious safeguards. Reputation systems can become systems of surveillance, discrimination, conformism, and permanent punishment. They can amplify bias, reward popularity over truth, punish unpopular dissent, and convert every interaction into strategic self-presentation.
 
 A legitimate reputation architecture must therefore be constrained:
 

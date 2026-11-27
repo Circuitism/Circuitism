@@ -26,9 +26,13 @@ This bibliography is not exhaustive. It provides starting points for the major i
 
 ## Money, ownership, and political economy
 
+- Beckert, Sven. (2014). *Empire of Cotton: A Global History*. Alfred A. Knopf.
+- Federici, Silvia. (2004). *Caliban and the Witch: Women, the Body and Primitive Accumulation*. Autonomedia.
 - Mazzucato, Mariana. (2018). *The Value of Everything: Making and Taking in the Global Economy*. PublicAffairs.
 - McLeay, Michael, Amar Radia, and Ryland Thomas. (2014). “Money Creation in the Modern Economy.” *Bank of England Quarterly Bulletin*.
 - Piketty, Thomas. (2014). *Capital in the Twenty-First Century*. Harvard University Press.
+- Rodney, Walter. (1972). *How Europe Underdeveloped Africa*. Bogle-L'Ouverture.
+- Williams, Eric. (1944). *Capitalism and Slavery*. University of North Carolina Press.
 
 ## Biology, ecology, and collective behavior
 

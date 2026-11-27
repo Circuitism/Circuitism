@@ -35,7 +35,7 @@ Each mechanism has failure modes. Participatory processes can be dominated by th
 
 ## Weighted voice: dangerous but sometimes unavoidable
 
-The first draft proposed weighting voice according to contribution or expertise. This idea is dangerous if generalized. Political equality is not a reward for intelligence, productivity, or virtue. It is a recognition that every person subject to collective power has standing to contest it. A weighted democracy can quickly become epistocracy, oligarchy, or caste.
+A tempting proposal is to weight voice according to contribution or expertise. This idea is dangerous if generalized. Political equality is not a reward for intelligence, productivity, or virtue. It is a recognition that every person subject to collective power has standing to contest it. A weighted democracy can quickly become epistocracy, oligarchy, or caste.
 
 Yet expertise and stake do matter. A river engineer, downstream resident, indigenous rights-holder, farmer, and recreational user do not all bear identical relationships to a watershed decision. The solution is not to abandon equality but to separate different kinds of voice:
 

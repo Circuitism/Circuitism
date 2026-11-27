@@ -2,7 +2,7 @@
 
 A civilization cannot be engineered around an idealized citizen. It must be designed for real human beings: cooperative and competitive, generous and fearful, creative and self-deceiving, capable of sacrifice and capable of cruelty. Any system that assumes permanent altruism will be captured by the first sufficiently ambitious defector. Any system that assumes only selfishness will help manufacture the selfishness it predicts.
 
-The first draft called this problem the “ghost in the machine.” The phrase remains useful, but it needs discipline. The point is not that humanity is secretly evil. The point is that human motivation is plural, context-sensitive, and often opaque even to ourselves. Institutions do not merely restrain behavior; they select, amplify, excuse, and normalize particular expressions of it.
+This problem is sometimes called the “ghost in the machine.” The phrase is useful, but it needs discipline. The point is not that humanity is secretly evil. The point is that human motivation is plural, context-sensitive, and often opaque even to ourselves. Institutions do not merely restrain behavior; they select, amplify, excuse, and normalize particular expressions of it.
 
 ## The recurring shadow capacities
 

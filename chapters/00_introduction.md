@@ -50,6 +50,20 @@ Circuitism is organized around eight commitments:
 7. **Regenerative reciprocity.** Damage creates obligations of repair; positive externalities deserve durable support; waste should become input where physically and socially possible.
 8. **Evolutionary implementation.** No final system can be designed in advance. Institutions must be piloted, evaluated, revised, and sometimes retired.
 
+## The Circuitist allocation stack
+
+A coherent economic theory must answer the allocation question: who gets what, when, under which rules, and who decides? Circuitism does not rely on one mechanism. It composes five complementary allocation layers:
+
+1. **Rights floors** — unconditional access to essential provisioning: food, water, shelter, healthcare, energy, connectivity, education, legal standing, and basic security.
+2. **Commons reciprocity** — shared resources governed by communities through participation, responsibility, boundaries, repair, and mutual obligation.
+3. **Democratic missions** — collective priorities funded and coordinated through accountable public or commons institutions: ecological restoration, infrastructure, care, research, resilience, and cultural development.
+4. **Bounded markets** — price-mediated exchange for discretionary, scarce, or experimental goods where competition and consumer choice are useful, constrained by rights, ecological thresholds, labor standards, and anti-monopoly rules.
+5. **Machine coordination** — high-frequency sensing and automated allocation for routine logistics, energy, water, inventories, machine time, and cyber-physical production, always subordinate to constitutional rights and democratic priorities.
+
+This stack is the theoretical spine of the book. Money can mediate parts of it, but money is not the master protocol. Markets remain useful in bounded domains. Commons are essential but not sufficient. Public institutions are necessary but dangerous when captured. Machine coordination can reduce scarcity-management friction, but it must never become unaccountable command.
+
+The central design task is composition: putting each allocation mechanism in the domain where it is most legitimate and effective, then connecting them through rights, feedback, and anti-capture constraints.
+
 ## What this book is—and is not
 
 This book is not a complete economic model, a party platform, or a scientific theory pretending to final certainty. It is a synthesis: part critique, part design philosophy, part field guide. It uses physics, biology, anthropology, sociology, and systems theory as sources of constraint and inspiration, not as decorative proof.

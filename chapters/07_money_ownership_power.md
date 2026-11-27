@@ -83,6 +83,14 @@ Ownership systems also shape whose labor is visible. Those who control productiv
 
 This is why ownership cannot be justified solely by initial investment or legal title. Every enterprise is socially and ecologically embedded. The issue is not punishment for success. It is accurate accounting of dependence.
 
+## Extraction is historical, not abstract
+
+The distribution of ownership did not arise from neutral exchange among equals. It was shaped by enclosure, slavery, colonial conquest, patriarchal control over unpaid care, racialized labor regimes, imperial resource extraction, debt dependency, and legal systems that converted land, people, knowledge, and nature into property available for accumulation.
+
+This history does not mean every owner is personally guilty or every market relationship is exploitative. It means the starting positions of the present are not innocent. A theory of circulation that ignores inherited control over land, capital, infrastructure, citizenship, and bodily security will mistake unequal power for efficient allocation.
+
+Circuitism therefore treats repair as structural. Broadening ownership, restoring commons, funding care, democratizing credit, protecting labor, recognizing indigenous rights, and constraining rent are not acts of charity layered onto a neutral economy. They are corrections to the control architecture through which extraction became normal.
+
 ## Toward plural ownership
 
 A regenerative economy requires plural ownership forms matched to context:
@@ -114,13 +122,13 @@ Circuitism therefore insists on constitutional limits for programmable monetary 
 
 ## Unbundling the future of money
 
-The road beyond extractive money is not the instant abolition of currency. It is the careful unbundling of monetary functions.
+The road beyond extractive money is not the instant abolition of currency. It is the careful unbundling of monetary functions into the Circuitist allocation stack.
 
-- Essential provisioning can be guaranteed through universal services, commons infrastructure, and social rights.
-- Local exchange can be supported through mutual credit and cooperative clearing.
-- Long-horizon regeneration can be financed through public credit, community funds, and outcome-based stewardship contracts.
-- Machine-to-machine logistics can use scoped resource credits rather than general-purpose speculative money.
-- Scarce discretionary goods may continue to use prices where they remain useful.
+- **Rights floors** can guarantee essential provisioning through universal services, commons infrastructure, and social rights.
+- **Commons reciprocity** can support local exchange through mutual credit, cooperative clearing, shared maintenance, and enforceable obligations.
+- **Democratic missions** can finance long-horizon regeneration through public credit, community funds, participatory budgeting, and outcome-based stewardship contracts.
+- **Bounded markets** can continue to use prices for discretionary or experimental goods where market feedback remains useful.
+- **Machine coordination** can manage routine logistics through scoped resource credits rather than general-purpose speculative money.
 - Political priorities must remain democratic rather than encoded as permanent monetary rules.
 
 This transition creates the foundation for the machine economies described later in the book. But the deeper transformation is not technical. It is the redistribution of the power to create, allocate, own, and enforce claims on the future.
@@ -133,7 +141,7 @@ Circuitism therefore places money and ownership at the center of regeneration. I
 
 ### Evidence anchors and tensions
 
-Useful anchors include Polanyi on money and markets as institutions, Graeber on debt, McLeay and colleagues on modern money creation, Mazzucato on value extraction, and Piketty on wealth concentration. The central tension is allocation: money compresses information and enables coordination, but it also obscures power and non-market value. Replacing money without replacing its coordination functions would produce failure; preserving it unchanged preserves extraction.
+Useful anchors include Polanyi on money and markets as institutions, Graeber on debt, McLeay and colleagues on modern money creation, Mazzucato on value extraction, Piketty on wealth concentration, and historical work on slavery, colonialism, gendered labor, and primitive accumulation by Williams, Rodney, Federici, and Beckert. The central tension is allocation: money compresses information and enables coordination, but it also obscures power and non-market value. Replacing money without replacing its coordination functions would produce failure; preserving it unchanged preserves extraction.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 
