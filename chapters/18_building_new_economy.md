@@ -1,0 +1,200 @@
+# Chapter 18: Building the New Economy — A Practical Field Guide
+
+A regenerative economy is not built by naming one perfect institution. It is built by composing mutually reinforcing forms: enterprises, commons, public institutions, financial vehicles, data systems, legal rights, and cultural practices. The question is not which single structure replaces capitalism or the state. The question is how a diverse ecosystem of institutions can provide sufficiency, distribute power, regenerate critical stocks, and adapt over time.
+
+This chapter offers a practical architecture. It is not a final blueprint. It is a construction kit.
+
+## 1. The regenerative enterprise
+
+The regenerative enterprise produces goods or services while taking responsibility for the stocks it depends on. Its purpose is broader than profit, but it must be financially viable enough to sustain workers, maintenance, and mission.
+
+### Design features
+
+- a legally binding mission and stakeholder governance structure;
+- transparent accounting for ecological and social effects;
+- worker voice and preferably worker ownership;
+- limits on extractive extraction of surplus by absentee owners;
+- procurement and supply-chain standards;
+- repairability, durability, and lifecycle responsibility where physical products are involved;
+- reinvestment of a defined share of surplus into regeneration, resilience, or commons infrastructure.
+
+### Useful legal and organizational forms
+
+Depending on jurisdiction, these may include cooperatives, benefit corporations, steward-owned companies, community-interest companies, employee ownership trusts, nonprofit-enterprise hybrids, public utilities, and multi-stakeholder platforms. Legal form matters less than actual control, duties, finance, and accountability—but legal form can lock in mission and prevent later capture.
+
+## 2. The bioregional trust
+
+A bioregional trust governs shared ecological assets and regenerative obligations across a watershed, foodshed, forest, coastal zone, or other meaningful ecological region.
+
+### Core functions
+
+- monitor ecosystem health;
+- steward ecological data as a public asset;
+- coordinate restoration and land-use priorities;
+- manage certain commons rights and access rules;
+- collect resource rents or use fees where appropriate;
+- fund stewardship labor and community dividends;
+- represent ecological constraints in economic planning;
+- mediate among municipalities, indigenous nations, landowners, users, and downstream communities.
+
+### Safeguards
+
+The trust must not become a new unaccountable enclosure. It needs transparent governance, representation of affected groups, indigenous rights protections, conflict resolution, independent audit, and clear rules about what may be leased, priced, preserved, or placed off limits.
+
+## 3. Community wealth institutions
+
+Community wealth building anchors ownership locally and recirculates value. Tools include:
+
+- community land trusts that remove land from speculative markets and preserve long-term affordability;
+- worker cooperatives and employee ownership conversions;
+- municipal or community energy systems;
+- local food hubs, kitchens, compost systems, and distribution networks;
+- community development financial institutions and credit unions;
+- local pension or citizen investment funds with strong safeguards;
+- public or cooperative broadband and digital infrastructure.
+
+These institutions can support one another. A land trust can host a cooperative grocery, a care enterprise, affordable housing, and a community energy project. A local credit union can finance conversion of retiring owners' businesses into employee ownership. A public anchor institution can direct procurement toward local regenerative enterprises.
+
+## 4. The cooperative digital stack
+
+Digital infrastructure is now economic infrastructure. If regenerative institutions depend entirely on proprietary platforms, their data, visibility, and coordination remain vulnerable to extraction.
+
+A cooperative digital stack should include:
+
+- interoperable identity and credential systems that minimize unnecessary data exposure;
+- open protocols for marketplace exchange, logistics, governance, accounting, and reputation;
+- data trusts or fiduciaries governed by participants;
+- transparent audit logs for consequential decisions;
+- federated communication and collaboration tools;
+- privacy-preserving measurement wherever possible;
+- maintenance funding for shared open-source infrastructure.
+
+The aim is not one platform to rule the transition. It is a protocol ecosystem in which many applications can interoperate without centralized enclosure.
+
+## 5. Public institutions as transition infrastructure
+
+Community alternatives cannot carry the transition alone. Public institutions control procurement, taxation, welfare, infrastructure, legal recognition, education, and coordination at scale.
+
+Priority public actions include:
+
+- universal basic services or equivalent guarantees;
+- green and care infrastructure investment;
+- procurement standards favoring regenerative enterprises;
+- reform of fiduciary duty, corporate governance, and ownership incentives;
+- tax shifting away from labor and toward pollution, rents, extraction, and extreme concentration;
+- public banking and patient capital;
+- ecological thresholds with enforceable restoration duties;
+- antitrust, interoperability, and data rights;
+- support for worker ownership conversions and cooperative finance;
+- formal recognition of commons and multi-stakeholder governance.
+
+The state should become less a monopolist of provision and more a guarantor of rights, standards, redistribution, and systemic coordination—while retaining direct provision where it is the most legitimate and effective tool.
+
+## 6. Money, credit, and reciprocal exchange
+
+A regenerative economy will not have one perfect currency. It will use layered monetary infrastructure.
+
+- **National currencies** remain necessary for taxation, large-scale coordination, wages, and public finance.
+- **Public credit** can fund long-term infrastructure and ecological transition.
+- **Mutual credit** can help trusted networks clear exchange without relying entirely on external money.
+- **Local currencies** can support regional circulation where legal and administratively justified.
+- **Time banks and care credits** can recognize contribution without pretending all care is fungible.
+- **Scoped resource credits** can coordinate machine time, water, energy, logistics, or ecological use without becoming general-purpose speculative money.
+- **Outcome-linked restoration finance** can pay stewards for verified ecological improvement.
+
+These systems must be evaluated by use, inclusion, stability, and governance—not ideological enthusiasm. Complementary currencies often fail from lack of liquidity, trust, legal clarity, or integration with real obligations. They are tools, not magic.
+
+## 7. Plural measurement and public audit
+
+Every institution in the new economy needs feedback, but not every feedback system should be financialized.
+
+A practical measurement stack includes:
+
+- basic financial viability;
+- worker wellbeing, voice, safety, and security;
+- sufficiency outcomes for users and communities;
+- ecological indicators appropriate to context;
+- ownership distribution and governance quality;
+- contribution to shared knowledge or infrastructure;
+- resilience under disruption;
+- complaints, conflicts, repairs, and unresolved harms.
+
+Data should be proportionate. Small organizations should not be crushed under reporting requirements designed for corporations. Public funders can support shared measurement infrastructure, independent auditors, and participatory evaluation.
+
+## 8. A first pilot sequence
+
+A community seeking to begin could use the following sequence.
+
+### Step 1: Map the circuit
+
+Identify local critical stocks, dependencies, flows, institutions, and pain points. Include energy, food, housing, care, water, waste, land ownership, finance, data, skills, and social trust. Make the map public and revisable.
+
+### Step 2: Choose a leverage point
+
+Pick a problem where local actors have enough authority to act and success can generate capacity for further work. Good candidates often combine visible need, ecological effect, employment potential, and institutional partnership.
+
+### Step 3: Form a multi-stakeholder steward group
+
+Include workers, users, affected residents, ecological expertise, finance, public agencies, and marginalized voices. Define decision rights, conflict resolution, transparency, and exit processes from the beginning.
+
+### Step 4: Build a minimally viable institution
+
+Do not start with a perfect blueprint. Start with a bounded pilot that can deliver real value within months: a care cooperative, food hub, retrofit program, repair center, land trust project, watershed monitoring network, or community energy service.
+
+### Step 5: Measure honestly
+
+Track outcomes and harms. Compare expectations with evidence. Publish uncertainty. Create a public review process. Do not tie survival automatically to a single metric.
+
+### Step 6: Connect and federate
+
+Link the pilot to complementary institutions. Share legal templates, procurement relationships, technical infrastructure, training, and finance. Build redundancy rather than dependence on one leader or organization.
+
+### Step 7: Institutionalize what works
+
+Convert successful practices into contracts, ownership structures, public funding streams, charters, standards, or legal reforms. Preserve adaptability through scheduled review.
+
+## 9. What not to do
+
+- Do not build a beautiful governance system with no economically useful function.
+- Do not confuse branding with regeneration.
+- Do not make basic dignity dependent on reputation scores.
+- Do not let open-source idealism conceal unpaid maintenance extraction.
+- Do not sell community data or ecological control to finance the mission.
+- Do not assume consensus means justice.
+- Do not scale before understanding failure modes.
+- Do not ignore law, security, accounting, insurance, labor protection, or safeguarding.
+- Do not rely on one funder, leader, platform, or metric.
+- Do not put programmable allocation, identity, money, and reputation under one unaccountable operator.
+
+## 10. The builder's questions
+
+Before launching or joining a project, ask:
+
+1. What critical stock does this strengthen or deplete?
+2. Who owns it, governs it, maintains it, and can exit it?
+3. Who benefits, who bears risk, and who is missing from the table?
+4. What happens when the project fails?
+5. What happens if it succeeds beyond expectations?
+6. Which powers could be abused, and what limits them?
+7. What feedback will reveal harm early?
+8. Can people contest decisions without being expelled or ruined?
+9. Is the institution financially and operationally maintainable?
+10. Does it increase or reduce the agency of the communities it touches?
+
+## The construction conclusion
+
+The new economy will not arrive as a single system. It will emerge as a mesh of institutions capable of learning, feeding, housing, caring, restoring, financing, computing, governing, and remembering differently.
+
+The work is practical. Incorporate the cooperative. Map the watershed. Fund the maintenance. Write the procurement rule. Protect the data. Convert the business. Restore the soil. Create the appeal process. Audit the claim. Share the protocol. Build the reserve. Tell the truth about failure.
+
+A regenerative civilization is not declared. It is assembled.
+
+### Evidence anchors and tensions
+
+Community wealth building, cooperative enterprise, platform cooperativism, public banking, commons governance, and mission-oriented public investment provide practical precedents. The central tension is viability: institutions designed for diffuse long-term value must still survive within a hostile financial environment. The answer is not purity or capitulation, but federated capability combined with structural reform.
+
+See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
+
+---
+
+[Previous Chapter: Collapse Traps](./17_collapse_traps.md) | [Table of Contents](../README.md#table-of-contents) | [Next Chapter: Conclusion](./conclusion.md)

@@ -1,0 +1,97 @@
+# Selected References and Evidence Anchors
+
+This bibliography is not exhaustive. It provides starting points for the major intellectual traditions informing the second draft. Some sources support Circuitist claims directly; others complicate them and should be read as necessary counterweights.
+
+## Systems, energy, and ecological economics
+
+- Costanza, Robert, et al. (1997). “The Value of the World’s Ecosystem Services and Natural Capital.” *Nature*.
+- Daly, Herman E., and Joshua Farley. (2011). *Ecological Economics: Principles and Applications*. Island Press.
+- Georgescu-Roegen, Nicholas. (1971). *The Entropy Law and the Economic Process*. Harvard University Press.
+- Jackson, Tim. (2017). *Prosperity without Growth: Foundations for the Economy of Tomorrow*. Routledge.
+- Meadows, Donella H. (2008). *Thinking in Systems: A Primer*. Chelsea Green.
+- Raworth, Kate. (2017). *Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist*. Chelsea Green.
+- Richardson, Katherine, et al. (2023). “Earth beyond Six of Nine Planetary Boundaries.” *Science Advances*.
+- Rockström, Johan, et al. (2009). “A Safe Operating Space for Humanity.” *Nature*.
+- Sterman, John D. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*. McGraw-Hill.
+- Tainter, Joseph A. (1988). *The Collapse of Complex Societies*. Cambridge University Press.
+
+## Commons, gifts, and economic anthropology
+
+- Bollier, David. (2014). *Think Like a Commoner: A Short Introduction to the Life of the Commons*. New Society Publishers.
+- Graeber, David. (2011). *Debt: The First 5,000 Years*. Melville House.
+- Mauss, Marcel. [1925] (1990). *The Gift: The Form and Reason for Exchange in Archaic Societies*. W. W. Norton.
+- Ostrom, Elinor. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
+- Ostrom, Elinor. (2010). “Beyond Markets and States: Polycentric Governance of Complex Economic Systems.” *American Economic Review*.
+- Polanyi, Karl. (1944). *The Great Transformation: The Political and Economic Origins of Our Time*. Farrar & Rinehart.
+
+## Money, ownership, and political economy
+
+- Mazzucato, Mariana. (2018). *The Value of Everything: Making and Taking in the Global Economy*. PublicAffairs.
+- McLeay, Michael, Amar Radia, and Ryland Thomas. (2014). “Money Creation in the Modern Economy.” *Bank of England Quarterly Bulletin*.
+- Piketty, Thomas. (2014). *Capital in the Twenty-First Century*. Harvard University Press.
+
+## Biology, ecology, and collective behavior
+
+- Beiler, Kevin J., et al. (2010). “Architecture of the Wood-Wide Web: Rhizopogon spp. Genets Link Multiple Douglas-fir Cohorts.” *New Phytologist*.
+- Hölldobler, Bert, and Edward O. Wilson. (2009). *The Superorganism: The Beauty, Elegance, and Strangeness of Insect Societies*. W. W. Norton.
+- Levin, Simon A. (1999). *Fragile Dominion: Complexity and the Commons*. Perseus.
+- Sheldrake, Merlin. (2020). *Entangled Life: How Fungi Make Our Worlds, Change Our Minds and Shape Our Futures*. Random House.
+- Simard, Suzanne W., et al. (1997). “Net Transfer of Carbon between Ectomycorrhizal Tree Species in the Field.” *Nature*.
+
+*Caution:* popular claims about forests as universally cooperative superorganisms exceed the current evidence. Mycorrhizal networks are real and important, but the strength, direction, and adaptive meaning of resource transfers remain active research questions.
+
+## Society, trust, institutions, and collective intelligence
+
+- Fukuyama, Francis. (1995). *Trust: The Social Virtues and the Creation of Prosperity*. Free Press.
+- Hirschman, Albert O. (1970). *Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States*. Harvard University Press.
+- Putnam, Robert D. (2000). *Bowling Alone: The Collapse and Revival of American Community*. Simon & Schuster.
+- Scott, James C. (1998). *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed*. Yale University Press.
+- Surowiecki, James. (2004). *The Wisdom of Crowds*. Doubleday.
+- Woolley, Anita Williams, et al. (2010). “Evidence for a Collective Intelligence Factor in the Performance of Human Groups.” *Science*.
+
+## Innovation, political economy, and institutional design
+
+- Mazzucato, Mariana. (2013). *The Entrepreneurial State: Debunking Public vs. Private Sector Myths*. Anthem Press.
+- Mazzucato, Mariana. (2021). *Mission Economy: A Moonshot Guide to Changing Capitalism*. Harper Business.
+- O'Neil, Cathy. (2016). *Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy*. Crown.
+- Scholz, Trebor, and Nathan Schneider, eds. (2017). *Ours to Hack and to Own: The Rise of Platform Cooperativism*. OR Books.
+- Wright, Erik Olin. (2010). *Envisioning Real Utopias*. Verso.
+
+## Governance experiments and their limits
+
+- Blum, Christian, and Christina Isabel Zuber. (2016). “Liquid Democracy: Potentials, Problems, and Perspectives.” *Journal of Political Philosophy*.
+- Hanson, Robin. (2013). “Shall We Vote on Values, But Bet on Beliefs?” *Journal of Political Philosophy*.
+- Landemore, Hélène. (2020). *Open Democracy: Reinventing Popular Rule for the Twenty-First Century*. Princeton University Press.
+- Ostrom, Vincent, Charles M. Tiebout, and Robert Warren. (1961). “The Organization of Government in Metropolitan Areas: A Theoretical Inquiry.” *American Political Science Review*.
+
+## Technology, infrastructure, and AI
+
+- Benkler, Yochai. (2006). *The Wealth of Networks: How Social Production Transforms Markets and Freedom*. Yale University Press.
+- Eubanks, Virginia. (2018). *Automating Inequality: How High-Tech Tools Profile, Police, and Punish the Poor*. St. Martin’s Press.
+- Zuboff, Shoshana. (2019). *The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power*. PublicAffairs.
+
+## Cybernetics, automation, and post-money coordination
+
+- Bastani, Aaron. (2019). *Fully Automated Luxury Communism: A Manifesto*. Verso.
+- Beer, Stafford. (1972). *Brain of the Firm*. Herder and Herder.
+- Hayek, Friedrich A. (1945). “The Use of Knowledge in Society.” *American Economic Review*.
+- Medina, Eden. (2011). *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile*. MIT Press.
+- Srnicek, Nick, and Alex Williams. (2015). *Inventing the Future: Postcapitalism and a World Without Work*. Verso.
+
+## Security, geopolitics, and infrastructural power
+
+- Buzan, Barry. (1991). *People, States and Fear: An Agenda for International Security Studies in the Post-Cold War Era*. Lynne Rienner.
+- Deudney, Daniel H. (2007). *Bounding Power: Republican Security Theory from the Polis to the Global Village*. Princeton University Press.
+- Farrell, Henry, and Abraham L. Newman. (2019). “Weaponized Interdependence: How Global Economic Networks Shape State Coercion.” *International Security*.
+- Schelling, Thomas C. (1966). *Arms and Influence*. Yale University Press.
+
+## Culture, meaning, and transition
+
+- Haraway, Donna J. (2016). *Staying with the Trouble: Making Kin in the Chthulucene*. Duke University Press.
+- Lakoff, George. (2010). “Why it Matters How We Frame the Environment.” *Environmental Communication*.
+- Thompson, E. P. (1963). *The Making of the English Working Class*. Victor Gollancz.
+- Tsing, Anna Lowenhaupt. (2015). *The Mushroom at the End of the World: On the Possibility of Life in Capitalist Ruins*. Princeton University Press.
+
+## How citations should be used in later drafts
+
+The manuscript should not pretend these traditions form one seamless intellectual lineage. They often disagree. The task of Circuitism is synthesis under tension: ecological realism without authoritarian planning, decentralization without fragmentation, measurement without reduction, innovation without domination, automated coordination without programmable control, security without empire, and cultural renewal without propaganda.
