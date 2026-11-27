@@ -411,6 +411,14 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Does not refute:** the possibility that richer digital signals may outperform prices in some bounded domains.
 - **Used mainly in:** Chapter 13.
 
+### Leonid Hurwicz, Eric Maskin, and Roger Myerson, mechanism-design theory (Nobel Prize 2007)
+
+- **Use in manuscript:** incentive compatibility, private information, strategic reporting, and the institutional-design limits of allocation systems.
+- **Status:** [E] [C] [V]
+- **Supports:** allocation rules must account for what participants know, conceal, and strategically reveal; information alone does not guarantee truthful implementation.
+- **Does not refute:** bounded digital coordination; it clarifies why such coordination needs incentive-aware institutional design.
+- **Used mainly in:** Chapter 13.
+
 ### Stafford Beer, *Brain of the Firm* (1972)
 
 - **Use in manuscript:** cybernetic coordination, viable systems, adaptive control.
@@ -450,6 +458,48 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Supports:** IoT-based irrigation pilots can monitor and schedule water use; scalability and integration remain difficult.
 - **Caution:** pilot evidence does not demonstrate democratic legitimacy or general post-money allocation.
 - **Used mainly in:** Chapter 13.
+
+### Keith Stouffer et al., *Guide to Operational Technology (OT) Security*, NIST SP 800-82 Rev. 3 (2023)
+
+- **Bibliographic anchor:** NIST Special Publication 800-82r3. DOI `10.6028/NIST.SP.800-82r3`.
+- **Use in manuscript:** cyber-physical security requirements for machine economies.
+- **Status:** [E] [V]
+- **Supports:** operational technology interacts directly with physical processes and requires protection of availability, integrity, safety, reliability, and control pathways—not only confidentiality.
+- **Used mainly in:** Chapters 13, 15.
+
+### Wenye Wang and Zhuo Lu, “Cyber Security in the Smart Grid: Survey and Challenges” (2013)
+
+- **Bibliographic anchor:** *Computer Networks*, 57(5), 1344–1371. DOI `10.1016/j.comnet.2012.12.017`.
+- **Use in manuscript:** smart-grid cyber-security attack surfaces and countermeasures.
+- **Status:** [E] [M] [V]
+- **Supports:** digitally coordinated grids create confidentiality, integrity, availability, privacy, and system-reliability risks that must be designed against.
+- **Caution:** security literature evolves quickly; use as a foundational survey rather than current best practice by itself.
+- **Used mainly in:** Chapter 13.
+
+### Karen Levy, Kyla E. Chasalow, and Sarah Riley, “Algorithms and Decision-Making in the Public Sector” (2021)
+
+- **Bibliographic anchor:** *Annual Review of Law and Social Science*, 17, 309–334. DOI `10.1146/annurev-lawsocsci-041221-023808`.
+- **Use in manuscript:** public-sector algorithmic governance, procurement, accountability, participation, and evaluation.
+- **Status:** [E] [M] [V]
+- **Supports:** algorithmic systems reshape public power across problem formulation, acquisition, deployment, and evaluation; accountability is institutional, not merely technical.
+- **Used mainly in:** Chapters 12, 13.
+
+### Saba Esnaashari et al., “Approaches to the Algorithmic Allocation of Public Resources” (2023)
+
+- **Bibliographic anchor:** arXiv:2310.06475. DOI `10.48550/arXiv.2310.06475`.
+- **Use in manuscript:** cross-disciplinary evidence on algorithmic public-resource allocation.
+- **Status:** [M] [P] [V]
+- **Supports:** optimization can improve waiting times and success rates in some allocation domains, but many studies neglect bias, ethics, interpretability, stakeholder participation, and responsible innovation.
+- **Caution:** preprint and cross-disciplinary synthesis; use as a warning about uneven evidence rather than settled performance proof.
+- **Used mainly in:** Chapter 13.
+
+### Alex Chohlas-Wood, Madison Coots, Sharad Goel, and Julian Nyarko, “Designing Equitable Algorithms” (2023)
+
+- **Bibliographic anchor:** *Nature Computational Science*, 3, 601–610. DOI `10.1038/s43588-023-00485-4`.
+- **Use in manuscript:** fairness tradeoffs in algorithmic allocation.
+- **Status:** [E] [M] [V]
+- **Supports:** popular formal fairness constraints can conflict with one another and can sometimes worsen outcomes for marginalized groups; fairness requires contextual institutional judgment.
+- **Used mainly in:** Chapters 12, 13.
 
 ### Nick Srnicek and Alex Williams, *Inventing the Future* (2015)
 
@@ -510,7 +560,63 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 
 ---
 
-## 12. Transition, real utopias, and implementation
+## 12. Culture, framing, norms, and collective meaning
+
+### Eran Amsalem and Alon Zoizner, “Real, but Limited” (2022)
+
+- **Bibliographic anchor:** *British Journal of Political Science*, 52(1), 221–237. DOI `10.1017/S0007123420000253`.
+- **Use in manuscript:** calibrated evidence on political framing effects.
+- **Status:** [E] [M] [V]
+- **Supports:** framing has medium-sized average effects on political attitudes and emotions across experiments, but negligible average effects on behavior and smaller effects in realistic frame competition.
+- **Importance:** prevents overclaiming narrative power while preserving it as a real causal layer.
+- **Used mainly in:** Chapter 14.
+
+### Dan M. Kahan et al., cultural cognition research
+
+- **Use in manuscript:** identity-protective cognition and the failure of information-only persuasion.
+- **Status:** [E] [M] [V]
+- **Supports:** people often process risk and evidence through culturally grounded identities; messages threatening identity can intensify resistance or polarization.
+- **Caution:** cultural-cognition research does not imply citizens are irrational or incapable of judgment; it shows how communication environments become identity-threatening.
+- **Used mainly in:** Chapter 14.
+
+### P. Wesley Schultz et al., “The Constructive, Destructive, and Reconstructive Power of Social Norms” (2007)
+
+- **Bibliographic anchor:** *Psychological Science*, 18(5), 429–434. DOI `10.1111/j.1467-9280.2007.01917.x`.
+- **Use in manuscript:** social-norm messages and boomerang effects.
+- **Status:** [E] [M] [V]
+- **Supports:** descriptive norms can reduce high-use behavior but increase low-use behavior unless paired with injunctive approval or disapproval.
+- **Used mainly in:** Chapters 1, 14.
+
+### Reneeta Mogan, Ronald Fischer, and Joseph A. Bulbulia, “To Be in Synchrony or Not?” (2017)
+
+- **Bibliographic anchor:** *Journal of Experimental Social Psychology*, 72, 13–20. DOI `10.1016/j.jesp.2017.03.009`.
+- **Use in manuscript:** synchronized ritual, coordination, and social bonding.
+- **Status:** [E] [M] [V]
+- **Supports:** synchrony can influence behavior, perception, cognition, and affect in experimental settings.
+- **Caution:** short-term experimental effects do not establish durable civilizational solidarity or political virtue.
+- **Used mainly in:** Chapter 14.
+
+### Miriam Rennung and Anja S. Göritz, “Prosocial Consequences of Interpersonal Synchrony” (2016)
+
+- **Bibliographic anchor:** *Zeitschrift für Psychologie*, 224(3), 168–189. DOI `10.1027/2151-2604/a000252`.
+- **Use in manuscript:** meta-analytic evidence that synchrony can increase prosocial attitudes and behavior.
+- **Status:** [E] [M] [V]
+- **Supports:** medium average prosocial effects across experiments, moderated by experimenter effects and intentionality.
+- **Caution:** synchrony can strengthen conformity or in-group cohesion as well as care; effects are context-dependent.
+- **Used mainly in:** Chapter 14.
+
+### Amy Orben and Andrew K. Przybylski, “The Association between Adolescent Well-Being and Digital Technology Use” (2019)
+
+- **Bibliographic anchor:** *Nature Human Behaviour*, 3, 173–182. DOI `10.1038/s41562-018-0506-1`.
+- **Use in manuscript:** counterweight to simplistic screen-time/attention-harm claims.
+- **Status:** [E] [M] [C] [V]
+- **Supports:** correlations between digital-technology use and adolescent wellbeing are often small and sensitive to analytic choices.
+- **Does not refute:** the political-economic critique of concentrated attention infrastructure, platform incentives, manipulation, or democratic attention degradation.
+- **Used mainly in:** Chapter 14.
+
+---
+
+## 13. Transition, real utopias, and implementation
 
 ### Erik Olin Wright, *Envisioning Real Utopias* (2010)
 
@@ -518,6 +624,57 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 - **Status:** [E] [N]
 - **Supports:** systematic thinking about feasible alternatives and institutional transformation.
 - **Used mainly in:** Chapters 16, 18.
+
+### Luca Bartocci, Giuseppe Grossi, Sara Giovanna Mauro, and Carol Ebdon, “The Journey of Participatory Budgeting” (2023)
+
+- **Bibliographic anchor:** *International Review of Administrative Sciences*, 89(3), 757–774. DOI `10.1177/00208523221078938`.
+- **Use in manuscript:** systematic review of participatory budgeting literature.
+- **Status:** [E] [M] [V]
+- **Supports:** participatory budgeting research is diverse and expanding, but outcome studies are uneven, methodologically heterogeneous, and strongly shaped by context.
+- **Used mainly in:** Chapters 10, 16, 18.
+
+### Mhairi Campbell, Oliver Escobar, Candida Fenton, and Peter Craig, “The Impact of Participatory Budgeting on Health and Wellbeing” (2018)
+
+- **Bibliographic anchor:** *BMC Public Health*, 18, 822. DOI `10.1186/s12889-018-5735-8`.
+- **Use in manuscript:** limits of health and wellbeing evidence for participatory budgeting.
+- **Status:** [E] [M] [V]
+- **Supports:** rigorous evaluations of health and wellbeing outcomes are scarce, especially beyond Brazil; PB implementation should include evaluation rather than assume impact.
+- **Used mainly in:** Chapters 10, 16.
+
+### Chris Doucouliagos, “Worker Participation and Productivity in Labor-Managed and Participatory Capitalist Firms” (1995)
+
+- **Bibliographic anchor:** *Industrial and Labor Relations Review*, 49(1), 58–77. DOI `10.1177/001979399504900104`.
+- **Use in manuscript:** meta-analysis of participation, ownership, profit sharing, and productivity.
+- **Status:** [E] [M] [V]
+- **Supports:** worker participation in decision-making, profit sharing, and worker ownership are positively associated with productivity across published studies, especially in labor-managed firms.
+- **Caution:** older meta-analysis, heterogeneous measures, possible publication and selection effects; does not prove cooperatives outperform conventional firms in all conditions.
+- **Used mainly in:** Chapters 8, 16, 18.
+
+### John Emmeus Davis and Alice Stokes, *Lands in Trust, Homes That Last* (2009)
+
+- **Bibliographic anchor:** Champlain Housing Trust performance evaluation, Burlington, Vermont.
+- **Use in manuscript:** long-running community land trust evaluation.
+- **Status:** [M] [P] [V]
+- **Supports:** resale-restricted CLT homes can preserve affordability and recycle public subsidy across resales while still permitting some homeowner equity gain.
+- **Caution:** a single mature institutional case; transferability depends on acquisition finance, stewardship capacity, local housing markets, and public support.
+- **Used mainly in:** Chapters 16, 18.
+
+### Stephany Griffith-Jones and José Antonio Ocampo, eds., *The Future of National Development Banks* (2018)
+
+- **Use in manuscript:** public and development banking as countercyclical, mission-oriented patient capital.
+- **Status:** [E] [M]
+- **Supports:** development banks can play major investment, countercyclical, and development roles when governed well.
+- **Caution:** performance depends on mandate, governance, independence, accountability, political influence, and additionality; public ownership is not automatically progressive.
+- **Used mainly in:** Chapters 7, 16, 18.
+
+### Ricardo Barboza, Samuel Pessoa, Fábio Roitman, and Eduardo Pontual Ribeiro, “What Have We Learned about National Development Banks?” (2023)
+
+- **Bibliographic anchor:** *Brazilian Journal of Political Economy*, 43(3), 646–669. DOI `10.1590/0101-31572023-3467`.
+- **Use in manuscript:** systematic review of causal evidence on BNDES credit programs.
+- **Status:** [E] [M] [V]
+- **Supports:** reviewed studies generally associate development-bank lending with increased investment, exports, employment, and GDP—especially for smaller borrowers—but productivity effects are weak or absent and evidence on political influence is inconclusive.
+- **Caution:** evidence from one very large national development bank cannot be generalized automatically to municipal public banks or other governance environments.
+- **Used mainly in:** Chapters 7, 16, 18.
 
 ### Social Prosperity Network / UCL Institute for Global Prosperity, “Social Prosperity for the Future: A Proposal for Universal Basic Services” (2017)
 
@@ -576,14 +733,14 @@ Status codes are provisional. They should improve as the manuscript undergoes ex
 The next audit pass should prioritize these claim clusters:
 
 1. **Mycorrhizal-network claims:** Karst et al. is now integrated, but all future forest/mycelium language must continue to avoid unsupported generalization. [M] [C]
-2. **Machine coordination:** initial empirical anchors are now present for demand response, digital twins, and precision irrigation. The next pass needs deeper literature on logistics optimization, industrial control, automated rationing, incentive compatibility, and cyber-physical security. [S]
+2. **Machine coordination:** mechanism design, operational-technology security, smart-grid security, and algorithmic-allocation fairness are now integrated. The next pass still needs logistics optimization, industrial-control performance, automated rationing case studies, oracle design, privacy-preserving telemetry, and empirical scoped-credit pilots. [S]
 3. **Universal basic services and rights floors:** compare cash, services, vouchers, in-kind provision, and commons provision across cost, dignity, access, administrative burden, and political durability. [P]
-4. **Cooperative enterprise performance:** Kasmir now provides a counterweight, but the manuscript still needs systematic evidence on productivity, resilience, wage distribution, governance quality, failure, financing, and scaling constraints. [M]
-5. **Community land trusts and public banking:** Bourassa now anchors CLTs; the next pass needs comparative housing evaluations and credible public-banking evidence. [P]
-6. **Participatory budgeting and citizens' assemblies:** Baiocchi now anchors Porto Alegre; add systematic reviews and implementation constraints across contexts. [M]
+4. **Cooperative enterprise performance:** Doucouliagos now provides a meta-analytic anchor and Kasmir a counterweight, but the manuscript still needs updated systematic evidence on survival, resilience, wage distribution, governance quality, failure, financing, degeneration, and scaling constraints. [M]
+5. **Community land trusts and public banking:** Bourassa, Davis and Stokes, and Griffith-Jones and Ocampo now anchor the discussion; the next pass needs comparative housing evaluations, tenant-centered evidence, racial-equity analysis, and clearer separation between municipal public banks and national development banks. [P]
+6. **Participatory budgeting and citizens' assemblies:** Baiocchi, Bartocci et al., and Campbell et al. now anchor both promise and evidence limits; add systematic evidence on citizens' assemblies, implementation rates, political reversal, and long-run redistribution. [M]
 7. **Natural-capital accounting and ecosystem-service payments:** add evidence of greenwashing, offset failure, additionality, permanence, leakage, and indigenous/community rights impacts. [M]
 8. **Security:** Chenoweth and Stephan now anchor civil resistance; add climate-conflict uncertainty, cyber operations, infrastructure resilience, and nonviolent civilian defense literature. [M]
-9. **Culture:** replace broad claims about narrative power with more precise evidence on framing, media effects, collective memory, and cultural evolution. [M]
+9. **Culture:** framing, identity-protective cognition, social norms, synchrony, and screen-time counterweights are now integrated. The next pass still needs evidence on collective memory, cultural institutions, arts funding, cultural evolution, and durable ritual effects outside laboratory settings. [M]
 10. **Measurement:** compare plural-dashboard approaches with composite indices and evaluate capture risks empirically. [P]
 
 ## Editorial rule for manuscript chapters

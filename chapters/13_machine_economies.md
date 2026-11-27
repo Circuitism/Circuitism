@@ -16,6 +16,14 @@ Digital coordination systems can transmit richer signals than price alone. Senso
 
 This creates the possibility of a partial post-money coordination layer—not because scarcity disappears and not because computation abolishes politics, but because some forms of scarcity can be managed directly rather than mediated entirely through generalized purchasing power.
 
+## Incentive compatibility is the hard problem
+
+Mechanism-design theory makes the challenge precise: information is distributed, actors know things the system does not, and they may reveal or conceal that information strategically. The question is not merely whether a machine can calculate a feasible allocation. It is whether people and organizations will report capacity, cost, need, and constraints truthfully enough for the allocation to remain legitimate. No sensor network can solve this problem by itself. A warehouse can underreport inventory to keep slack; a farmer can overstate need; a platform can manipulate the definition of urgency; a public agency can hide poor performance behind model complexity.
+
+Machine coordination therefore needs incentive design as well as sensing. Useful mechanisms include auditing, redundancy, comparative benchmarks, randomized verification, reputation across repeated interaction, penalties for false reporting, rewards for verified stewardship, and allocation rules that do not reward exaggerated need. Yet every such mechanism creates gaming pressure of its own. Measurement can be manipulated; audits can become intrusive; penalties can fall hardest on the least powerful. Incentive compatibility is not a final solution. It is a permanent design tension.
+
+The implication is severe but useful: machine economies are most credible where need can be physically constrained or independently verified—soil moisture, energy load, machine availability, reservoir level, logistics location—and least credible where the decisive information is tacit, contested, relational, or easy to weaponize. Even in favorable domains, the allocation rule must be publicly contestable. A system that is efficient only because participants cannot challenge its assumptions has not solved the coordination problem; it has merely hidden it.
+
 ## What a machine economy is
 
 A machine economy is not an economy without humans. It is an operational layer in which cyber-physical systems coordinate routine production and distribution through shared protocols.
@@ -116,6 +124,10 @@ Specific dangers include:
 - private control of supposedly public protocols;
 - optimization targets that erase care, dissent, culture, or unmeasured need.
 
+Operational-technology security is not an implementation afterthought. Systems that control power, water, transport, manufacturing, food logistics, or building infrastructure interact directly with physical processes. They must satisfy reliability and safety requirements different from ordinary consumer software. The attack surface includes not only confidential data but integrity and availability: false sensor readings, manipulated control commands, denial-of-service attacks, compromised maintenance access, insecure remote connections, and cascading failure across coupled infrastructure. The more coordination is automated, the more the security of sensing, control, identity, and update pathways becomes part of the constitution of the economy itself.
+
+Fairness is similarly architectural. Cross-disciplinary reviews of algorithmic public-resource allocation find meaningful performance potential but weak attention to bias, interpretability, stakeholder participation, and responsible innovation. Work on equitable algorithms also shows that apparently reasonable formal fairness constraints can conflict with one another or worsen outcomes for marginalized groups. There is no neutral mathematical definition of fairness that can be inserted after the political choices have been made. The system must expose tradeoffs rather than hide them inside an optimization objective.
+
 A post-money system without constitutional constraints is not a commons. It is automated feudalism.
 
 ## Design requirements
@@ -161,8 +173,9 @@ The mycelial image is therefore a direction, not a blueprint: a civilization in 
 ### Evidence anchors and tensions
 
 - **Established:** cyber-physical systems already coordinate bounded resources in energy, logistics, irrigation, manufacturing, cloud computing, and industrial control. Project Cybersyn demonstrates both the ambition and institutional fragility of real-time economic coordination.
-- **Mixed / contested:** demand-response evaluations such as Parrish and colleagues, digital-twin literature such as Broo and Schooling, and precision-irrigation pilots such as Kamienski and colleagues show promising but uneven results. User acceptance, data quality, trust, cyber-security, maintenance burden, and institutional capacity are decisive. Cybersyn was never completed, so it cannot prove what a mature system would have done.
-- **Plausible mechanism:** rich telemetry, shared protocols, and scoped resource credits can improve matching in routine cyber-physical systems where constraints are measurable and objectives are already legitimate.
+- **Established constraint:** mechanism-design research shows that allocation institutions must account for private information and strategic behavior; operational-technology security research shows that digitally mediated physical infrastructure creates integrity, availability, and safety risks beyond ordinary data protection.
+- **Mixed / contested:** demand-response evaluations such as Parrish and colleagues, digital-twin literature such as Broo and Schooling, and precision-irrigation pilots such as Kamienski and colleagues show promising but uneven results. User acceptance, data quality, trust, cyber-security, maintenance burden, and institutional capacity are decisive. Reviews of algorithmic public-resource allocation find performance potential but weak attention to bias, participation, interpretability, and responsible innovation. Cybersyn was never completed, so it cannot prove what a mature system would have done.
+- **Plausible mechanism:** rich telemetry, shared protocols, incentive-aware rules, and scoped resource credits can improve matching in routine cyber-physical systems where constraints are measurable and objectives are already legitimate.
 - **Speculative hypothesis:** machine-coordinated provisioning can reduce reliance on generalized purchasing power in some routine domains without creating programmable domination. No existing evidence demonstrates this at whole-economy scale.
 - **Normative commitment:** essential access, privacy, due process, appeal, interoperability, offline fallback, and democratic control are non-negotiable design constraints.
 - **Counterweight:** Hayek's knowledge problem remains serious. Digital systems can transmit richer signals than prices, but data richness does not eliminate tacit knowledge, incentive manipulation, value conflict, or the need for legitimacy. Automation can reduce coercion, but programmable allocation can become programmable control.

@@ -187,6 +187,25 @@ Before launching or joining a project, ask:
 9. Is the institution financially and operationally maintainable?
 10. Does it increase or reduce the agency of the communities it touches?
 
+## 11. An implementation evaluation scorecard
+
+A Circuitist pilot should be evaluated as an institution, not merely as a product or intervention. The following scorecard can be used before launch, after early operation, and at scheduled review points. It should produce judgment, not a single numerical verdict.
+
+| Dimension | Core evaluation questions | Evidence to collect | Red line |
+|---|---|---|---|
+| Material sufficiency | Does the institution improve reliable access to food, housing, care, energy, water, mobility, health, knowledge, or income security? | Take-up, unmet need, waiting time, affordability, service quality, distribution across groups | Efficiency gains that leave essential need unmet or shift burdens onto the least powerful |
+| Power distribution | Who can initiate, veto, appeal, audit, exit, replace leadership, or amend the rules? | Decision records, ownership shares, leadership composition, appeal outcomes, participation quality, dependency concentration | Formal participation without any real power to alter outcomes |
+| Ecological integrity | Does the institution regenerate or degrade the stocks on which it depends? | Soil, water, biodiversity, emissions, waste, material throughput, land-use change, restoration durability | Positive claims based only on offsets, narratives, or unmeasured lifecycle effects |
+| Institutional legitimacy | Do participants understand the rules and regard them as fair, contestable, and worth maintaining? | Comprehension surveys, deliberative quality, trust, conflict records, reasons for exit, representation gaps | Legitimacy inferred only from leadership enthusiasm or public approval |
+| Operational resilience | Can the institution continue under stress, loss of a leader, cyberattack, funding interruption, supply disruption, or political hostility? | Fallback procedures, reserves, maintenance capacity, redundancy, stress tests, incident history | Dependence on one funder, operator, platform, credential, or charismatic leader |
+| Financial durability | Can it maintain itself without extractive rents, hidden exploitation, or permanent emergency subsidy? | Cash flow, debt structure, maintenance liabilities, subsidy dependence, wage distribution, surplus use | Financial success achieved by externalizing ecological or labor costs |
+| Measurement integrity | Are the indicators meaningful, plural, reviewable, and resistant to gaming? | Data provenance, uncertainty, audit results, target distortion, missing harm, participant-defined measures | A single metric or dashboard becoming the de facto mission |
+| Security, privacy, and rights | Are data, identity, allocation, and control systems proportionate and contestable? | Security review, privacy impact assessment, access logs, appeal outcomes, breach history, data minimization | Essential access conditioned on surveillance, behavior score, political compliance, or unappealable automation |
+| Learning and adaptation | Does the institution revise itself in response to evidence without collapsing into mission drift? | Public evaluations, experiment logs, sunset reviews, corrective actions, dissent records | Failure concealed to protect reputation, funding, or leadership |
+| Transfer and federation | Can others learn from, adapt, or interconnect with the institution without cloning it blindly? | Documentation, open standards, peer exchange, replication outcomes, federation agreements | Scaling by branding before local mechanisms and failure modes are understood |
+
+Evaluation should be proportionate. A small neighborhood project should not face the reporting burden of a national infrastructure operator. But consequential power requires consequential accountability. The larger the institution's control over essential resources, identity, land, energy, data, or coercion, the stronger its audit, participation, privacy, and fallback obligations must become.
+
 ## The construction conclusion
 
 The new economy will not arrive as a single system. It will emerge as a mesh of institutions capable of learning, feeding, housing, caring, restoring, financing, computing, governing, and remembering differently.

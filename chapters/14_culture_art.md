@@ -10,6 +10,8 @@ Societies coordinate through stories. The story of endless growth teaches people
 
 Stories do not mechanically determine behavior. Their effects are mediated by institutions, material interests, social networks, repetition, identity, and lived experience. Yet framing can shape what people notice, which solutions feel plausible, whose suffering counts, and which futures appear realistic. Narrative power is real, but it is not magical.
 
+The empirical calibration matters. Meta-analysis of political-framing experiments finds medium-sized average effects on attitudes and emotions, but negligible average effects on behavior and smaller effects in more realistic settings where competing frames are present. Research on cultural and identity-protective cognition further shows that people often evaluate evidence through commitments to valued groups; more information can polarize rather than persuade when an issue becomes a badge of identity. This means narrative strategy cannot be reduced to “tell the truth louder.” It requires trusted messengers, material confirmation, plural framing, and institutional designs that do not force people to choose between reality and belonging.
+
 Circuitism needs different stories, but not propaganda. A regenerative narrative must be honest enough to include grief, conflict, complicity, and uncertainty. It cannot simply replace one myth of mastery with another. Its task is to make interdependence intelligible without erasing individuality, and responsibility meaningful without collapsing into shame.
 
 Useful stories might emphasize:
@@ -41,6 +43,10 @@ This does not mean artists must become moral instructors. Art reduced to messagi
 Rituals are repeated practices through which values become embodied. They can mark seasonal change, collective grief, communal responsibility, conflict resolution, or the transition into new roles. Modern secular societies often imagine themselves beyond ritual, but they are full of rituals: shopping festivals, graduation ceremonies, political spectacles, corporate all-hands meetings, national holidays, digital checking behaviors, and celebrity mourning.
 
 The question is not whether we will have rituals. It is whether they reinforce extraction or regeneration.
+
+Experimental work on interpersonal synchrony gives partial support to the idea that shared rhythm and coordinated action can increase affiliation and prosociality. Meta-analyses report medium-sized effects across controlled studies, but the evidence is concentrated in short-term experiments, often uses narrow measures of cooperation, and does not prove that large-scale civic rituals produce durable solidarity. Synchrony can also intensify conformity and in-group boundary making. A movement that marches, chants, and repeats itself into unity may become more cohesive without becoming more just. Ritual power is therefore real but morally ambivalent.
+
+Social-norm research adds another warning. In energy-conservation field experiments, descriptive norms reduced consumption among high users but could increase consumption among low users unless paired with an injunctive signal affirming conservation. Normative messages can backfire when they merely advertise what most people do. Culture is not a lever that can be pulled without feedback. It is a behavioral environment in which messages, identities, incentives, and material conditions interact.
 
 A regenerative culture might cultivate rituals that:
 
@@ -79,7 +85,9 @@ Support should not require ideological conformity. Pluralism is not an optional 
 
 The attention economy extracts one of the most intimate resources: collective consciousness. When media systems reward outrage, humiliation, compulsive novelty, and tribal spectacle, they degrade the shared attention needed for deliberation and meaning.
 
-Attention should be treated as a commons under threat. Protecting it involves design choices, public media, education, privacy, platform regulation, and community norms. But it also involves cultural practice: slowness, silence, craft, conversation, ceremony, deep reading, collective making, and time in more-than-human places.
+The evidence requires care. Studies of digital-technology use and adolescent wellbeing often find small, heterogeneous, or contested average effects; screen time alone is not a sufficient explanation of mental-health outcomes. But the Circuitist claim is broader than a clinical dose-response claim. It concerns political economy: who owns attention infrastructure, what behaviors its incentives reward, what kinds of public speech it amplifies, and whether collective attention can sustain democratic judgment. Even if individual harm estimates remain mixed, the institutional concentration of attention allocation is a governance problem.
+
+Attention should therefore be treated as a commons under threat, but not through moral panic. Protecting it involves design choices, public media, education, privacy, platform regulation, and community norms. It also involves cultural practice: slowness, silence, craft, conversation, ceremony, deep reading, collective making, and time in more-than-human places. The goal is not abstinence from media. It is collective control over the environments that shape perception.
 
 A civilization that cannot attend cannot remember, deliberate, or care.
 
@@ -102,10 +110,10 @@ The future will not be built only through policy and code. It will be sung, dram
 ### Evidence anchors and tensions
 
 - **Established:** framing, identity, ritual, memory, and media environments influence perception, cooperation, political judgment, and institutional legitimacy.
-- **Mixed / contested:** the size and durability of narrative or media effects vary widely. Culture does not mechanically determine economic behavior, and material institutions can overpower symbolic change.
+- **Mixed / contested:** framing experiments show meaningful attitude effects but weak or negligible average behavior effects; identity-protective cognition can make additional information polarizing; synchrony experiments show prosocial effects but mostly in bounded settings; social-norm messages can backfire; screen-time and wellbeing associations are small and heterogeneous.
 - **Plausible mechanism:** cultural practices can expand moral imagination, normalize stewardship, help societies metabolize grief, and sustain institutional change—but only when connected to material transformation.
 - **Normative commitment:** cultural pluralism and artistic freedom are essential; shared responsibility must not become imposed mythology.
-- **Counterweight:** societies need shared stories, but imposed narrative unity becomes authoritarian. Circuitism must cultivate a plural culture of responsibility rather than a single authorized mythology.
+- **Counterweight:** societies need shared stories, but imposed narrative unity becomes authoritarian. Circuitism must cultivate a plural culture of responsibility rather than a single authorized mythology. Attention protection must avoid moral panic and focus on ownership, incentives, and institutional design as well as individual habit.
 
 See [Selected References](../REFERENCES.md) for extended evidence anchors and counterweights.
 
