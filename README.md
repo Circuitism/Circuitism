@@ -29,7 +29,7 @@ Current editorial priorities:
 - make transition pathways more concrete and testable;
 - maintain a source-level evidence register alongside the reader-facing bibliography.
 
-See [MANIFESTO.md](./MANIFESTO.md) for the distilled position statement, [MANUSCRIPT_AUDIT.md](./MANUSCRIPT_AUDIT.md) for the first-draft diagnosis, [COHERENCE_REVIEW.md](./COHERENCE_REVIEW.md) for the second audit loop, [EVIDENCE_AUDIT.md](./EVIDENCE_AUDIT.md) for the third-pass audit method, [SOURCES.md](./SOURCES.md) for the working evidence register, [GLOSSARY.md](./GLOSSARY.md) for working definitions, [MEASUREMENT_FRAMEWORK.md](./MEASUREMENT_FRAMEWORK.md) for operational metrics, and [REFERENCES.md](./REFERENCES.md) for the reader-facing bibliography.
+See [MANIFESTO.md](./MANIFESTO.md) for the distilled position statement, [SOURCES.md](./SOURCES.md) for the working evidence register, [GLOSSARY.md](./GLOSSARY.md) for working definitions, [MEASUREMENT_FRAMEWORK.md](./MEASUREMENT_FRAMEWORK.md) for operational metrics, and [REFERENCES.md](./REFERENCES.md) for the reader-facing bibliography.
 
 ---
 
